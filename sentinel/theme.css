@@ -1,0 +1,57 @@
+/* Sentinel brand override — scoped under .theme-sentinel, loaded after /style.css.
+   Palette source: webly-sentinel/app/globals.css .theme-light (the public
+   "site-intelligence readout" theme — not Sentinel's internal .theme-webly console). */
+
+.theme-sentinel.bg-background,
+.theme-sentinel .bg-background { background-color: #F4F6F8; }
+
+.theme-sentinel.text-on-surface,
+.theme-sentinel .text-on-surface { color: #0B1A2B; }
+
+.theme-sentinel .text-on-surface-variant { color: #5B6B7A; }
+/* /80, /70 and /60 are solid colours, not alpha of the base tone: the base
+   #5B6B7A only just clears WCAG AA (4.75:1) against this page's light
+   background even at full opacity, so any further alpha reduction fails
+   outright (verified: /80 at rgba(...,.8) measures 3.40:1 against the header,
+   /60 at rgba(...,.6) measures 2.31:1 against the footer — both fail 4.5:1). */
+.theme-sentinel .text-on-surface-variant\/80 { color: #3D4C5A; }
+.theme-sentinel .text-on-surface-variant\/70 { color: #3D4C5A; }
+.theme-sentinel .text-on-surface-variant\/60 { color: #3D4C5A; }
+
+.theme-sentinel .text-primary { color: #06707C; }
+.theme-sentinel .hover\:text-primary:hover { color: #06707C; }
+.theme-sentinel .text-secondary { color: #06707C; }
+
+.theme-sentinel .bg-primary { background-color: #0AA6B8; }
+.theme-sentinel .bg-primary\/5 { background-color: rgba(10,166,184,.05); }
+.theme-sentinel .text-on-primary { color: #0B1A2B; }
+.theme-sentinel .border-primary { border-color: #0AA6B8; }
+
+.theme-sentinel .bg-surface\/90 { background-color: rgba(244,246,248,.9); }
+.theme-sentinel .bg-surface-container-high { background-color: #FFFFFF; }
+.theme-sentinel .hover\:bg-surface-container-high:hover { background-color: #FFFFFF; }
+.theme-sentinel .bg-surface-container { background-color: #EDEFF1; }
+
+/* Sentinel's page is light, unlike Vondr/Horizn — the source app's low-alpha-over-dark
+   hairline technique reads as invisible on a light background, so these are flat
+   pre-blended greys (hairline #DDE3E8 mixed into paper #F4F6F8) rather than rgba alpha. */
+.theme-sentinel .border-outline-variant\/30 { border-color: #D7DEE4; }
+.theme-sentinel .border-outline-variant\/20 { border-color: #E1E6EA; }
+.theme-sentinel .border-outline-variant\/10 { border-color: #EAEDF0; }
+
+.theme-sentinel.selection\:bg-secondary-fixed ::selection,
+.theme-sentinel.selection\:bg-secondary-fixed::selection,
+.theme-sentinel.selection\:bg-secondary-fixed ::-moz-selection,
+.theme-sentinel.selection\:bg-secondary-fixed::-moz-selection { background-color: #0AA6B8; }
+.theme-sentinel.selection\:text-on-secondary-fixed ::selection,
+.theme-sentinel.selection\:text-on-secondary-fixed::selection,
+.theme-sentinel.selection\:text-on-secondary-fixed ::-moz-selection,
+.theme-sentinel.selection\:text-on-secondary-fixed::-moz-selection { color: #0B1A2B; }
+
+/* Signature element: radar sweep behind the Opportunity Score, borrowed from
+   Sentinel's own report UI (webly-sentinel/app/globals.css .radar-sweep) */
+@keyframes sentinel-radar-sweep { to { transform: rotate(360deg); } }
+.theme-sentinel .sentinel-radar-sweep { animation: sentinel-radar-sweep 8s linear infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .theme-sentinel .sentinel-radar-sweep { animation: none; }
+}

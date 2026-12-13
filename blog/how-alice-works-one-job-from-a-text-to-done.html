@@ -1,0 +1,160 @@
+<!doctype html>
+<html class="light" lang="en-GB">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <base href="/"/>
+    <title>How ALICE Works: An AI Agent, Step by Step | Web-ly</title>
+    <meta name="description" content="Follow one job through ALICE, the AI operations agent Web-ly built: from the text that starts it, through AI agents, approval rules and review, to done."/>
+    <link rel="canonical" href="https://www.web-ly.co.uk/blog/how-alice-works-one-job-from-a-text-to-done"/>
+    <meta property="og:type" content="article"/>
+    <meta property="og:title" content="How ALICE Works: One Job, From a Text to Done"/>
+    <meta property="og:description" content="Follow one job through ALICE, the AI operations agent Web-ly built: from the text that starts it, through AI agents, approval rules and review, to done."/>
+    <meta property="og:url" content="https://www.web-ly.co.uk/blog/how-alice-works-one-job-from-a-text-to-done"/>
+    <meta property="og:site_name" content="Web-ly"/>
+    <meta property="og:image" content="https://www.web-ly.co.uk/assets/og-image.png"/>
+    <meta name="twitter:card" content="summary_large_image"/>
+    <meta name="twitter:image" content="https://www.web-ly.co.uk/assets/og-image.png"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+            <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&display=swap" onload="this.onload=null;this.rel='stylesheet'"/>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&display=swap"/>
+    <link rel="stylesheet" href="/style.css"/>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How ALICE Works: One Job, From a Text to Done", "description": "Follow one job through ALICE, the AI operations agent Web-ly built: from the text that starts it, through AI agents, approval rules and review, to done.", "author": {"@type": "Organization", "name": "Web-ly"}, "publisher": {"@type": "Organization", "name": "Web-ly"}, "mainEntityOfPage": "https://www.web-ly.co.uk/blog/how-alice-works-one-job-from-a-text-to-done", "datePublished": "2026-12-12", "inLanguage": "en-GB", "image": "https://www.web-ly.co.uk/assets/og-image.png"}</script>
+    <style>
+      .article-wrap{max-width:760px;margin:0 auto;padding:64px 24px 96px}
+      .article-wrap h1{font-family:var(--wl-sans);letter-spacing:-.015em;font-weight:700;font-size:2.4rem;line-height:1.15;margin:0 0 8px}
+      .article-wrap .meta{color:#6e6e73;font-size:.9rem;margin-bottom:40px}
+      .article-wrap h2{font-family:var(--wl-sans);letter-spacing:-.015em;font-weight:600;font-size:1.6rem;margin:44px 0 12px}
+      .article-wrap h3{font-weight:600;font-size:1.2rem;margin:32px 0 8px}
+      .article-wrap p,.article-wrap li{font-size:1.075rem;line-height:1.75;color:#1d1d1f}
+      .article-wrap ul,.article-wrap ol{padding-left:1.4em;margin:16px 0}
+      .article-wrap li{margin:8px 0}
+      .article-wrap a{color:#0071e3;text-decoration:underline}
+      .article-wrap .backlink{display:inline-block;margin-bottom:24px;color:#0071e3;font-size:.95rem;text-decoration:none}
+      .article-wrap article>p:not(.meta){margin:0 0 16px}
+      .article-wrap .cta{margin-top:48px;padding:24px;border:1px solid #d2d2d7;border-radius:16px;background:#f5f5f7}
+      @media (prefers-color-scheme:dark){.article-wrap p,.article-wrap li{color:#1d1d1f}}
+    </style>
+  <link rel="stylesheet" href="/css/site.css"/>
+</head>
+  <body>
+<!-- site:header -->
+<header id="hdr" class="wl-hdr">
+  <div class="wl-nav">
+    <a class="wl-logo" href="/">Web<em>-ly</em></a>
+    <nav class="wl-links" id="wlLinks" aria-label="Main">
+      <a href="/" data-nav="home">Home</a>
+      <a href="/portfolio" data-nav="portfolio">Portfolio</a>
+      <a class="on" href="/blog/" data-nav="blog" aria-current="page">Blog</a>
+      <a href="/contact" data-nav="contact">Contact Us</a>
+      <a class="wl-menu-only" href="/free-audit" data-nav="audit">Free SEO Audit</a>
+      <a class="wl-menu-only wl-menu-login" href="/portal">Login</a>
+    </nav>
+    <div class="wl-cta">
+      <a class="wl-audit" href="/free-audit" data-nav="audit">Free SEO Audit</a>
+      <a class="wl-login" href="/portal">Login</a>
+      <button class="wl-burger" id="wlBurger" type="button" aria-expanded="false" aria-controls="wlLinks" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<!-- /site:header -->
+    
+<main class="article-wrap">
+      <a class="backlink" href="blog/">← All articles</a>
+      <article>
+      <h1>How ALICE Works: One Job, From a Text to Done</h1>
+      <p class="meta"><time datetime="2026-12-12">Published 12 December 2026</time></p>
+      <p>ALICE is the AI operations agent we built to run Web-ly's day-to-day work. The founders send it a job by text, and it plans the work, hands it to AI agents with set roles, has the result reviewed and reports back. Routine work happens without anyone being asked. Anything that goes live, costs money or reaches an app store waits for a founder's yes.</p>
+      <p>This post follows one job, a request to fix a broken contact form, from the text that starts it to the message that says it's done. For the architecture and the numbers, see the <a href="case-studies/alice">ALICE case study</a>.</p>
+
+      <h2>1. The text arrives</h2>
+      <p>A founder texts ALICE: "fix the broken contact form on the site". ALICE checks for new messages every couple of seconds and only acts on iMessages from the founders; texts from anyone else, SMS and email never count as instructions. Messages sent within a few seconds of each other are joined into one request, so a thought split over three texts becomes one job. The founders can also send work from the ALICE app on their iPhone or Mac, and it's handled the same way.</p>
+
+      <h2>2. Code first, AI second</h2>
+      <p>Not everything needs a model. Exact commands such as stop, pause and resume, a yes or no to a pending question, and short status questions are answered by plain code straight from the database, in well under a second. That keeps the simple things fast, and it means the AI is only used where judgement is needed.</p>
+
+      <h2>3. The brain decides</h2>
+      <p>Anything else goes to ALICE's "brain": a single Claude Opus call with no tools at all. It sees the last day of conversation, the open jobs and the open questions, and returns a fixed-format answer with one of four decisions: reply, start a job, add to an existing job, or answer a question ALICE asked earlier. Code checks the answer before anything happens. If the brain points at a job or project that doesn't exist, the result is a clarifying question back to the founder, never work.</p>
+      <p>For our contact form, the brain starts a job: the project, a title, a few steps, and which model should do the work. ALICE replies "On it." once, and only for real work.</p>
+
+      <h2>4. Queue and plan</h2>
+      <p>The job joins a queue ordered by priority, then deadline, then age, with at most two build sessions running at once. Big or risky work is planned first by a read-only planner, which breaks it into up to twelve steps. A small fix like ours goes straight to a worker.</p>
+
+      <h2>5. A worker starts, inside walls</h2>
+      <p>The worker is a headless Claude Code session started in the project's own folder. It gets its own settings and nothing inherited, the project's keys and nothing else, and exactly one tool server: ALICE's own. Every shell command it runs is inside the macOS sandbox, which lets it write only to the project and reach only the hosts the project needs.</p>
+      <p>That tool server is how the worker touches the outside world. It has no GitHub login of its own: when it wants to push a branch, it asks the tool server, which checks the repository against the project's scope first.</p>
+
+      <h2>6. Every action is checked</h2>
+      <p>Before each tool call, a guard classifies the action and looks it up in ALICE's rulebook:</p>
+      <ul>
+        <li><strong>In the job's scope:</strong> allowed. Editing the form and running the tests needs no one's permission; the job itself is the permission.</li>
+        <li><strong>A preview deploy:</strong> done, then mentioned in the report.</li>
+        <li><strong>A production release, spending, or an app store submission:</strong> refused for now, with one plain "Can I…?" message to the founders, while the worker carries on with everything else.</li>
+        <li><strong>Hard limits</strong>, such as force-pushing over the main branch or deleting a database: blocked, whoever asks.</li>
+      </ul>
+      <p>If the guard itself fails or times out, the action is refused. The safe answer is always no.</p>
+
+      <h2>7. A founder answers, only if asked</h2>
+      <p>A thumbs-up on ALICE's question approves it, and one yes covers that kind of action for the rest of the job. Spending money needs more than a thumbs-up: a signature from a founder's phone or Mac, unlocked with Face ID or Touch ID. ALICE can't produce that signature itself. Most jobs, including this one, never get here.</p>
+
+      <h2>8. The worker finishes</h2>
+      <p>The worker pushes a branch and opens a pull request through the tool server, then ends with a short summary of what it changed and what the founders need to know. If it's missing something it can't get itself, such as a password, it says so, and the job waits with a single text instead of guessing.</p>
+
+      <h2>9. An independent review</h2>
+      <p>Any job that changed something goes to a QA reviewer: a separate session, running at a different, higher-effort setting from the one that built it. The reviewer reads the change, runs the tests in a sandbox and ends with one of three verdicts: pass, changes needed, or blocked. If changes are needed, the worker gets one more go.</p>
+
+      <h2>10. Merge, and maybe go live</h2>
+      <p>On a pass, ALICE merges the pull request. If merging would put the change live, that counts as a production release, so it asks first, unless the founder's own words asked for it to go live.</p>
+
+      <h2>11. One "done" text</h2>
+      <p>The founder gets one message: the job's title, that QA has checked it, whether it's merged or live, and a link. That message is written by code from the job record, not by the model, so it can't overstate what happened. Replying "details?" brings back the worker's full report.</p>
+
+      <h2>When things go wrong</h2>
+      <p>A failed job is retried once on a stronger model setting. If it fails again, the task is rewritten into smaller steps and run once more. After that, the founder is told plainly what failed. Every attempt's time and cost is logged, and the next morning's summary includes it.</p>
+
+      <h2>Why it's built this way</h2>
+      <p>An AI with access to real code, hosting and app stores is only useful if you can let it get on with things. ALICE manages that by keeping the permission decisions out of the model's hands: the job sets the scope, the rulebook decides each action, code checks every answer, and the few decisions that really matter still go to a person.</p>
+      <div class="cta"><strong>Want an AI agent like this for your business?</strong> We build agents, tool connections and approval rules around how you already work. <a href="software#ai">See our AI integration work →</a></div>
+      </article>
+    </main>
+    <!-- site:footer -->
+<footer class="wl-ftr">
+  <div class="wl-ftr-wrap wl-ftr-grid">
+    <div class="wl-ftr-brand">
+      <a class="wl-logo" href="/">Web<em>-ly</em></a>
+      <p>Apps, software, websites and AI search for UK businesses.</p>
+    </div>
+    <div>
+      <p class="wl-ftr-h">Services</p>
+      <ul>
+        <li><a href="/software">Apps &amp; Software</a></li>
+        <li><a href="/web-design">Web Design</a></li>
+        <li><a href="/sentinel">SEO &amp; AI Search</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="wl-ftr-h">Company</p>
+      <ul>
+        <li><a href="/portfolio">Portfolio</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/contact">Contact Us</a></li>
+      </ul>
+    </div>
+    <div class="wl-ftr-touch">
+      <p class="wl-ftr-h">Get in Touch</p>
+      <p>Based in Berkshire, UK<br><a href="mailto:hello@web-ly.co.uk">hello@web-ly.co.uk</a></p>
+    </div>
+  </div>
+  <div class="wl-ftr-wrap wl-ftr-base">
+    <span>© <span class="js-year">2026</span> Webly Studio LTD</span>
+    <div class="wl-ftr-legal">
+      <a href="/privacy">Privacy Policy</a>
+      <a href="/terms">Terms of Service</a>
+    </div>
+  </div>
+</footer>
+<!-- /site:footer -->
+  <script src="/js/site.js" defer></script>
+</body>
+</html>

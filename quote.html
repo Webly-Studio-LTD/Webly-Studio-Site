@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Your Web-ly proposal</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{
+    --ink:#1d1d1f;--white:#ffffff;--bg-light:#f5f5f7;--bg-dark:#000000;--muted:#6e6e73;--line:#d2d2d7;
+    --accent:#0071e3;--accent-hover:#0077ed;
+    --muted-dark:#86868b;--line-dark:rgba(255,255,255,.16);
+    --sans:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif;
+    --ease:cubic-bezier(.16,1,.3,1);
+  }
+  body{font-family:var(--sans);font-size:15px;line-height:1.55;color:#fff;
+    background:var(--bg-dark);min-height:100vh;-webkit-font-smoothing:antialiased;
+    display:flex;justify-content:center;padding:32px 18px 64px}
+  .wrap{width:100%;max-width:560px}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:8px}
+
+  .brand{display:flex;align-items:center;gap:10px;margin-bottom:28px}
+  .mark{width:34px;height:34px;border-radius:9px;background:var(--accent);color:#fff;
+    font-weight:600;font-size:16px;letter-spacing:-.02em;
+    display:flex;align-items:center;justify-content:center}
+  .brand b{font-weight:600;letter-spacing:-.02em}
+  .brand b em{font-style:normal;color:var(--accent)}
+
+  h1{font-weight:600;font-size:30px;letter-spacing:-.015em;line-height:1.15;margin-bottom:6px}
+  .sub{color:var(--muted-dark);margin-bottom:26px}
+
+  .card{background:var(--ink);border:1px solid var(--line-dark);border-radius:14px;
+    padding:22px;margin-bottom:16px}
+  .card h2{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;
+    color:var(--muted-dark);margin-bottom:16px}
+
+  .upfront{display:flex;align-items:baseline;justify-content:space-between;gap:14px}
+  .upfront .amt{font-size:32px;font-weight:600;letter-spacing:-.02em}
+  .lock{display:inline-flex;align-items:center;gap:5px;font-size:12px;color:var(--muted-dark);
+    background:rgba(255,255,255,.06);border:1px solid var(--line-dark);border-radius:980px;padding:4px 10px}
+
+  .opt{display:flex;align-items:center;gap:13px;padding:14px;border:1px solid var(--line-dark);
+    border-radius:11px;background:rgba(255,255,255,.03);cursor:pointer;margin-bottom:9px;
+    transition:border-color .15s,background .15s}
+  .opt:last-child{margin-bottom:0}
+  .opt:hover{border-color:rgba(255,255,255,.32)}
+  .opt.on{border-color:var(--accent);background:rgba(0,113,227,.12)}
+  .opt.off{opacity:.5;cursor:default}
+  .opt.off:hover{border-color:var(--line-dark)}
+  .opt .body{flex:1;min-width:0}
+  .opt .n{font-weight:600}
+  .opt .d{font-size:13px;color:var(--muted-dark)}
+  .opt .p{font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
+
+  .dot{width:19px;height:19px;border-radius:50%;border:2px solid rgba(255,255,255,.32);flex-shrink:0;
+    position:relative;transition:border-color .15s}
+  .opt.on .dot{border-color:var(--accent)}
+  .opt.on .dot:after{content:'';position:absolute;inset:3px;border-radius:50%;background:var(--accent)}
+  .box{width:19px;height:19px;border-radius:6px;border:2px solid rgba(255,255,255,.32);flex-shrink:0;
+    position:relative;transition:border-color .15s,background .15s}
+  .opt.on .box{border-color:var(--accent);background:var(--accent)}
+  .opt.on .box:after{content:'';position:absolute;left:5px;top:1px;width:5px;height:10px;
+    border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
+
+  .qty{display:flex;align-items:center;gap:4px;flex-shrink:0}
+  .qty button{width:30px;height:30px;border-radius:8px;border:1px solid var(--line-dark);
+    background:rgba(255,255,255,.06);color:#fff;font-size:17px;cursor:pointer;line-height:1}
+  .qty button:hover{border-color:rgba(255,255,255,.32)}
+  .qty button:disabled{opacity:.4;cursor:default}
+  .qty span{min-width:24px;text-align:center;font-weight:700;font-variant-numeric:tabular-nums}
+
+  .total{background:rgba(255,255,255,.03);border:1px solid var(--line-dark);border-radius:14px;padding:20px 22px;margin-bottom:18px}
+  .trow{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+  .trow+.trow{margin-top:9px;padding-top:9px;border-top:1px solid var(--line-dark)}
+  .trow .k{color:var(--muted-dark)}
+  .trow .v{font-weight:700;font-size:19px;font-variant-numeric:tabular-nums}
+
+  .pay{width:100%;border:0;border-radius:980px;padding:16px;font-family:inherit;font-size:16px;
+    font-weight:600;color:#fff;background:var(--accent);cursor:pointer;letter-spacing:-.01em;
+    transition:background .2s}
+  .pay:hover{background:var(--accent-hover)}
+  .pay:disabled{opacity:.6;cursor:default}
+
+  .agree{display:flex;align-items:flex-start;gap:11px;cursor:pointer;margin-bottom:14px}
+  .agree .box{margin-top:1px}
+  .agree p{font-size:13px;color:var(--muted-dark);line-height:1.5}
+  .agree a{color:#fff;text-decoration:underline}
+  .field{width:100%;background:rgba(255,255,255,.06);border:1px solid var(--line-dark);
+    border-radius:9px;padding:11px 13px;color:#fff;font-family:inherit;font-size:14px;
+    margin-bottom:10px}
+  .field::placeholder{color:var(--muted-dark)}
+  .field:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+  .disc summary{font-size:13px;color:var(--muted-dark);cursor:pointer;list-style:none;
+    margin-bottom:10px;user-select:none}
+  .disc summary::-webkit-details-marker{display:none}
+  .disc summary:before{content:'+ ';color:var(--accent);font-weight:700}
+  .disc[open] summary:before{content:'\2212 '}
+  .disc:not([open]) summary{margin-bottom:0}
+  .foot{text-align:center;color:var(--muted-dark);font-size:13px;margin-top:16px;line-height:1.7}
+  .err{color:#fff;font-weight:600;text-align:center;margin-top:14px;font-size:14px;min-height:20px}
+
+  .state{text-align:center;padding:52px 20px}
+  .state .ico{width:56px;height:56px;border-radius:50%;background:rgba(255,255,255,.06);
+    border:1px solid var(--line-dark);display:flex;align-items:center;justify-content:center;
+    margin:0 auto 20px;font-size:26px}
+  .state h1{font-size:24px;margin-bottom:10px}
+  .state p{color:var(--muted-dark);max-width:360px;margin:0 auto}
+  .skel{height:15px;border-radius:6px;background:rgba(255,255,255,.06);margin-bottom:11px}
+
+  @media(max-width:420px){
+    h1{font-size:25px}
+    .upfront .amt{font-size:27px}
+    .opt{padding:12px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap" id="root">
+  <div class="brand"><div class="mark">W</div><b>Web-ly</b></div>
+  <div class="card"><div class="skel" style="width:60%"></div><div class="skel" style="width:85%"></div><div class="skel" style="width:40%"></div></div>
+</div>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var root=$('root');
+
+  /* The token comes from the path, not a query string, so it stays out of referrer
+     headers on any link this page carries. */
+  var TOKEN=(location.pathname.match(/\/quote\/([0-9a-f]{32})/i)||[])[1]||'';
+  var Q=null;                       /* what the server told us */
+  var CH={plan:'maintenance',seo:false,beacon:false,mailbox:0};   /* their choices */
+  var AGREE=false,SIGNER='',DISCOUNT='';   /* Sentinel SEO Services Agreement, when needed */
+  var busy=false;
+
+  /* The Sentinel agreement only applies when SEO is actually part of the order —
+     standalone Standard/maintenance clients never see it. */
+  function needsContract(){return CH.plan==='max'||CH.seo}
+  function canPay(){return !needsContract()||(AGREE&&SIGNER.trim().length>0)}
+
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){
+    return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+  function gbp(p){
+    var n=(p||0)/100;
+    return '£'+n.toLocaleString('en-GB',{minimumFractionDigits:n%1?2:0,maximumFractionDigits:2});
+  }
+
+  function brand(){return '<div class="brand"><div class="mark">W</div><b>Web<em>-ly</em></b></div>'}
+
+  function showState(icon,title,msg){
+    root.innerHTML=brand()+'<div class="card"><div class="state"><div class="ico">'+icon+'</div>'+
+      '<h1>'+esc(title)+'</h1><p>'+esc(msg)+'</p></div></div>';
+  }
+
+  /* Prices come from Stripe via the server. If one is missing the product simply isn't
+     offered, rather than being shown at a price we invented. */
+  function price(k){return Q&&Q.prices?Q.prices[k]:null}
+  function has(k){return price(k)!=null}
+
+  function monthly(){
+    var t=price(CH.plan)||0;
+    if(CH.plan!=='max'){
+      if(CH.seo)t+=price('seo')||0;
+      if(CH.beacon)t+=price('beacon')||0;
+    }
+    t+=(price('mailbox')||0)*CH.mailbox;
+    return t;
+  }
+
+  function render(){
+    var isMax=CH.plan==='max';
+    var fee=Q.setup_fee_pence||0;
+    var hello=Q.first_name?('Hi '+esc(Q.first_name)+' — here'):'Here';
+
+    var planOpts='';
+    [['maintenance','Standard','Your site, hosted, maintained and kept up to date.'],
+     ['max','Max','Everything in Standard, plus Sentinel and Beacon included.']]
+    .forEach(function(p){
+      if(!has(p[0]))return;
+      planOpts+='<div class="opt'+(CH.plan===p[0]?' on':'')+'" role="radio" tabindex="0" aria-checked="'+(CH.plan===p[0])+'" data-plan="'+p[0]+'">'+
+        '<div class="dot"></div><div class="body"><div class="n">'+p[1]+'</div><div class="d">'+p[2]+'</div></div>'+
+        '<div class="p">'+gbp(price(p[0]))+'/mo</div></div>';
+    });
+
+    var addons='';
+    if(has('seo')){
+      addons+='<div class="opt'+(isMax?' off':(CH.seo?' on':''))+'" role="checkbox" tabindex="'+(isMax?-1:0)+'" aria-checked="'+(isMax||CH.seo)+'" data-addon="seo">'+
+        '<div class="box"'+(isMax?' style="border-color:var(--accent);background:var(--accent)"':'')+'></div>'+
+        '<div class="body"><div class="n">Sentinel — SEO &amp; AI search</div>'+
+        '<div class="d">'+(isMax?'Included in Max':'Get found on Google and in AI answers.')+'</div></div>'+
+        '<div class="p">'+(isMax?'Included':gbp(price('seo'))+'/mo')+'</div></div>';
+    }
+    if(has('beacon')){
+      addons+='<div class="opt'+(isMax?' off':(CH.beacon?' on':''))+'" role="checkbox" tabindex="'+(isMax?-1:0)+'" aria-checked="'+(isMax||CH.beacon)+'" data-addon="beacon">'+
+        '<div class="box"'+(isMax?' style="border-color:var(--accent);background:var(--accent)"':'')+'></div>'+
+        '<div class="body"><div class="n">Beacon — instant lead alerts</div>'+
+        '<div class="d">'+(isMax?'Included in Max':'Every enquiry on your phone the second it lands.')+'</div></div>'+
+        '<div class="p">'+(isMax?'Included':gbp(price('beacon'))+'/mo')+'</div></div>';
+    }
+    if(has('mailbox')){
+      addons+='<div class="opt'+(CH.mailbox?' on':'')+'" style="cursor:default">'+
+        '<div class="body"><div class="n">Extra mailboxes</div>'+
+        '<div class="d">Professional inboxes on your own domain.</div></div>'+
+        '<div class="qty"><button type="button" id="mb-" aria-label="One fewer mailbox"'+(CH.mailbox<=0?' disabled':'')+'>−</button>'+
+        '<span aria-live="polite">'+CH.mailbox+'</span>'+
+        '<button type="button" id="mb+" aria-label="One more mailbox"'+(CH.mailbox>=20?' disabled':'')+'>+</button></div>'+
+        '<div class="p" style="min-width:74px;text-align:right">'+gbp(price('mailbox'))+'/mo ea</div></div>';
+    }
+
+    root.innerHTML=brand()+
+      '<h1>Your proposal</h1>'+
+      '<p class="sub">'+hello+'’s everything we discussed for <strong>'+esc(Q.business_name)+'</strong>. '+
+        'Adjust the monthly side to suit you, then pay securely below.</p>'+
+      (fee>0?'<div class="card"><h2>To get started</h2><div class="upfront">'+
+        '<div><div class="amt">'+gbp(fee)+'</div><div class="d" style="color:var(--muted-dark);font-size:13px">Website build, one-time</div></div>'+
+        '<span class="lock">\u{1F512} Fixed</span></div></div>':'')+
+      '<div class="card"><h2>Monthly plan</h2><div role="radiogroup" aria-label="Monthly plan">'+planOpts+'</div></div>'+
+      (addons?'<div class="card"><h2>Add-ons</h2>'+addons+'</div>':'')+
+      contractCard()+
+      discountCard()+
+      '<div class="total">'+
+        (fee>0?'<div class="trow"><span class="k">Today</span><span class="v">'+gbp(fee)+'</span></div>':'')+
+        '<div class="trow"><span class="k">Then monthly</span><span class="v">'+gbp(monthly())+'</span></div>'+
+      '</div>'+
+      '<button class="pay" id="pay">'+(busy?'Taking you to checkout…':'Pay '+gbp(fee>0?fee:monthly())+' now')+'</button>'+
+      '<div class="err" id="err"></div>'+
+      '<p class="foot">Payments are handled by Stripe — we never see your card details.<br>'+
+        'Your monthly subscription can be changed or cancelled at any time.</p>';
+
+    wire();
+  }
+
+  function contractCard(){
+    if(!needsContract())return'';
+    return '<div class="card"><h2>Sentinel SEO Services Agreement</h2>'+
+      '<label class="agree">'+
+        '<div class="box'+(AGREE?' on':'')+'" style="'+(AGREE?'border-color:var(--accent);background:var(--accent)':'')+'" id="agree-box"></div>'+
+        '<p>I’ve read and agree to the <a href="/sentinel-agreement.html" target="_blank" rel="noopener">Sentinel SEO Services Agreement</a>, including the 12-month minimum term and, where a discount code is applied below, the 3-month free period and its cancellation window.</p>'+
+      '</label>'+
+      '<input class="field" id="signer" type="text" placeholder="Full legal name" value="'+esc(SIGNER)+'" autocomplete="name" style="margin-bottom:0">'+
+    '</div>';
+  }
+
+  /* Every order can take a code here — Stripe's own code box is switched off, so
+     codes are always checked by our server first. */
+  function discountCard(){
+    return '<div class="card"><details class="disc"'+(DISCOUNT?' open':'')+'><summary>Have a discount code?</summary>'+
+        '<input class="field" id="discount" type="text" placeholder="Discount code" value="'+esc(DISCOUNT)+'" style="margin-bottom:0" autocapitalize="characters">'+
+      '</details></div>';
+  }
+
+  function syncPayDisabled(){
+    var pay=$('pay');
+    if(pay)pay.disabled=busy||!canPay();
+  }
+
+  function wire(){
+    var agreeEl=root.querySelector('.agree');
+    if(agreeEl){
+      var goAgree=function(){AGREE=!AGREE;render()};
+      /* The label wraps a link to the full agreement text — a click there must navigate,
+         not toggle the checkbox underneath it. */
+      agreeEl.onclick=function(e){
+        if(e.target&&e.target.closest('a'))return;
+        e.preventDefault();goAgree();
+      };
+      agreeEl.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();goAgree()}};
+      agreeEl.tabIndex=0;
+      agreeEl.setAttribute('role','checkbox');
+      agreeEl.setAttribute('aria-checked',String(AGREE));
+    }
+    var signerEl=$('signer');
+    if(signerEl)signerEl.oninput=function(){SIGNER=signerEl.value;syncPayDisabled()};
+    var discountEl=$('discount');
+    if(discountEl)discountEl.oninput=function(){DISCOUNT=discountEl.value;syncPayDisabled()};
+
+    Array.prototype.forEach.call(root.querySelectorAll('[data-plan]'),function(el){
+      var go=function(){CH.plan=el.getAttribute('data-plan');render()};
+      el.onclick=go;
+      el.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}};
+    });
+    Array.prototype.forEach.call(root.querySelectorAll('[data-addon]'),function(el){
+      if(el.classList.contains('off'))return;          /* bundled into Max — not a choice */
+      var k=el.getAttribute('data-addon');
+      var go=function(){CH[k]=!CH[k];render()};
+      el.onclick=go;
+      el.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}};
+    });
+    var dec=$('mb-'),inc=$('mb+');
+    if(dec)dec.onclick=function(){CH.mailbox=Math.max(0,CH.mailbox-1);render()};
+    if(inc)inc.onclick=function(){CH.mailbox=Math.min(20,CH.mailbox+1);render()};
+    var pay=$('pay');
+    if(pay){pay.disabled=busy||!canPay();pay.onclick=payNow}
+  }
+
+  async function payNow(){
+    if(busy||!canPay())return;
+    busy=true;render();
+    $('err').textContent='';
+    try{
+      var r=await fetch('/api/portal-checkout',{method:'POST',headers:{'Content-Type':'application/json'},
+        body:JSON.stringify({action:'quote-pay',token:TOKEN,
+          plan:CH.plan,seo:CH.seo,beacon:CH.beacon,mailbox:CH.mailbox,
+          agree:AGREE,signer_name:SIGNER.trim(),discount_code:DISCOUNT.trim()})});
+      var j=await r.json().catch(function(){return{}});
+      if(!r.ok||!j.url)throw new Error(j.error||'Something went wrong. Please try again.');
+      window.location.href=j.url;
+    }catch(e){
+      busy=false;render();
+      $('err').textContent=e.message||'Something went wrong. Please try again.';
+    }
+  }
+
+  /* Stripe redirects back the instant the payment completes, but the webhook is what
+     actually marks the invoice paid — and it may be a second or two behind. Without
+     this, a customer who has just paid lands back on the form. Wait for the real state
+     rather than declaring success from a redirect we haven't verified. */
+  var returning=/[?&]paid=1/.test(location.search),tries=0;
+
+  async function load(){
+    if(!TOKEN)return showState('\u{1F517}','Proposal not found',
+      'This link doesn’t look right. Get in touch and we’ll send you a fresh one.');
+    try{
+      var r=await fetch('/api/portal-checkout',{method:'POST',headers:{'Content-Type':'application/json'},
+        body:JSON.stringify({action:'quote-get',token:TOKEN})});
+      var j=await r.json().catch(function(){return{}});
+
+      if(j.state==='paid')return showState('✓','Thank you',
+        'Your payment went through. We’ll be in touch within 48 hours to get started.');
+
+      if(returning){
+        /* Confirmed by Stripe, not yet by us. Poll for ~20s, then stop claiming
+           anything we can't see — but never send them back to the form. */
+        if(tries++<10){
+          showState('⏳','Payment received',
+            'Just confirming it with our payment provider — one moment.');
+          return setTimeout(load,2000);
+        }
+        return showState('✓','Payment received',
+          'Thanks — we have your payment. If anything looks wrong, get in touch and we’ll sort it.');
+      }
+
+      if(j.state!=='live')return showState('⏱','This proposal has expired',
+        'Get in touch and we’ll send you a fresh one.');
+
+      Q=j;
+      CH.plan=(j.quoted&&j.quoted.plan==='max')?'max':'maintenance';
+      CH.seo=!!(j.quoted&&j.quoted.seo);
+      CH.beacon=!!(j.quoted&&j.quoted.beacon);
+      CH.mailbox=Math.max(0,Math.min(20,parseInt(j.quoted&&j.quoted.mailbox,10)||0));
+      render();
+    }catch(e){
+      if(returning)return showState('✓','Payment received',
+        'Thanks — we have your payment. We’ll be in touch shortly.');
+      showState('⚠','Couldn’t load your proposal',
+        'Please refresh, or get in touch and we’ll help.');
+    }
+  }
+
+  load();
+})();
+</script>
+</body>
+</html>

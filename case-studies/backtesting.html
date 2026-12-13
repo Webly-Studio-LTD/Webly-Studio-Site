@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta name="description" content="How Web-ly built an internal backtesting platform: a clean price-data pipeline, a replay engine checked against MetaTrader, and testing that can&#x27;t cherry-pick. Engineering only."/>
+<link rel="canonical" href="https://www.web-ly.co.uk/case-studies/backtesting"/>
+<meta property="og:title" content="A backtesting platform for trading bots | Web-ly case study"/>
+<meta property="og:description" content="How Web-ly built an internal backtesting platform: a clean price-data pipeline, a replay engine checked against MetaTrader, and testing that can&#x27;t cherry-pick. Engineering only."/>
+<meta property="og:url" content="https://www.web-ly.co.uk/case-studies/backtesting"/>
+<meta property="og:type" content="article"/>
+<meta property="og:site_name" content="Web-ly"/>
+<meta property="og:image" content="https://www.web-ly.co.uk/assets/og-image.png"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta name="twitter:card" content="summary"/>
+<meta name="twitter:title" content="A backtesting platform for trading bots | Web-ly case study"/>
+<meta name="twitter:description" content="How Web-ly built an internal backtesting platform: a clean price-data pipeline, a replay engine checked against MetaTrader, and testing that can&#x27;t cherry-pick. Engineering only."/>
+<title>A backtesting platform for trading bots | Web-ly case study</title>
+<link rel="stylesheet" href="/css/case-study.css"/>
+<link rel="stylesheet" href="/css/site.css"/>
+</head>
+<body>
+<!-- site:header -->
+<header id="hdr" class="wl-hdr">
+  <div class="wl-nav">
+    <a class="wl-logo" href="/">Web<em>-ly</em></a>
+    <nav class="wl-links" id="wlLinks" aria-label="Main">
+      <a href="/" data-nav="home">Home</a>
+      <a href="/portfolio" data-nav="portfolio">Portfolio</a>
+      <a href="/blog/" data-nav="blog">Blog</a>
+      <a href="/contact" data-nav="contact">Contact Us</a>
+      <a class="wl-menu-only" href="/free-audit" data-nav="audit">Free SEO Audit</a>
+      <a class="wl-menu-only wl-menu-login" href="/portal">Login</a>
+    </nav>
+    <div class="wl-cta">
+      <a class="wl-audit" href="/free-audit" data-nav="audit">Free SEO Audit</a>
+      <a class="wl-login" href="/portal">Login</a>
+      <button class="wl-burger" id="wlBurger" type="button" aria-expanded="false" aria-controls="wlLinks" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<!-- /site:header -->
+<main>
+<section class="cs-hero">
+  <div class="wrap">
+    <div class="kicker">Case study · Internal research system</div>
+    <h1>A backtesting platform for trading bots.</h1>
+    <p class="lede">An internal system that replays automated trading strategies over years of minute-by-minute gold prices, tests them on data they were never tuned on, and lays every variant side by side in a dashboard.</p>
+    <div class="cs-facts">
+      <span><b>Type</b> Data pipeline + research tool</span>
+      <span><b>Status</b> Internal</span>
+      <span><b>Stack</b> Python · JavaScript · SVG</span>
+    </div>
+    <p class="cs-note">This is an engineering case study. It is not trading advice, and it makes no claims about returns.</p>
+  </div>
+</section>
+
+<section class="cs-sec">
+  <div class="wrap narrow">
+    <span class="cs-num">01 · The problem</span>
+    <h2>A good-looking backtest proves very little.</h2>
+    <p>It is easy to tune a trading strategy until it looks brilliant on past prices, and just as easy for that result to vanish on the next month of data. We wanted a way to test strategy ideas honestly: clean data, an engine whose numbers match the trading platform's own, and a testing process that can't quietly cherry-pick the winners.</p>
+  </div>
+</section>
+
+<section class="cs-sec light">
+  <div class="wrap">
+    <span class="cs-num">02 · What we built</span>
+    <h2>Data, engine, experiments and a dashboard.</h2>
+    <div class="cs-built">
+      <div><h3>A price-data pipeline</h3><p>Downloads one-minute bid and ask candles from a public historical feed, decodes the compressed files, joins and cleans them, and reports any day that is missing.</p></div>
+      <div><h3>A replay engine</h3><p>Replays each strategy minute by minute with the broker's own server time, trading sessions and Friday close, and can switch trading off around high-impact news.</p></div>
+      <div><h3>Experiments and a dashboard</h3><p>Generates strategy variants as grids of settings, runs them across separate periods, and shows every variant side by side in a local dashboard with hand-drawn SVG charts.</p></div>
+    </div>
+    <!-- TODO(screenshot): every view of the dashboard shows money figures. Add a screenshot only with every
+         amount masked, or a copy of the dashboard filled with placeholder values. -->
+  </div>
+</section>
+
+<section class="cs-sec">
+  <div class="wrap">
+    <span class="cs-num">03 · How it works</span>
+    <h2>From raw price files to a fair comparison.</h2>
+    <figure class="arch" aria-label="Backtesting platform architecture diagram">
+      <div class="arch-row">
+        <div class="arch-node"><div class="t">Data</div><b>Historical price feed</b><span>One file of one-minute bid and ask candles per day.</span></div>
+        <div class="arch-arrow"></div>
+        <div class="arch-node"><div class="t">Pipeline</div><b>Decode and clean</b><span>Python: decompress, join bid and ask, drop minutes when the market was closed.</span></div>
+        <div class="arch-arrow"></div>
+        <div class="arch-node"><div class="t">Engine</div><b>Replay</b><span>Indicators, server time, sessions and a news calendar.</span></div>
+        <div class="arch-arrow"></div>
+        <div class="arch-node"><div class="t">Output</div><b>Runs and dashboard</b><span>Every run saved as data, then compared in the dashboard.</span></div>
+      </div>
+      <div class="arch-band"><b>Hosting:</b> runs on one Mac; the dashboard is a small Python web server that only listens on the machine itself. <b>News calendar:</b> built from official release schedules (BLS, Census, BEA, the Federal Reserve). <b>AI services:</b> none.</div>
+      <figcaption>How the backtesting platform is put together (diagram)</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="cs-sec light">
+  <div class="wrap">
+    <span class="cs-num">04 · Tech stack</span>
+    <h2>Taken from the code.</h2>
+    <ul class="tags">
+      <li>Python</li><li>Shell scripts</li><li>LZMA binary decoding</li><li>CSV data sets</li><li>Python HTTP server</li><li>JavaScript</li><li>Hand-drawn SVG charts</li><li>MetaTrader 4 (for checking)</li>
+    </ul>
+  </div>
+</section>
+
+<section class="cs-sec">
+  <div class="wrap">
+    <span class="cs-num">05 · Engineering highlights</span>
+    <h2>The hard parts.</h2>
+    <div class="cs-hl">
+      <article>
+        <div class="n">1</div>
+        <div>
+          <h3>Clean data from raw binary files</h3>
+          <p class="muted">Bad data makes every result wrong.</p>
+          <ul>
+            <li>Each day's files are compressed binary records. The pipeline decodes them, keeps only minutes that have both a bid and an ask, and drops minutes where the market was closed and the feed simply repeated the last price.</li>
+            <li>Downloads are polite and resumable: a pause between files, and up to five passes with a back-off for anything that failed.</li>
+            <li>For a day not yet published as candles, it builds one-minute candles from the raw tick files. For the hour we checked, they matched the published candles exactly.</li>
+          </ul>
+        </div>
+      </article>
+      <article>
+        <div class="n">2</div>
+        <div>
+          <h3>An engine you can check</h3>
+          <p class="muted">Its numbers have to match the real platform's.</p>
+          <ul>
+            <li>The RSI indicator is calculated the way MetaTrader 4 does it, and was checked bar by bar against MetaTrader's own values.</li>
+            <li>A regression test makes sure the newer engine gives the same answers as the older one on the settings they share.</li>
+            <li>Broker server time is modelled, including its shift with the US clock change, so session hours and the Friday close fall on the right minute.</li>
+          </ul>
+        </div>
+      </article>
+      <article>
+        <div class="n">3</div>
+        <div>
+          <h3>Testing that can't cherry-pick</h3>
+          <p class="muted">Decide the rules first, then look at the data.</p>
+          <ul>
+            <li>The rule for choosing a shortlist was written down before the second test period was run, and that period was data no strategy had been tuned on.</li>
+            <li>One design had every number fixed before any test, so every period it ran on was out of sample.</li>
+            <li>Reports flag any result that depends on a handful of big trades, and each strategy copy runs with its own simulated account and margin limits.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="cs-sec light">
+  <div class="wrap">
+    <span class="cs-num">06 · Results</span>
+    <h2>What the platform did.</h2>
+    <p class="muted">Counted from the data sets and saved runs on 12 December 2026.</p>
+    <div class="cs-stats">
+      <div><b>678,774</b><span>one-minute candles of gold prices, January 2025 to November 2026</span></div>
+      <div><b>~970</b><span>backtest runs saved across the experiments</span></div>
+      <div><b>288</b><span>settings in the largest single parameter grid</span></div>
+      <div><b>3</b><span>separate test periods</span></div>
+    </div>
+    <p style="margin-top:28px">The most useful result was a negative one. Most strategies that looked good on the period they were picked on did not hold up on months they had never seen, and the design with every number fixed in advance failed its own pass mark. Catching that is the platform's whole job, and it did.</p>
+  </div>
+</section>
+
+<section class="cs-sec">
+  <div class="wrap">
+    <span class="cs-num">07 · Links</span>
+    <h2>Need a data pipeline or research tool?</h2>
+    <p class="muted">This platform is internal and its code is private. We build data pipelines, dashboards and testing tools for other businesses.</p>
+    <div class="btn-row">
+      <a class="btn btn-primary" href="/contact">Talk to us</a>
+      <a class="btn btn-outline" href="/portfolio#tools">Our tools and platforms</a>
+    </div>
+  </div>
+</section>
+</main>
+<!-- site:footer -->
+<footer class="wl-ftr">
+  <div class="wl-ftr-wrap wl-ftr-grid">
+    <div class="wl-ftr-brand">
+      <a class="wl-logo" href="/">Web<em>-ly</em></a>
+      <p>Apps, software, websites and AI search for UK businesses.</p>
+    </div>
+    <div>
+      <p class="wl-ftr-h">Services</p>
+      <ul>
+        <li><a href="/software">Apps &amp; Software</a></li>
+        <li><a href="/web-design">Web Design</a></li>
+        <li><a href="/sentinel">SEO &amp; AI Search</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="wl-ftr-h">Company</p>
+      <ul>
+        <li><a href="/portfolio">Portfolio</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/contact">Contact Us</a></li>
+      </ul>
+    </div>
+    <div class="wl-ftr-touch">
+      <p class="wl-ftr-h">Get in Touch</p>
+      <p>Based in Berkshire, UK<br><a href="mailto:hello@web-ly.co.uk">hello@web-ly.co.uk</a></p>
+    </div>
+  </div>
+  <div class="wl-ftr-wrap wl-ftr-base">
+    <span>© <span class="js-year">2026</span> Webly Studio LTD</span>
+    <div class="wl-ftr-legal">
+      <a href="/privacy">Privacy Policy</a>
+      <a href="/terms">Terms of Service</a>
+    </div>
+  </div>
+</footer>
+<!-- /site:footer -->
+<script src="/js/site.js" defer></script>
+</body>
+</html>

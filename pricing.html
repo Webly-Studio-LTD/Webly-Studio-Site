@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="robots" content="noindex"/>
+<title>Web-ly — Contact Us</title>
+<link rel="canonical" href="https://www.web-ly.co.uk/contact"/>
+<meta http-equiv="refresh" content="0; url=/contact"/>
+<script>window.location.replace("/contact");</script>
+<style>
+:root{
+  --ink:#1d1d1f; --white:#ffffff; --bg-light:#f5f5f7;
+  --muted:#6e6e73; --line:#d2d2d7; --accent:#0071e3;
+  --sans:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--white);color:var(--ink);font-family:var(--sans);min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px}
+a{color:inherit;text-decoration:none}
+.logo{font-weight:600;font-size:20px;letter-spacing:-.01em;display:block;margin-bottom:22px}
+.logo em{font-style:normal;color:var(--accent)}
+.spin{width:22px;height:22px;border-radius:50%;border:2px solid var(--line);border-top-color:var(--accent);margin:0 auto 18px;animation:sp .8s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+p{color:var(--muted);font-size:15px}
+p a{color:var(--accent)}
+@media (prefers-reduced-motion:reduce){.spin{animation:none}}
+</style>
+</head>
+<body>
+<div>
+  <a class="logo" href="/">Web<em>-ly</em></a>
+  <div class="spin" aria-hidden="true"></div>
+  <p>Redirecting to <a href="/contact">Contact Us</a>…</p>
+</div>
+</body>
+</html>

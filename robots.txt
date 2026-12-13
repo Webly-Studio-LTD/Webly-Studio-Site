@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.web-ly.co.uk/sitemap.xml

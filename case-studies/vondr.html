@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta name="description" content="How Web-ly built Vondr: an iPhone app that reads a car&#x27;s OBD-II port over Bluetooth or Wi-Fi and shows live boost gauges, with a Live Activity for the dash."/>
+<link rel="canonical" href="https://www.web-ly.co.uk/case-studies/vondr"/>
+<meta property="og:title" content="Vondr: live turbo gauges over OBD-II | Web-ly case study"/>
+<meta property="og:description" content="How Web-ly built Vondr: an iPhone app that reads a car&#x27;s OBD-II port over Bluetooth or Wi-Fi and shows live boost gauges, with a Live Activity for the dash."/>
+<meta property="og:url" content="https://www.web-ly.co.uk/case-studies/vondr"/>
+<meta property="og:type" content="article"/>
+<meta property="og:site_name" content="Web-ly"/>
+<meta property="og:image" content="https://www.web-ly.co.uk/assets/og-image.png"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta name="twitter:card" content="summary"/>
+<meta name="twitter:title" content="Vondr: live turbo gauges over OBD-II | Web-ly case study"/>
+<meta name="twitter:description" content="How Web-ly built Vondr: an iPhone app that reads a car&#x27;s OBD-II port over Bluetooth or Wi-Fi and shows live boost gauges, with a Live Activity for the dash."/>
+<title>Vondr: live turbo gauges over OBD-II | Web-ly case study</title>
+<link rel="stylesheet" href="/css/case-study.css"/>
+<link rel="stylesheet" href="/css/site.css"/>
+</head>
+<body>
+<!-- site:header -->
+<header id="hdr" class="wl-hdr">
+  <div class="wl-nav">
+    <a class="wl-logo" href="/">Web<em>-ly</em></a>
+    <nav class="wl-links" id="wlLinks" aria-label="Main">
+      <a href="/" data-nav="home">Home</a>
+      <a href="/portfolio" data-nav="portfolio">Portfolio</a>
+      <a href="/blog/" data-nav="blog">Blog</a>
+      <a href="/contact" data-nav="contact">Contact Us</a>
+      <a class="wl-menu-only" href="/free-audit" data-nav="audit">Free SEO Audit</a>
+      <a class="wl-menu-only wl-menu-login" href="/portal">Login</a>
+    </nav>
+    <div class="wl-cta">
+      <a class="wl-audit" href="/free-audit" data-nav="audit">Free SEO Audit</a>
+      <a class="wl-login" href="/portal">Login</a>
+      <button class="wl-burger" id="wlBurger" type="button" aria-expanded="false" aria-controls="wlLinks" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<!-- /site:header -->
+<main>
+<!-- TODO(founder): confirm the Live Activity has been seen on a real CarPlay Dashboard before this goes live. -->
+<section class="cs-hero">
+  <div class="wrap">
+    <div class="kicker">Case study · iPhone app</div>
+    <h1>Vondr: live turbo gauges from the OBD-II port.</h1>
+    <p class="lede">An iPhone app that turns an OBD-II adapter into live boost and engine gauges, with a glanceable boost readout as a Live Activity on the Lock Screen and, on iOS 26, the CarPlay Dashboard. Built by Web-ly, live on the App Store.</p>
+    <div class="cs-facts">
+      <span><b>Type</b> Mobile app + hardware link</span>
+      <span><b>Status</b> On the App Store</span>
+      <span><b>Stack</b> Expo · React Native · Swift</span>
+    </div>
+  </div>
+</section>
+
+<section class="cs-sec">
+  <div class="wrap narrow">
+    <span class="cs-num">01 · The problem</span>
+    <h2>Car diagnostics apps are built for engineers.</h2>
+    <p>Most OBD-II apps are diagnostics tools: powerful, but painful to set up and hard to read while driving. Vondr is built for owners of turbocharged cars and does one job: connect with no setup, and show the turbo in an instrument-cluster style display.</p>
+  </div>
+</section>
+
+<section class="cs-sec light">
+  <div class="wrap">
+    <span class="cs-num">02 · What we built</span>
+    <h2>Gauges, timers and a glance on the dash.</h2>
+    <div class="cs-built">
+      <div><h3>One-tap pairing</h3><p>Vondr looks for Bluetooth adapters first, then tries Wi-Fi adapters, connects on its own and reconnects if the link drops. A demo mode plays a scripted drive with no car.</p></div>
+      <div><h3>Live gauges</h3><p>Boost as the hero gauge, plus coolant, oil and intake temperatures, knock, RPM, timing, fuel trims and more, as needle, digital or bar gauges. Gauges your car doesn't support grey out instead of showing zero.</p></div>
+      <div><h3>Performance and sessions</h3><p>0–60 and quarter-mile timers, G-force and a horsepower estimate. Each drive is logged on the phone with its peak boost. Five languages, with bar/psi and °C/°F.</p></div>
+    </div>
+    <div class="cs-shots">
+      <figure><picture><source srcset="/assets/vondr.webp" type="image/webp"/><img src="/assets/vondr.jpg" width="1200" height="648" loading="lazy" decoding="async" alt="Vondr's gauge dashboard and performance screen"/></picture><figcaption>The gauge dashboard and the performance screen</figcaption></figure>
+      <!-- TODO(screenshot): the boost Live Activity on the Lock Screen or the CarPlay Dashboard, from a real drive. -->
+    </div>
+  </div>
+</section>
+
+<section class="cs-sec">
+  <div class="wrap">
+    <span class="cs-num">03 · How it works</span>
+    <h2>No server. The car, the adapter and the phone.</h2>
+    <figure class="arch" aria-label="Vondr architecture diagram">
+      <div class="arch-row">
+        <div class="arch-node"><div class="t">Car</div><b>OBD-II port</b><span>An ELM327 adapter reads the engine's live data.</span></div>
+        <div class="arch-arrow"></div>
+        <div class="arch-node"><div class="t">Link</div><b>Bluetooth LE or Wi-Fi</b><span>One command in flight at a time.</span></div>
+        <div class="arch-arrow"></div>
+        <div class="arch-node"><div class="t">App</div><b>Expo / React Native</b><span>Scheduler, parsing and smoothing; gauges drawn with Skia.</span></div>
+        <div class="arch-arrow"></div>
+        <div class="arch-node"><div class="t">Glance</div><b>Live Activity (Swift)</b><span>Boost on the Lock Screen, Dynamic Island and the CarPlay Dashboard (iOS 26).</span></div>
+      </div>
+      <div class="arch-band"><b>Storage:</b> on the phone only (settings and a SQLite drive log); no account and no back end. <b>Payments:</b> App Store subscriptions through RevenueCat. <b>AI services:</b> none.</div>
+      <figcaption>How Vondr is put together (diagram)</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="cs-sec light">
+  <div class="wrap">
+    <span class="cs-num">04 · Tech stack</span>
+    <h2>Taken from the code.</h2>
+    <ul class="tags">
+      <li>Expo</li><li>React Native (New Architecture)</li><li>React 19</li><li>TypeScript</li><li>Expo Router</li><li>Bluetooth LE</li><li>Wi-Fi TCP</li>
+      <li>Skia</li><li>Reanimated</li><li>Zustand</li><li>MMKV</li><li>SQLite</li><li>i18next</li><li>RevenueCat</li><li>Swift · ActivityKit · WidgetKit</li><li>EAS Build</li>
+    </ul>
+  </div>
+</section>
+
+<section class="cs-sec">
+  <div class="wrap">
+    <span class="cs-num">05 · Engineering highlights</span>
+    <h2>The hard parts.</h2>
+    <div class="cs-hl">
+      <article>
+        <div class="n">1</div>
+        <div>
+          <h3>Parsing OBD-II over a one-at-a-time link</h3>
+          <p class="muted">The adapter answers one command, then waits.</p>
+          <ul>
+            <li>An ELM327 adapter takes one command at a time and ends each answer with a prompt. Vondr stitches the Bluetooth chunks back together until the prompt arrives, and keeps exactly one command in flight.</li>
+            <li>On connect it switches off echo, spaces and headers and lets the adapter detect the car's protocol.</li>
+            <li>Boost is worked out from manifold pressure minus barometric pressure, which is read once at connect, then converted to psi or bar.</li>
+          </ul>
+        </div>
+      </article>
+      <article>
+        <div class="n">2</div>
+        <div>
+          <h3>Works with almost any adapter</h3>
+          <p class="muted">Cheap clones don't follow one standard.</p>
+          <ul>
+            <li>Bluetooth characteristics are found by what they can do (notify and write), not by fixed IDs, so adapters with one or two characteristics both work.</li>
+            <li>If the Bluetooth scan finds nothing, Vondr probes the addresses Wi-Fi adapters use on their own hotspots.</li>
+          </ul>
+        </div>
+      </article>
+      <article>
+        <div class="n">3</div>
+        <div>
+          <h3>A scheduler that keeps boost fast</h3>
+          <p class="muted">The link is slow, so the most important reading goes first.</p>
+          <ul>
+            <li>Boost is read every cycle; the other readings share the remaining slots by priority. Each one is smoothed, with a peak hold.</li>
+            <li>A reading is marked unavailable after three misses, and the connection is marked lost after three link errors.</li>
+            <li>In the background, Vondr reads only what the Live Activity shows, and updates it about once a second so iOS doesn't throttle it.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- TODO(founder): no Results section. There are no download, subscriber or rating figures yet (the App
+     Store shows "not enough ratings"). The template says to leave the section out until real numbers exist. -->
+
+<section class="cs-sec light">
+  <div class="wrap">
+    <span class="cs-num">06 · Links</span>
+    <h2>Try it.</h2>
+    <div class="btn-row">
+      <a class="btn btn-primary" href="https://apps.apple.com/gb/app/vondr/id6790192057" target="_blank" rel="noopener">Vondr on the App Store</a>
+      <a class="btn btn-outline" href="/vondr">Vondr at Web-ly</a>
+    </div>
+    <div class="cs-more">
+      <a href="/case-studies/horizn"><span class="kicker">Case study</span><h3>Horizn</h3><p>Group cruises on shared routes, with a live map and CarPlay.</p></a>
+      <a href="/portfolio"><span class="kicker">Portfolio</span><h3>Everything we've built</h3><p>Products, tools and client work.</p></a>
+    </div>
+  </div>
+</section>
+</main>
+<!-- site:footer -->
+<footer class="wl-ftr">
+  <div class="wl-ftr-wrap wl-ftr-grid">
+    <div class="wl-ftr-brand">
+      <a class="wl-logo" href="/">Web<em>-ly</em></a>
+      <p>Apps, software, websites and AI search for UK businesses.</p>
+    </div>
+    <div>
+      <p class="wl-ftr-h">Services</p>
+      <ul>
+        <li><a href="/software">Apps &amp; Software</a></li>
+        <li><a href="/web-design">Web Design</a></li>
+        <li><a href="/sentinel">SEO &amp; AI Search</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="wl-ftr-h">Company</p>
+      <ul>
+        <li><a href="/portfolio">Portfolio</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/contact">Contact Us</a></li>
+      </ul>
+    </div>
+    <div class="wl-ftr-touch">
+      <p class="wl-ftr-h">Get in Touch</p>
+      <p>Based in Berkshire, UK<br><a href="mailto:hello@web-ly.co.uk">hello@web-ly.co.uk</a></p>
+    </div>
+  </div>
+  <div class="wl-ftr-wrap wl-ftr-base">
+    <span>© <span class="js-year">2026</span> Webly Studio LTD</span>
+    <div class="wl-ftr-legal">
+      <a href="/privacy">Privacy Policy</a>
+      <a href="/terms">Terms of Service</a>
+    </div>
+  </div>
+</footer>
+<!-- /site:footer -->
+<script src="/js/site.js" defer></script>
+</body>
+</html>

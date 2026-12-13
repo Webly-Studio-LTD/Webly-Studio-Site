@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta name="description" content="Web-ly builds websites for small businesses in Berkshire. Affordable, fast, and built to get you found online. Get a free quote today."/>
+<link rel="canonical" href="https://www.web-ly.co.uk/web-design"/>
+<meta property="og:title" content="Web Design Berkshire | Web-ly – Affordable Websites"/>
+<meta property="og:description" content="Web-ly builds websites for small businesses in Berkshire. Affordable, fast, and built to get you found online. Get a free quote today."/>
+<meta property="og:url" content="https://www.web-ly.co.uk/web-design"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="Web-ly"/>
+<meta property="og:image" content="https://www.web-ly.co.uk/assets/og-image.png"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="Web-ly — apps, software & websites for growing businesses"/>
+<meta name="twitter:card" content="summary"/>
+<meta name="twitter:image" content="https://www.web-ly.co.uk/assets/og-image.png"/>
+<meta name="twitter:title" content="Web Design Berkshire | Web-ly – Affordable Websites"/>
+<meta name="twitter:description" content="Web-ly builds websites for small businesses in Berkshire. Affordable, fast, and built to get you found online. Get a free quote today."/>
+<title>Web Design Berkshire | Web-ly – Affordable Websites</title>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Web-ly",
+  "description": "Affordable web design, digital invitations, and custom software for small businesses in Berkshire and surrounding areas.",
+  "url": "https://www.web-ly.co.uk",
+  "email": "hello@web-ly.co.uk",
+  "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "Berkshire",
+    "addressCountry": "GB"
+  },
+  "areaServed": [
+    "Berkshire",
+    "Surrey",
+    "Hampshire",
+    "Oxfordshire",
+    "Buckinghamshire"
+  ],
+  "serviceType": [
+    "Web Design",
+    "Software Development",
+    "Digital Invitations"
+  ],
+  "priceRange": "££"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much does web design cost in Berkshire?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Our packages are £1,495 for Essential (a 3-page site), £2,995 for Growth (6 pages), and from £4,995 for Signature, which covers larger and e-commerce builds. Essential and Growth are fixed prices. Signature is quoted for your project, and you'll know the exact cost before any work begins, with no hidden fees."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does it take to build a website?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most small-business websites are designed, built and launched within 2–4 weeks. Larger e-commerce projects take a little longer. We agree a clear timeline at the start and keep you updated at every stage."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will my website work on mobile phones?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Always. Every site we build is fully responsive and mobile-first, so it looks and works perfectly on phones, tablets and desktops. Over half of UK web traffic is mobile, so we design for that screen first."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you help my site rank on Google?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Every build includes the SEO basics: fast load times, clean code, page titles and descriptions, and Google Search Console set up so your visibility can be tracked. Growth and Signature add advanced SEO and analytics, with on-page work targeting the local terms your customers actually search for."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you only work with businesses in Berkshire?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Berkshire is our home and our focus, but we work with businesses across the wider Thames Valley and beyond. Wherever you are, you get the same hands-on, locally-minded service."
+      }
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --ink:#1d1d1f;--white:#ffffff;--bg-light:#f5f5f7;--bg-dark:#000000;--muted:#6e6e73;--line:#d2d2d7;
+  --accent:#0071e3;--accent-hover:#0077ed;
+  --sans:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);--ease-tap:cubic-bezier(.4,0,.2,1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--white);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.47059;-webkit-font-smoothing:antialiased}
+::selection{background:var(--accent);color:#fff}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.band-light{background:var(--bg-light)}
+.band-dark{background:var(--bg-dark);color:#fff;--muted:#86868b;--line:rgba(255,255,255,.16)}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:44px;padding:0 24px;border-radius:980px;font-size:17px;white-space:nowrap;cursor:pointer;border:1px solid transparent;transition:background .25s var(--ease-tap),color .25s var(--ease-tap),border-color .25s var(--ease-tap),transform .25s var(--ease-tap)}
+.btn:hover{transform:translateY(-1px)}
+.btn:active{transform:translateY(0) scale(.96)}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:var(--accent-hover)}
+.btn-outline{background:transparent;border-color:var(--accent);color:var(--accent)}
+.btn-outline:hover{background:rgba(0,113,227,.06)}
+.band-dark .btn-outline{border-color:#fff;color:#fff}
+.band-dark .btn-outline:hover{background:rgba(255,255,255,.1)}
+.btn-row{display:flex;gap:16px;flex-wrap:wrap}
+
+
+
+
+
+
+
+
+
+
+
+section{position:relative}
+.tile{padding:96px 0 72px}
+.tile.center{text-align:center}
+.tile.center .wrap{max-width:680px}
+.kicker{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+h1{font-weight:600;font-size:clamp(38px,5.4vw,58px);line-height:1.06;letter-spacing:-.015em;margin:16px 0 14px}
+h1 em{font-style:normal;color:var(--muted)}
+h2{font-weight:600;font-size:clamp(28px,3.6vw,42px);line-height:1.08;letter-spacing:-.015em;margin:6px 0 12px}
+.lede,.sec-sub{color:var(--muted);font-size:19px;max-width:52ch}
+.center .lede,.center .sec-sub{margin:0 auto}
+.cas{opacity:0;animation:fadeUp 1s var(--ease) forwards}
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px) scale(.985);filter:blur(6px)}to{opacity:1;transform:none;filter:blur(0)}}
+.cas.c1{animation-delay:.05s}.cas.c2{animation-delay:.2s}.cas.c3{animation-delay:.35s}
+
+/* hero split — copy + stat mock (flat, hairline, no shadow) */
+.hero-split{display:grid;grid-template-columns:1fr .8fr;gap:56px;align-items:center}
+.statcard{border:1px solid var(--line);border-radius:16px;padding:28px}
+.statcard b{display:block;font-size:38px;font-weight:600;letter-spacing:-.02em;color:var(--accent)}
+.statcard span{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.mockshot{aspect-ratio:4/3;border-radius:16px;overflow:hidden;margin-bottom:20px}
+.mockshot img{width:100%;height:100%;object-fit:cover}
+
+/* process — bento-style flat hairline grid, no shadow */
+.bento{display:grid;grid-template-columns:repeat(12,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.bento>div{background:var(--white);padding:40px 34px}
+.bento .b8{grid-column:span 8}
+.bento .b4{grid-column:span 4}
+.bento .b5{grid-column:span 5}
+.bento .b7{grid-column:span 7}
+.bento h3{font-size:22px;font-weight:600;margin-bottom:10px}
+.bento p{color:var(--muted);font-size:15px;max-width:44ch}
+.bento .dark{background:var(--bg-dark);color:#fff}
+.bento .dark p{color:#86868b}
+.bento .n{font-size:12px;font-weight:600;color:var(--accent);letter-spacing:.06em;text-transform:uppercase;margin-bottom:10px}
+
+/* testimonials — flat hairline rows */
+.testi{display:grid;grid-template-columns:repeat(3,1fr)}
+.testi>div{padding:44px 30px;border-top:1px solid var(--line)}
+.testi>div:not(:last-child){border-right:1px solid var(--line)}
+.stars{color:var(--accent);font-size:14px;letter-spacing:2px;margin-bottom:16px}
+.testi p{font-size:15px;margin-bottom:20px}
+.testi .who b{display:block;font-size:14px}
+.testi .who span{font-size:12.5px;color:var(--muted)}
+
+/* pricing — three flat tiers, accent border marks featured */
+.pricing3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.ptile{border:1px solid var(--line);border-radius:16px;padding:34px;display:flex;flex-direction:column}
+.ptile.featured{border-color:var(--accent);border-width:2px}
+.ptile .tier{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.ptile h3{font-size:23px;font-weight:600;margin-bottom:8px}
+.ptile .d{color:var(--muted);font-size:14.5px;margin-bottom:20px}
+.ptile .amt{font-size:40px;font-weight:600;letter-spacing:-.02em;margin-bottom:20px}
+.ptile ul{list-style:none;display:grid;gap:10px;margin-bottom:26px;flex:1}
+.ptile li{font-size:14.5px;padding-left:20px;position:relative;color:var(--ink)}
+.ptile li:before{content:'✓';position:absolute;left:0;color:var(--accent);font-weight:600}
+
+/* long-form region copy */
+.prose{max-width:760px}
+.prose p{color:var(--muted);font-size:16px;margin-bottom:16px}
+.prose h3{font-size:22px;font-weight:600;margin:36px 0 14px}
+.feat2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0}
+.feat2 div{border:1px solid var(--line);border-radius:14px;padding:24px}
+.feat2 h3{font-size:16px;font-weight:600;margin-bottom:8px}
+.feat2 p{color:var(--muted);font-size:14px;margin:0}
+.townlinks a{color:var(--accent);text-decoration:underline}
+.townlinks a:hover{text-decoration:none}
+
+.workgrid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:36px}
+.workgrid a{display:block;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#fff}
+.workgrid img{width:100%;height:auto;aspect-ratio:50/27;object-fit:cover;object-position:top}
+.workgrid span{display:block;padding:12px 16px;font-size:14px;color:var(--muted)}
+@media(max-width:760px){.workgrid{grid-template-columns:1fr}}
+/* faq */
+.faq{max-width:760px}
+.faq details{border-top:1px solid var(--line);padding:22px 0}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:18px;gap:20px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;color:var(--muted);font-weight:400;font-size:22px;flex:none;transition:transform .25s var(--ease)}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p.a{color:var(--muted);margin-top:12px;font-size:15.5px;line-height:1.65}
+
+
+
+
+
+
+
+
+
+
+
+
+.reveal{opacity:0;transform:translateY(24px) scale(.98);filter:blur(4px);transition:opacity .9s var(--ease),transform .9s var(--ease),filter .9s var(--ease)}
+.reveal.in{opacity:1;transform:none;filter:blur(0)}
+
+@media(max-width:1020px){
+  
+  .hero-split{grid-template-columns:1fr}
+  .bento{grid-template-columns:1fr}
+  .bento .b8,.bento .b4,.bento .b5,.bento .b7{grid-column:span 1}
+  .testi{grid-template-columns:1fr}
+  .testi>div:not(:last-child){border-right:none}
+  .pricing3{grid-template-columns:1fr}
+  .feat2{grid-template-columns:1fr}
+  
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}html{scroll-behavior:auto}}
+</style>
+<link rel="stylesheet" href="/css/site.css"/>
+</head>
+<body>
+
+<!-- site:header -->
+<header id="hdr" class="wl-hdr">
+  <div class="wl-nav">
+    <a class="wl-logo" href="/">Web<em>-ly</em></a>
+    <nav class="wl-links" id="wlLinks" aria-label="Main">
+      <a href="/" data-nav="home">Home</a>
+      <a href="/portfolio" data-nav="portfolio">Portfolio</a>
+      <a href="/blog/" data-nav="blog">Blog</a>
+      <a href="/contact" data-nav="contact">Contact Us</a>
+      <a class="wl-menu-only" href="/free-audit" data-nav="audit">Free SEO Audit</a>
+      <a class="wl-menu-only wl-menu-login" href="/portal">Login</a>
+    </nav>
+    <div class="wl-cta">
+      <a class="wl-audit" href="/free-audit" data-nav="audit">Free SEO Audit</a>
+      <a class="wl-login" href="/portal">Login</a>
+      <button class="wl-burger" id="wlBurger" type="button" aria-expanded="false" aria-controls="wlLinks" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<!-- /site:header -->
+
+<section class="tile">
+  <div class="wrap hero-split">
+    <div>
+      <div class="kicker cas c1">Bespoke Creative Solutions</div>
+      <h1 class="cas c1">Web Design for<br><em>Small Businesses in Berkshire</em></h1>
+      <p class="lede cas c2">We build custom websites for small businesses — clean, fast, and designed to work for you.</p>
+      <div class="btn-row cas c3" style="margin-top:26px">
+        <a class="btn btn-primary" href="pricing">View Packages</a>
+        <a class="btn btn-outline" href="portfolio">Our Portfolio</a>
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="mockshot"><img src="/assets/dancefit.webp" onerror="this.src='/assets/dancefit.jpg'" alt="A Web-ly-built client website"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band-light">
+  <div class="tile center" style="padding-bottom:0">
+    <div class="wrap">
+      <div class="kicker">The Process</div>
+      <h2>Four steps to your new digital home.</h2>
+    </div>
+  </div>
+  <div class="wrap" style="padding-bottom:96px">
+    <div class="bento reveal">
+      <div class="b8">
+        <div class="n">01</div>
+        <h3>Discovery &amp; Strategy</h3>
+        <p>We dive deep into your brand identity, target audience, and business goals to map out a strategic blueprint that ensures your site doesn't just look good, but performs flawlessly.</p>
+      </div>
+      <div class="b4 dark">
+        <div class="n" style="color:#fff">02</div>
+        <h3>Design Phase</h3>
+        <p>Custom design built around your brand — how it looks and how people use it.</p>
+      </div>
+      <div class="b5">
+        <div class="n">03</div>
+        <h3>Development</h3>
+        <p>Translating designs into a lightning-fast, mobile-optimised experience using clean code and modern frameworks.</p>
+      </div>
+      <div class="b7">
+        <div class="n">04</div>
+        <h3>Launch</h3>
+        <p>A seamless transition to your new home, complete with SEO optimisation and training.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band-light">
+  <div class="tile center" style="padding-bottom:56px">
+    <div class="wrap">
+      <div class="kicker">Curated Packages</div>
+      <h2>Transparent pricing.</h2>
+      <p class="sec-sub">Designed to scale with your business ambition.</p>
+    </div>
+  </div>
+  <div class="wrap" style="padding-bottom:96px">
+    <div class="pricing3 reveal">
+      <div class="ptile">
+        <div class="tier">The Boutique</div>
+        <h3>Essential</h3>
+        <p class="d">Perfect for new businesses needing a professional foothold.</p>
+        <div class="amt">£1,495</div>
+        <ul>
+          <li>Custom 3-Page Design</li>
+          <li>Mobile Responsive</li>
+          <li>Basic SEO Setup</li>
+          <li>Contact Form</li>
+        </ul>
+        <a class="btn btn-outline" href="contact">Get Started</a>
+      </div>
+      <div class="ptile featured">
+        <div class="tier">The Estate · Most Popular</div>
+        <h3>Growth</h3>
+        <p class="d">For businesses ready to expand their reach and conversion.</p>
+        <div class="amt">£2,995</div>
+        <ul>
+          <li>Custom 6-Page Design</li>
+          <li>Copywriting Support</li>
+          <li>Advanced SEO &amp; Analytics</li>
+          <li>Newsletter Integration</li>
+        </ul>
+        <a class="btn btn-primary" href="contact">Get Started</a>
+      </div>
+      <div class="ptile">
+        <div class="tier">The Manor</div>
+        <h3>Signature</h3>
+        <p class="d">Full-scale digital ecosystem for established brands.</p>
+        <div class="amt">£4,995+</div>
+        <ul>
+          <li>Unlimited Pages</li>
+          <li>E-commerce Capabilities</li>
+          <li>Brand Photography</li>
+          <li>Monthly Maintenance</li>
+        </ul>
+        <a class="btn btn-outline" href="contact">Enquire Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="tile" style="padding-bottom:24px">
+  <div class="wrap">
+    <div class="center" style="text-align:center">
+      <div class="kicker">Recent Work</div>
+      <h2>Sites we've designed and built.</h2>
+    </div>
+    <div class="workgrid reveal">
+      <a href="https://dancefitwithemily.org" target="_blank" rel="noopener"><picture><source srcset="/assets/dancefit.webp" type="image/webp"/><img src="/assets/dancefit.jpg" width="1200" height="648" loading="lazy" decoding="async" alt="The Dance Fit with Emily website"/></picture><span>Dance Fit with Emily · dancefitwithemily.org</span></a>
+      <a href="https://www.northboundvisuals.co.uk" target="_blank" rel="noopener"><picture><source srcset="/assets/northbound.webp" type="image/webp"/><img src="/assets/northbound.jpg" width="1200" height="648" loading="lazy" decoding="async" alt="The Northbound Visuals website"/></picture><span>Northbound Visuals · northboundvisuals.co.uk</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="tile">
+  <div class="wrap prose reveal">
+    <h2 style="margin-bottom:16px">Web Design in Berkshire, Built for Local Businesses.</h2>
+    <p>Web-ly is a Berkshire web design studio helping small businesses across the county win more customers online. Whether you run a café in Reading, a trades business in Bracknell or a boutique in Newbury, we build websites that load fast, rank well on Google and turn visitors into enquiries. Every site is bespoke — no templates, no page-builders, no bloat — and engineered to be fully responsive so it looks sharp on every phone, tablet and desktop.</p>
+    <p>As a local web design company we understand the Berkshire market: the towns you serve, the competitors you're up against and the customers you want to reach. That local focus is built into every project, from the copy we write to the search terms we optimise for. The result is a website that doesn't just look professional, but actively works as your hardest-working salesperson.</p>
+    <div class="feat2">
+      <div><h3>Responsive &amp; fast by default</h3><p>Mobile-first, hand-coded and optimised for Core Web Vitals so your pages load in a blink and Google rewards you for it.</p></div>
+      <div><h3>E-commerce that sells</h3><p>From a simple shop to a full online store, we build secure e-commerce web design in Berkshire with payments, stock and shipping handled.</p></div>
+      <div><h3>SEO from day one</h3><p>Clean code and the SEO basics in every build, with advanced on-page work and analytics on Growth and Signature, so you're found for the searches that bring in real business.</p></div>
+      <div><h3>A real local partner</h3><p>Talk to the person actually building your site. No call centres, no account managers — just clear, honest web design support.</p></div>
+    </div>
+    <h3>Areas we cover across Berkshire</h3>
+    <p class="townlinks">We design and build websites for businesses throughout Berkshire and the surrounding area, including
+      <a href="web-design-reading">Reading</a>,
+      <a href="web-design-bracknell">Bracknell</a>,
+      <a href="web-design-newbury">Newbury</a>,
+      <a href="web-design-maidenhead">Maidenhead</a>,
+      <a href="web-design-slough">Slough</a>,
+      <a href="web-design-wokingham">Wokingham</a>,
+      <a href="web-design-windsor">Windsor</a> and
+      <a href="web-design-ascot">Ascot</a>. Don't see your town? We work with businesses county-wide — <a href="contact">get in touch</a> and we'll help.</p>
+  </div>
+</section>
+
+<section class="band-light">
+  <div class="tile center" style="padding-bottom:56px">
+    <div class="wrap">
+      <div class="kicker">FAQs</div>
+      <h2>Web Design Berkshire — FAQs.</h2>
+      <p class="sec-sub">The questions Berkshire business owners ask us most.</p>
+    </div>
+  </div>
+  <div class="wrap" style="padding-bottom:96px">
+    <div class="faq reveal">
+      <details>
+        <summary>How much does web design cost in Berkshire?</summary>
+        <p class="a">Our packages are £1,495 for Essential (a 3-page site), £2,995 for Growth (6 pages), and from £4,995 for Signature, which covers larger and e-commerce builds. Essential and Growth are fixed prices. Signature is quoted for your project, and you'll know the exact cost before any work begins, with no hidden fees.</p>
+      </details>
+      <details>
+        <summary>How long does it take to build a website?</summary>
+        <p class="a">Most small-business websites are designed, built and launched within 2–4 weeks. Larger e-commerce projects take a little longer. We agree a clear timeline at the start and keep you updated at every stage.</p>
+      </details>
+      <details>
+        <summary>Will my website work on mobile phones?</summary>
+        <p class="a">Always. Every site we build is fully responsive and mobile-first, so it looks and works perfectly on phones, tablets and desktops. Over half of UK web traffic is mobile, so we design for that screen first.</p>
+      </details>
+      <details>
+        <summary>Do you help my site rank on Google?</summary>
+        <p class="a">Yes. Every build includes the SEO basics: fast load times, clean code, page titles and descriptions, and Google Search Console set up so your visibility can be tracked. Growth and Signature add advanced SEO and analytics, with on-page work targeting the local terms your customers actually search for.</p>
+      </details>
+      <details>
+        <summary>Do you only work with businesses in Berkshire?</summary>
+        <p class="a">Berkshire is our home and our focus, but we work with businesses across the wider Thames Valley and beyond. Wherever you are, you get the same hands-on, locally-minded service.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="band-dark">
+  <div class="tile center">
+    <div class="wrap">
+      <h2>Ready to build something <em style="color:#fff">meaningful</em> together?</h2>
+      <p class="sec-sub">Book a complimentary discovery call to discuss how we can transform your digital presence.</p>
+      <div class="btn-row" style="justify-content:center;margin-top:26px">
+        <a class="btn btn-primary" href="contact">Schedule Your Call</a>
+        <a class="btn btn-outline" href="portfolio">Our Portfolio</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- site:footer -->
+<footer class="wl-ftr">
+  <div class="wl-ftr-wrap wl-ftr-grid">
+    <div class="wl-ftr-brand">
+      <a class="wl-logo" href="/">Web<em>-ly</em></a>
+      <p>Apps, software, websites and AI search for UK businesses.</p>
+    </div>
+    <div>
+      <p class="wl-ftr-h">Services</p>
+      <ul>
+        <li><a href="/software">Apps &amp; Software</a></li>
+        <li><a href="/web-design">Web Design</a></li>
+        <li><a href="/sentinel">SEO &amp; AI Search</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="wl-ftr-h">Company</p>
+      <ul>
+        <li><a href="/portfolio">Portfolio</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/contact">Contact Us</a></li>
+      </ul>
+    </div>
+    <div class="wl-ftr-touch">
+      <p class="wl-ftr-h">Get in Touch</p>
+      <p>Based in Berkshire, UK<br><a href="mailto:hello@web-ly.co.uk">hello@web-ly.co.uk</a></p>
+    </div>
+  </div>
+  <div class="wl-ftr-wrap wl-ftr-base">
+    <span>© <span class="js-year">2026</span> Webly Studio LTD</span>
+    <div class="wl-ftr-legal">
+      <a href="/privacy">Privacy Policy</a>
+      <a href="/terms">Terms of Service</a>
+    </div>
+  </div>
+</footer>
+<!-- /site:footer -->
+
+<script>
+const hdr = document.getElementById('hdr');
+addEventListener('scroll', () => hdr.classList.toggle('scrolled', scrollY > 4), { passive: true });
+
+const io = new IntersectionObserver(es => es.forEach(en => {
+  if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+}), { threshold: 0.05, rootMargin: '0px 0px -8% 0px' });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+<script src="/js/site.js" defer></script>
+</body>
+</html>

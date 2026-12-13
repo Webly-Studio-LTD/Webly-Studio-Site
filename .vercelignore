@@ -1,0 +1,11 @@
+# The site is served from the repo root (vercel.json outputDirectory "."), so anything
+# uploaded can be fetched. Keep internal files out of the deployment.
+*.md
+db/
+docs/
+test/
+scripts/*
+!scripts/layout.mjs
+.env*
+.github/
+LICENSE

@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta name="description" content="How Web-ly built Horizn: group cruises on shared routes, a self-healing live map, and the same drive on the phone, CarPlay and Android Auto."/>
+<link rel="canonical" href="https://www.web-ly.co.uk/case-studies/horizn"/>
+<meta property="og:title" content="Horizn: a social driving app | Web-ly case study"/>
+<meta property="og:description" content="How Web-ly built Horizn: group cruises on shared routes, a self-healing live map, and the same drive on the phone, CarPlay and Android Auto."/>
+<meta property="og:url" content="https://www.web-ly.co.uk/case-studies/horizn"/>
+<meta property="og:type" content="article"/>
+<meta property="og:site_name" content="Web-ly"/>
+<meta property="og:image" content="https://www.web-ly.co.uk/assets/og-image.png"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta name="twitter:card" content="summary"/>
+<meta name="twitter:title" content="Horizn: a social driving app | Web-ly case study"/>
+<meta name="twitter:description" content="How Web-ly built Horizn: group cruises on shared routes, a self-healing live map, and the same drive on the phone, CarPlay and Android Auto."/>
+<title>Horizn: a social driving app | Web-ly case study</title>
+<link rel="stylesheet" href="/css/case-study.css"/>
+<link rel="stylesheet" href="/css/site.css"/>
+</head>
+<body>
+<!-- site:header -->
+<header id="hdr" class="wl-hdr">
+  <div class="wl-nav">
+    <a class="wl-logo" href="/">Web<em>-ly</em></a>
+    <nav class="wl-links" id="wlLinks" aria-label="Main">
+      <a href="/" data-nav="home">Home</a>
+      <a href="/portfolio" data-nav="portfolio">Portfolio</a>
+      <a href="/blog/" data-nav="blog">Blog</a>
+      <a href="/contact" data-nav="contact">Contact Us</a>
+      <a class="wl-menu-only" href="/free-audit" data-nav="audit">Free SEO Audit</a>
+      <a class="wl-menu-only wl-menu-login" href="/portal">Login</a>
+    </nav>
+    <div class="wl-cta">
+      <a class="wl-audit" href="/free-audit" data-nav="audit">Free SEO Audit</a>
+      <a class="wl-login" href="/portal">Login</a>
+      <button class="wl-burger" id="wlBurger" type="button" aria-expanded="false" aria-controls="wlLinks" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<!-- /site:header -->
+<main>
+<section class="cs-hero">
+  <div class="wrap">
+    <div class="kicker">Case study · iOS app</div>
+    <h1>Horizn: social driving, in real time.</h1>
+    <p class="lede">A driving app for car enthusiasts: group cruises on shared routes, a live map of your crew, recorded drives, and CarPlay. Built and run by Web-ly, live on the App Store.</p>
+    <div class="cs-facts">
+      <span><b>Type</b> Mobile app</span>
+      <span><b>Status</b> On the App Store</span>
+      <span><b>Stack</b> Expo · React Native · Supabase</span>
+    </div>
+  </div>
+</section>
+
+<section class="cs-sec">
+  <div class="wrap narrow">
+    <span class="cs-num">01 · The problem</span>
+    <h2>Driving with friends is hard to organise.</h2>
+    <p>For people who plan their week around a good drive, getting a group out together means group chats, shared pins and someone always getting lost. Horizn puts it in one app: plan a cruise, meet at a point, see everyone on a live map while you drive, and keep a record of every drive afterwards. Location is only shared during an active cruise, and there is a ghost mode.</p>
+  </div>
+</section>
+
+<section class="cs-sec light">
+  <div class="wrap">
+    <span class="cs-num">02 · What we built</span>
+    <h2>Cruises, a live map and the car screen.</h2>
+    <div class="cs-built">
+      <div><h3>Group cruises</h3><p>Create or join a cruise with a meet point and a lobby, follow the group on a live map, share one route, and send a breakdown alert to everyone in the cruise.</p></div>
+      <div><h3>Drives and directions</h3><p>Drive recording with distance, speed and the route traced, turn-by-turn directions with voice guidance, and saved routes.</p></div>
+      <div><h3>Social layer</h3><p>Clubs, meets, photo spots, a feed, friends, leaderboards, weekly challenges and monthly recaps, plus a Pro tier and live UK fuel prices.</p></div>
+    </div>
+    <div class="cs-shots">
+      <figure><picture><source srcset="/assets/horizn.webp" type="image/webp"/><img src="/assets/horizn.jpg" width="1600" height="864" loading="lazy" decoding="async" alt="The Horizn website, horizn-app.com"/></picture><figcaption>horizn-app.com, the app's own site</figcaption></figure>
+      <!-- TODO(screenshot): two in-app screenshots (live cruise map, CarPlay). Take the originals from
+           App Store Connect rather than linking Apple's copies. -->
+    </div>
+  </div>
+</section>
+
+<section class="cs-sec">
+  <div class="wrap">
+    <span class="cs-num">03 · How it works</span>
+    <h2>One back end, three screens.</h2>
+    <figure class="arch" aria-label="Horizn architecture diagram">
+      <div class="arch-row">
+        <div class="arch-node"><div class="t">App</div><b>Expo / React Native</b><span>iPhone app, with CarPlay and an Android Auto module.</span></div>
+        <div class="arch-arrow"></div>
+        <div class="arch-node"><div class="t">Back end</div><b>Supabase</b><span>Postgres with row-level security, scheduled jobs and Edge Functions for push, purchases and fuel prices.</span></div>
+        <div class="arch-arrow"></div>
+        <div class="arch-node"><div class="t">Real time</div><b>Supabase Realtime</b><span>Live positions, cruise tracks, notifications and friends.</span></div>
+        <div class="arch-arrow"></div>
+        <div class="arch-node"><div class="t">Maps</div><b>Maps and directions</b><span>react-native-maps with Google Directions; voice on the device.</span></div>
+      </div>
+      <div class="arch-band"><b>Hosting:</b> app builds and updates through Expo EAS; the marketing site is Next.js on Vercel. <b>Monitoring:</b> Sentry. <b>AI services:</b> none in the app; the site's blog is written by our <a href="/case-studies/sentinel" style="color:var(--accent)">Sentinel</a> platform.</div>
+      <figcaption>How Horizn is put together (diagram)</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="cs-sec light">
+  <div class="wrap">
+    <span class="cs-num">04 · Tech stack</span>
+    <h2>Taken from the code.</h2>
+    <ul class="tags">
+      <li>Expo</li><li>React Native</li><li>React 19</li><li>TypeScript</li><li>Expo Router</li><li>Supabase Postgres</li><li>Supabase Realtime</li>
+      <li>Edge Functions</li><li>pg_cron</li><li>react-native-maps</li><li>Google Directions</li><li>CarPlay</li><li>Android Auto (Kotlin)</li>
+      <li>Background location</li><li>In-app purchases</li><li>Sentry</li><li>EAS Build &amp; Update</li><li>Next.js (website)</li>
+    </ul>
+  </div>
+</section>
+
+<section class="cs-sec">
+  <div class="wrap">
+    <span class="cs-num">05 · Engineering highlights</span>
+    <h2>The hard parts.</h2>
+    <div class="cs-hl">
+      <article>
+        <div class="n">1</div>
+        <div>
+          <h3>Real-time sync that heals itself</h3>
+          <p class="muted">Long drives are hard on live connections.</p>
+          <ul>
+            <li>Every subscription gets its own channel name, which avoids a crash in the Supabase client that could get the app killed by iOS.</li>
+            <li>Live channels can drop silently on a long cruise, so the app reloads its state every time it comes back to the foreground.</li>
+            <li>Location updates are throttled: your position at most every 5 seconds or 25 metres, and the route trail every 10 seconds or 25 metres, so a cruise stays at a few hundred rows per driver.</li>
+          </ul>
+        </div>
+      </article>
+      <article>
+        <div class="n">2</div>
+        <div>
+          <h3>Shared routes for a whole group</h3>
+          <p class="muted">Many drivers, one line on the map.</p>
+          <ul>
+            <li>A cruise stores its route as waypoints and a polyline. Drivers who start within a quarter of a mile of the host are drawn as one shared line.</li>
+            <li>When a cruise ends, the server credits each driver's miles from their own recorded track.</li>
+            <li>A job that runs every minute tells the host when a friend is within a kilometre of the meet point.</li>
+          </ul>
+        </div>
+      </article>
+      <article>
+        <div class="n">3</div>
+        <div>
+          <h3>The same drive on the phone and the car screen</h3>
+          <p class="muted">CarPlay and Android Auto, from one app.</p>
+          <ul>
+            <li>The CarPlay map is built once, and its buttons change with the state of the drive: search, start a drive or cruise, invite, breakdown.</li>
+            <li>Android Auto has its own native Kotlin navigation, with unit tests for the maths, turn mapping and reroute timing.</li>
+            <li>Problems found on real test drives go into an issues log, and each fix stays open until a drive confirms it.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="cs-sec light">
+  <div class="wrap">
+    <span class="cs-num">06 · Results</span>
+    <h2>Live on the App Store.</h2>
+    <p class="muted">Horizn is on the App Store (version 1.5 on 12 December 2026), and its website carries 30 blog posts written and fact-checked by our Sentinel platform.</p>
+    <!-- TODO(founder): no download, user or drive counts are recorded anywhere we can check. Add real
+         figures here once they exist. Do not reuse the "2,840+ drivers" or "4.9 from 300+ ratings" figures. -->
+  </div>
+</section>
+
+<section class="cs-sec">
+  <div class="wrap">
+    <span class="cs-num">07 · Links</span>
+    <h2>Try it.</h2>
+    <div class="btn-row">
+      <a class="btn btn-primary" href="https://apps.apple.com/gb/app/horizn-drive-meets-cruise/id6764173460" target="_blank" rel="noopener">Horizn on the App Store</a>
+      <a class="btn btn-outline" href="https://www.horizn-app.com" target="_blank" rel="noopener">horizn-app.com</a>
+      <a class="btn btn-outline" href="/horizn">Horizn at Web-ly</a>
+    </div>
+    <div class="cs-more">
+      <a href="/case-studies/vondr"><span class="kicker">Case study</span><h3>Vondr</h3><p>Live turbo gauges from your car's OBD-II port.</p></a>
+      <a href="/portfolio"><span class="kicker">Portfolio</span><h3>Everything we've built</h3><p>Products, tools and client work.</p></a>
+    </div>
+  </div>
+</section>
+</main>
+<!-- site:footer -->
+<footer class="wl-ftr">
+  <div class="wl-ftr-wrap wl-ftr-grid">
+    <div class="wl-ftr-brand">
+      <a class="wl-logo" href="/">Web<em>-ly</em></a>
+      <p>Apps, software, websites and AI search for UK businesses.</p>
+    </div>
+    <div>
+      <p class="wl-ftr-h">Services</p>
+      <ul>
+        <li><a href="/software">Apps &amp; Software</a></li>
+        <li><a href="/web-design">Web Design</a></li>
+        <li><a href="/sentinel">SEO &amp; AI Search</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="wl-ftr-h">Company</p>
+      <ul>
+        <li><a href="/portfolio">Portfolio</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/contact">Contact Us</a></li>
+      </ul>
+    </div>
+    <div class="wl-ftr-touch">
+      <p class="wl-ftr-h">Get in Touch</p>
+      <p>Based in Berkshire, UK<br><a href="mailto:hello@web-ly.co.uk">hello@web-ly.co.uk</a></p>
+    </div>
+  </div>
+  <div class="wl-ftr-wrap wl-ftr-base">
+    <span>© <span class="js-year">2026</span> Webly Studio LTD</span>
+    <div class="wl-ftr-legal">
+      <a href="/privacy">Privacy Policy</a>
+      <a href="/terms">Terms of Service</a>
+    </div>
+  </div>
+</footer>
+<!-- /site:footer -->
+<script src="/js/site.js" defer></script>
+</body>
+</html>

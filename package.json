@@ -1,0 +1,17 @@
+{
+  "name": "web-ly",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "node scripts/layout.mjs && tailwindcss -i ./src/input.css -o ./style.css --minify",
+    "test": "node --test",
+    "lint": "eslint api js scripts test sw.js tailwind.config.js eslint.config.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "@tailwindcss/container-queries": "^0.1.1",
+    "@tailwindcss/forms": "^0.5.10",
+    "eslint": "^9.39.5",
+    "globals": "^17.15.0",
+    "tailwindcss": "^3.4.17"
+  }
+}

@@ -1,0 +1,87 @@
+/* Web-ly shared theme: header, footer and design tokens used by every page.
+   Source of truth for the site chrome. Pages get the markup from partials/ via
+   scripts/layout.mjs; do not restyle .wl-* classes in page-local CSS. */
+:root{
+  --wl-ink:#1d1d1f;
+  --wl-white:#ffffff;
+  --wl-bg-light:#f5f5f7;
+  --wl-muted:#6e6e73;
+  --wl-line:#d2d2d7;
+  --wl-accent:#0071e3;
+  --wl-accent-hover:#0077ed;
+  --wl-sans:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --wl-ease:cubic-bezier(.16,1,.3,1);
+  --wl-wrap:1120px;
+}
+
+/* Isolation: page-local CSS (element rules such as header{}, footer{}, h2{}, a{}) must not
+   restyle the shared chrome. Reset everything inside it to browser defaults; the .wl-* rules
+   below are more specific and set what the chrome needs. */
+.wl-hdr,.wl-hdr *,.wl-ftr,.wl-ftr *{all:revert}
+
+/* Tailwind pages: headings take the ink colour, accents stay blue (matches the home page). */
+h1.text-primary,h2.text-primary,h3.text-primary,h4.text-primary{color:var(--wl-ink)}
+
+/* The old dark theme's film-grain overlay does not belong on the light theme. */
+.grain-overlay{display:none}
+
+/* ---------- header ---------- */
+.wl-hdr{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.8);
+  -webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);
+  border-bottom:1px solid transparent;transition:border-color .4s var(--wl-ease);
+  font-family:var(--wl-sans);color:var(--wl-ink);-webkit-font-smoothing:antialiased}
+.wl-hdr.scrolled{border-color:var(--wl-line)}
+.wl-hdr *{box-sizing:border-box}
+.wl-hdr a{color:inherit;text-decoration:none}
+.wl-nav{display:flex;align-items:center;height:52px;max-width:var(--wl-wrap);margin:0 auto;padding:0 22px}
+.wl-logo{font-weight:600;font-size:19px;letter-spacing:-.01em;line-height:1;font-style:normal}
+.wl-logo em{font-style:normal;color:var(--wl-accent)}
+.wl-links{display:flex;gap:34px;margin:0 auto;font-size:13px}
+.wl-links a{opacity:.8;transition:opacity .2s,color .2s}
+.wl-links a:hover{opacity:1}
+.wl-links a.on{opacity:1;font-weight:600;color:var(--wl-accent)}
+.wl-links .wl-menu-only{display:none}
+.wl-cta{display:flex;align-items:center;gap:14px;font-size:13px}
+.wl-audit{padding:0 4px;opacity:.8;transition:opacity .2s}
+.wl-audit:hover,.wl-audit.on{opacity:1}
+.wl-login{display:inline-flex;align-items:center;height:30px;padding:0 14px;border-radius:980px;
+  border:1px solid var(--wl-accent);color:var(--wl-accent)!important;white-space:nowrap;transition:background .2s}
+.wl-login:hover{background:rgba(0,113,227,.08)}
+.wl-burger{display:none;width:34px;height:30px;border:0;background:none;cursor:pointer;position:relative;padding:0}
+.wl-burger span{position:absolute;left:8px;right:8px;height:1.5px;background:var(--wl-ink);transition:transform .25s var(--wl-ease)}
+.wl-burger span:first-child{top:11px}
+.wl-burger span:last-child{top:18px}
+.wl-burger[aria-expanded="true"] span:first-child{transform:translateY(3.5px) rotate(45deg)}
+.wl-burger[aria-expanded="true"] span:last-child{transform:translateY(-3.5px) rotate(-45deg)}
+.wl-hdr a:focus-visible,.wl-burger:focus-visible,.wl-ftr a:focus-visible{outline:2px solid var(--wl-accent);outline-offset:3px;border-radius:4px}
+@media(max-width:1020px){
+  .wl-nav{justify-content:space-between}
+  .wl-cta .wl-audit,.wl-cta .wl-login{display:none}
+  .wl-burger{display:block}
+  .wl-links{display:none;position:absolute;top:52px;left:0;right:0;flex-direction:column;gap:0;margin:0;
+    padding:8px 22px 18px;background:rgba(255,255,255,.98);border-bottom:1px solid var(--wl-line);font-size:17px}
+  .wl-links.open{display:flex}
+  .wl-links a{padding:12px 0;border-bottom:1px solid var(--wl-line)}
+  .wl-links .wl-menu-only{display:block}
+  .wl-links a.wl-menu-login{margin-top:14px;padding:10px 0;text-align:center;border:1px solid var(--wl-accent);
+    border-radius:980px;color:var(--wl-accent)}
+}
+
+/* ---------- footer ---------- */
+.wl-ftr{background:var(--wl-bg-light);padding:56px 0 28px;font-family:var(--wl-sans);font-size:12px;
+  line-height:1.5;color:var(--wl-muted);-webkit-font-smoothing:antialiased;text-align:left}
+.wl-ftr *{box-sizing:border-box}
+.wl-ftr a{color:inherit;text-decoration:none;transition:color .2s}
+.wl-ftr a:hover{color:var(--wl-ink)}
+.wl-ftr-wrap{max-width:var(--wl-wrap);margin:0 auto;padding:0 22px}
+.wl-ftr-grid{display:grid;grid-template-columns:1.4fr .8fr .8fr 1fr;gap:40px;padding-bottom:32px;border-bottom:1px solid var(--wl-line)}
+.wl-ftr .wl-ftr-h{font-size:12px;font-weight:600;font-family:var(--wl-sans);text-transform:none;color:var(--wl-ink);margin:0 0 14px;letter-spacing:0;line-height:1.5}
+.wl-ftr ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.wl-ftr p{margin:0}
+.wl-ftr .wl-logo{color:var(--wl-ink)}
+.wl-ftr-brand p{margin-top:10px;max-width:30ch}
+.wl-ftr-touch a{color:var(--wl-accent)}
+.wl-ftr-base{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-top:20px}
+.wl-ftr-legal{display:flex;gap:22px}
+@media(max-width:1020px){.wl-ftr-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.wl-ftr-grid{grid-template-columns:1fr}}

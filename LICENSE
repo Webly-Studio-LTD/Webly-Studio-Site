@@ -1,0 +1,8 @@
+Copyright (c) 2026 Webly Studio Ltd. All rights reserved.
+
+This repository is published so that its code can be read. No licence is granted
+to copy, modify, distribute, or use any part of it, in whole or in part, without
+the prior written permission of Webly Studio Ltd.
+
+Third-party packages listed in package.json, and fonts loaded from Google Fonts,
+remain under their own licences.

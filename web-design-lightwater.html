@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Web Design Lightwater | Affordable Websites | Web-ly</title>
+<meta name="description" content="Web-ly builds websites for small businesses in Lightwater. Affordable, fast, and built to get you found online."/>
+<link rel="canonical" href="https://www.web-ly.co.uk/web-design-lightwater"/>
+<meta property="og:title" content="Web Design Lightwater | Affordable Websites | Web-ly"/>
+<meta property="og:description" content="Web-ly builds websites for small businesses in Lightwater. Affordable, fast, and built to get you found online."/>
+<meta property="og:url" content="https://www.web-ly.co.uk/web-design-lightwater"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="Web-ly"/>
+<meta property="og:image" content="https://www.web-ly.co.uk/assets/og-image.png"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="Web-ly — apps, software & websites for growing businesses"/>
+<meta name="twitter:card" content="summary"/>
+<meta name="twitter:image" content="https://www.web-ly.co.uk/assets/og-image.png"/>
+<meta name="twitter:title" content="Web Design Lightwater | Affordable Websites | Web-ly"/>
+<meta name="twitter:description" content="Web-ly builds websites for small businesses in Lightwater. Affordable, fast, and built to get you found online."/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Web-ly",
+  "description": "Affordable web design for small businesses in Lightwater. Web-ly builds professional websites that get you found online.",
+  "url": "https://www.web-ly.co.uk/web-design-lightwater",
+  "email": "hello@web-ly.co.uk",
+  "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "Berkshire",
+    "addressCountry": "GB"
+  },
+  "areaServed": {
+    "@type": "City",
+    "name": "Lightwater"
+  },
+  "serviceType": [
+    "Web Design",
+    "Software Development",
+    "Digital Invitations"
+  ],
+  "priceRange": "\u00a3\u00a3"
+}
+</script>
+<style>
+/* ============================================================
+   WEB-LY · APPLE-RULES REDESIGN — WEB-DESIGN-TOWN FAMILY, WAVE 5
+   local-SEO landing page for Lightwater, built from the
+   web-design-reading.html family exemplar's flat Apple.com visual
+   system: alternating light/dark bands, paired pill buttons, no
+   gradients, no shadows, no card chrome except the .mock device-
+   mockup panel. Hero composition, section order and dark-band
+   placement are bespoke to this page — dark band at ordinal
+   position 5 (areas).
+   ============================================================ */
+:root{
+  --ink:#1d1d1f;
+  --white:#ffffff;
+  --bg-light:#f5f5f7;
+  --bg-dark:#000000;
+  --muted:#6e6e73;
+  --line:#d2d2d7;
+  --accent:#0071e3;
+  --accent-hover:#0077ed;
+  --sans:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);
+  --ease-tap:cubic-bezier(.4,0,.2,1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--white);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.47059;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+::selection{background:var(--accent);color:#fff}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:var(--sans)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+
+.band-light{background:var(--bg-light)}
+.band-dark{background:var(--bg-dark);color:#fff;--muted:#86868b;--line:rgba(255,255,255,.16)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;height:44px;padding:0 22px;border-radius:980px;
+  font-size:17px;font-weight:400;line-height:1;white-space:nowrap;cursor:pointer;border:1px solid transparent;
+  transition:background .25s var(--ease-tap),color .25s var(--ease-tap),border-color .25s var(--ease-tap),transform .25s var(--ease-tap);
+  -webkit-tap-highlight-color:transparent}
+.btn:hover{transform:translateY(-1px)}
+.btn:active{transform:translateY(0) scale(.96);transition-duration:.1s}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:var(--accent-hover)}
+.btn-outline{background:transparent;border-color:var(--accent);color:var(--accent)}
+.btn-outline:hover{background:rgba(0,113,227,.06)}
+.band-dark .btn-outline{border-color:#fff;color:#fff}
+.band-dark .btn-outline:hover{background:rgba(255,255,255,.1)}
+.btn-row{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+
+
+
+
+
+
+
+
+
+
+
+
+.nav-toggle{display:none;background:none;border:none;color:var(--ink);cursor:pointer;padding:6px;margin-left:auto}
+.mnav{display:none;flex-direction:column;gap:2px;padding:8px 0 18px;border-top:1px solid var(--line)}
+.mnav a{padding:12px 4px;font-size:15px;opacity:.85}
+.mnav.open{display:flex}
+
+section{position:relative}
+.tile{padding:92px 0 76px;text-align:center}
+.tile .wrap{max-width:700px}
+.kicker{font-size:12px;font-weight:600;letter-spacing:.02em;text-transform:uppercase;color:var(--muted)}
+h1{font-weight:600;font-size:clamp(38px,5.2vw,58px);line-height:1.06;letter-spacing:-.015em;margin:18px 0 14px}
+h1 .b{color:var(--accent)}
+.band-dark h1 .b{color:#2997ff}
+h2{font-weight:600;font-size:clamp(30px,4vw,44px);line-height:1.08;letter-spacing:-.015em;margin:6px 0 12px}
+.lede,.sec-sub{color:var(--muted);font-size:19px;max-width:54ch;margin:0 auto}
+.cas{opacity:0;will-change:transform,opacity,filter;animation:fadeUp 1s var(--ease) forwards}
+@keyframes fadeUp{from{opacity:0;transform:translateY(22px) scale(.985);filter:blur(6px)}to{opacity:1;transform:none;filter:blur(0)}}
+.cas.c1{animation-delay:.05s}.cas.c2{animation-delay:.2s}.cas.c3{animation-delay:.35s}
+
+.mock{max-width:400px;margin:40px auto 0;border-radius:18px;background:var(--white);overflow:hidden;
+  box-shadow:0 30px 60px -20px rgba(0,0,0,.25);text-align:left;transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+.mock:hover{transform:translateY(-4px);box-shadow:0 40px 70px -20px rgba(0,0,0,.32)}
+.mock-bar{display:flex;gap:6px;padding:14px 16px;border-bottom:1px solid var(--line)}
+.mock-bar span{width:9px;height:9px;border-radius:50%;background:var(--line)}
+.mock-hero{height:108px;background:var(--bg-light);margin:18px 18px 0;border-radius:10px}
+.mock-lines{padding:18px 18px 0;display:grid;gap:8px}
+.mock-line{height:8px;border-radius:4px;background:var(--bg-light)}
+.mock-line.w1{width:72%}
+.mock-line.w2{width:46%}
+.mock-cta{width:128px;height:30px;border-radius:980px;background:var(--accent);margin:20px 18px}
+.band-dark .mock-bar{border-color:rgba(255,255,255,.16)}
+.band-dark .mock-hero,.band-dark .mock-line{background:var(--bg-light)}
+
+.hero-split .wrap{max-width:1120px}
+.hero-split .grid2{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;text-align:left}
+.hero-split h1{margin:14px 0 14px}
+.hero-split .lede{margin:0 0 26px;max-width:46ch}
+.hero-split .btn-row{justify-content:flex-start}
+.hero-split .mock{margin:0}
+.hero-split.mock-left .grid2{grid-template-columns:.95fr 1.05fr}
+.hero-split.mock-left .col-text{order:2}
+.hero-split.mock-left .col-mock{order:1}
+/* Grid columns may shrink below their content, so long town names wrap on phones. */
+.hero-split .grid2>*{min-width:0}
+.hero-split h1{overflow-wrap:break-word}
+
+.badge-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.badge{font-size:13px;color:var(--muted);background:var(--bg-light);border-radius:980px;padding:8px 16px}
+.band-dark .badge{background:rgba(255,255,255,.1);color:#fff}
+
+.applegrid{display:grid;grid-template-columns:1fr 1fr}
+.gtile{padding:80px 32px 60px;text-align:center;border-top:1px solid var(--line)}
+.gtile:nth-child(odd){border-right:1px solid var(--line)}
+.gtile .kicker{margin-bottom:14px}
+.gtile h3{font-weight:600;font-size:clamp(24px,2.8vw,30px);letter-spacing:-.01em;margin-bottom:8px}
+.gtile p{color:var(--muted);font-size:15.5px;max-width:36ch;margin:0 auto 22px}
+.ic{width:44px;height:44px;margin:0 auto 18px;display:flex;align-items:center;justify-content:center}
+.ic svg{width:26px;height:26px;stroke:var(--accent)}
+.band-dark .gtile{border-color:rgba(255,255,255,.16)}
+.band-dark .gtile .ic svg{stroke:#fff}
+.gtile .link{display:inline-flex;align-items:center;gap:7px;margin-top:0;color:var(--accent);font-weight:400;font-size:15px}
+.band-dark .gtile .link{color:#fff}
+
+.gshot{width:100%;aspect-ratio:50/27;object-fit:cover;object-position:top;border-radius:14px;margin-bottom:26px}
+
+.why-items{display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
+.why-item{text-align:left}
+.why-item h3{text-align:left;font-weight:600;font-size:20px;letter-spacing:-.01em;margin-bottom:8px}
+.why-item p{margin:0;text-align:left;color:var(--muted);font-size:15.5px}
+.why-item .ic{margin:0 0 18px}
+.band-dark .why-item .ic svg{stroke:#fff}
+
+.county{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:16px}
+.towns{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.town{white-space:nowrap;background:var(--bg-light);color:var(--ink);border-radius:980px;padding:8px 16px;font-size:13px;transition:background .2s}
+.town:hover{background:var(--line)}
+.town.hq{background:var(--accent);color:#fff}
+.town.hq:hover{background:var(--accent-hover)}
+.band-dark .town{background:rgba(255,255,255,.1);color:#fff}
+.band-dark .town:hover{background:rgba(255,255,255,.18)}
+.band-dark .town.hq{background:var(--accent)}
+#areas .wrap{max-width:760px}
+
+.faq-list{max-width:640px;margin:0 auto;text-align:left}
+.faq-row{padding:22px 0;border-top:1px solid var(--line)}
+.faq-row:last-child{border-bottom:1px solid var(--line)}
+.faq-row h3{font-weight:600;font-size:16px;margin-bottom:6px}
+.faq-row p{color:var(--muted);font-size:15px}
+.faq-row p a{color:var(--accent)}
+.band-dark .faq-row p a{color:#2997ff}
+.faq-row p a:hover{text-decoration:underline}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.reveal{opacity:0;transform:translateY(28px) scale(.98);filter:blur(4px);will-change:transform,opacity,filter;
+  transition:opacity .9s var(--ease),transform .9s var(--ease),filter .9s var(--ease)}
+.reveal.in{opacity:1;transform:none;filter:blur(0)}
+
+@media(max-width:1020px){
+  
+  
+  .nav-toggle{display:inline-flex;align-items:center;justify-content:center}
+  .applegrid{grid-template-columns:1fr}
+  .gtile:nth-child(odd){border-right:none}
+  .why-items{grid-template-columns:1fr}
+  
+  .hero-split .grid2{grid-template-columns:1fr;text-align:center}
+  .hero-split .btn-row{justify-content:center}
+  .hero-split .mock{margin:32px auto 0}
+  .hero-split.mock-left .col-text,.hero-split.mock-left .col-mock{order:initial}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<link rel="stylesheet" href="/css/site.css"/>
+</head>
+<body>
+
+<!-- site:header -->
+<header id="hdr" class="wl-hdr">
+  <div class="wl-nav">
+    <a class="wl-logo" href="/">Web<em>-ly</em></a>
+    <nav class="wl-links" id="wlLinks" aria-label="Main">
+      <a href="/" data-nav="home">Home</a>
+      <a href="/portfolio" data-nav="portfolio">Portfolio</a>
+      <a href="/blog/" data-nav="blog">Blog</a>
+      <a href="/contact" data-nav="contact">Contact Us</a>
+      <a class="wl-menu-only" href="/free-audit" data-nav="audit">Free SEO Audit</a>
+      <a class="wl-menu-only wl-menu-login" href="/portal">Login</a>
+    </nav>
+    <div class="wl-cta">
+      <a class="wl-audit" href="/free-audit" data-nav="audit">Free SEO Audit</a>
+      <a class="wl-login" href="/portal">Login</a>
+      <button class="wl-burger" id="wlBurger" type="button" aria-expanded="false" aria-controls="wlLinks" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<!-- /site:header -->
+
+<!-- ============ HERO — ordinal position 1 ============ -->
+<section class="hero band-light">
+  <div class="tile">
+    <div class="wrap">
+      <div class="kicker cas c1">Web Design &middot; Lightwater</div>
+      <h1 class="cas c1">Web Design for<br>Lightwater's <span class="b">Local Businesses.</span></h1>
+      <p class="lede cas c2">A quiet Surrey Heath village between Bagshot and Camberley, Lightwater is home to a close-knit community of independent businesses. Web-ly builds websites that help them stand out.</p>
+      <div class="btn-row cas c3">
+        <a class="btn btn-primary" href="/contact">Get a Free Quote</a>
+        <a class="btn btn-outline" href="/portfolio">View Our Work</a>
+      </div>
+      <div class="mock cas c3" aria-hidden="true">
+        <div class="mock-bar"><span></span><span></span><span></span></div>
+        <div class="mock-hero"></div>
+        <div class="mock-lines">
+          <div class="mock-line w1"></div>
+          <div class="mock-line w2"></div>
+        </div>
+        <div class="mock-cta"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHAT'S INCLUDED — ordinal position 2 ============ -->
+<section id="included" class="">
+  <div class="tile" style="padding-bottom:0">
+    <div class="wrap">
+      <div class="kicker">What's Included</div>
+      <h2>Everything Your Lightwater<br>Website Needs.</h2>
+    </div>
+  </div>
+  <div class="applegrid">
+    <div class="gtile reveal">
+      <div class="ic"><svg fill="none" stroke-width="1.7" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3.5 9h17M3.5 15h17M12 3a15 15 0 010 18M12 3a15 15 0 000 18"/></svg></div>
+      <h3>Custom Design</h3>
+      <p>A clean, mobile-first site built around your Lightwater business &mdash; never a bloated off-the-shelf template.</p>
+    </div>
+    <div class="gtile reveal">
+      <div class="ic"><svg fill="none" stroke-width="1.7" viewBox="0 0 24 24"><path d="M4 19l5-6 4 3 7-9"/><path d="M15 7h5v5"/></svg></div>
+      <h3>SEO Built In</h3>
+      <p>Every page is fast, structured and optimised to rank in local Lightwater search results from day one.</p>
+    </div>
+    <div class="gtile reveal">
+      <div class="ic"><svg fill="none" stroke-width="1.7" viewBox="0 0 24 24"><path d="M12 7v5l3 3"/><circle cx="12" cy="12" r="9"/></svg></div>
+      <h3>Fast Turnaround</h3>
+      <p>Most small business sites go from brief to launch in 2&ndash;4 weeks, without cutting corners on quality.</p>
+    </div>
+    <div class="gtile band-dark reveal">
+      <div class="ic"><svg fill="none" stroke-width="1.7" viewBox="0 0 24 24"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3M13 5l-2 14"/></svg></div>
+      <h3>Ongoing Support</h3>
+      <p>You'll work directly with us, not a call centre &mdash; and every project starts with a free SEO audit.</p>
+      <a class="link" href="/free-audit" style="display:inline-flex;align-items:center;gap:7px;margin-top:18px">Try a free SEO audit <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROOF — ordinal position 3 ============ -->
+<section id="proof" class="band-light">
+  <div class="tile" style="padding-bottom:0">
+    <div class="wrap">
+      <div class="kicker">Recent Work</div>
+      <h2>Real Websites for<br>Real Businesses.</h2>
+      <p class="sec-sub">A look at sites we've designed and built recently for businesses across Surrey Heath and the M3 corridor &mdash; the same care goes into every Lightwater project.</p>
+    </div>
+  </div>
+  <div class="applegrid" style="background:var(--white)">
+    <div class="gtile reveal">
+      <picture>
+        <source srcset="/assets/dancefit.webp" type="image/webp"/>
+        <img class="gshot" src="/assets/dancefit.jpg" alt="The Dance Fit with Emily website — Come and dance with us — dance fitness classes across Cheshire and Merseyside" loading="lazy" decoding="async"/>
+      </picture>
+      <h3>Dance Fit with Emily</h3>
+      <p>Award-nominated dance fitness &mdash; a booking-first site that fills classes without the back-and-forth.</p>
+      <a class="link" href="https://dancefitwithemily.org" target="_blank" rel="noopener">Visit dancefitwithemily.org <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="gtile reveal">
+      <picture>
+        <source srcset="/assets/northbound.webp" type="image/webp"/>
+        <img class="gshot" src="/assets/northbound.jpg" alt="The Northbound Visuals website — Films of cars, for the people who own them — automotive filmmaking in Berkshire" loading="lazy" decoding="async"/>
+      </picture>
+      <h3>Northbound Visuals</h3>
+      <p>Cinematic automotive filmmaking &mdash; a full-bleed showreel site that puts the work on screen first.</p>
+      <a class="link" href="https://www.northboundvisuals.co.uk" target="_blank" rel="noopener">Visit northboundvisuals.co.uk <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY WEB-LY — ordinal position 4 ============ -->
+<section id="whyus" class="">
+  <div class="wrap" style="padding:92px 22px 96px">
+    <div class="tile" style="padding:0 0 56px;text-align:left">
+      <div style="max-width:700px">
+        <div class="kicker">Why Web-ly</div>
+        <h2>The right choice for Lightwater businesses.</h2>
+      </div>
+    </div>
+    <div class="why-items">
+      <div class="why-item reveal">
+        <div class="ic"><svg fill="none" stroke-width="1.7" viewBox="0 0 24 24"><path d="M13 2 4 14h6l-1 9 9-13h-6z"/></svg></div>
+        <h3>Fast & Affordable</h3>
+        <p>Professional websites without the agency price tag &mdash; clear, transparent pricing for Lightwater budgets of every size.</p>
+      </div>
+      <div class="why-item reveal">
+        <div class="ic"><svg fill="none" stroke-width="1.7" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M20 20l-4.8-4.8"/></svg></div>
+        <h3>Built to Rank in Lightwater</h3>
+        <p>Every site we build is optimised to appear in local search results for Lightwater and the surrounding area.</p>
+      </div>
+      <div class="why-item reveal">
+        <div class="ic"><svg fill="none" stroke-width="1.7" viewBox="0 0 24 24"><path d="M4 13a8 8 0 1116 0" /><rect x="2" y="13" width="4.5" height="7" rx="2.2"/><rect x="17.5" y="13" width="4.5" height="7" rx="2.2"/></svg></div>
+        <h3>Personal Service</h3>
+        <p>You'll work directly with us, not a call centre &mdash; we're here to help your Lightwater business grow online.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AREAS SERVED — ordinal position 5 ============ -->
+<section id="areas" class="band-dark">
+  <div class="tile">
+    <div class="wrap">
+      <div class="kicker">Coverage</div>
+      <h2>Also Serving Nearby Areas.</h2>
+      <p class="sec-sub">Web-ly builds websites for small businesses right across Lightwater and the neighbouring Surrey Heath towns.</p>
+    </div>
+  </div>
+  <div class="wrap" style="padding-bottom:88px">
+    <div class="reveal">
+      <div class="county">Lightwater &amp; nearby</div>
+      <div class="towns">
+        <span class="town hq">Lightwater</span>
+        <a class="town" href="/web-design-bagshot">Bagshot</a>
+        <a class="town" href="/web-design-camberley">Camberley</a>
+        <a class="town" href="/web-design-windlesham">Windlesham</a>
+        <a class="town" href="/web-design-frimley">Frimley</a>
+        <a class="town" href="/web-design-sunningdale">Sunningdale</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ — ordinal position 6 ============ -->
+<section id="faq" class="band-light">
+  <div class="tile" style="padding-bottom:0">
+    <div class="wrap">
+      <div class="kicker">Questions</div>
+      <h2>Common Questions from<br>Lightwater Businesses.</h2>
+    </div>
+  </div>
+  <div class="wrap" style="padding:40px 22px 96px">
+    <div class="faq-list">
+      <div class="faq-row">
+        <h3>How much does web design cost in Lightwater?</h3>
+        <p>Web design costs vary depending on the size and complexity of your project. At Web-ly, we offer transparent, affordable pricing for Lightwater businesses with no hidden costs. <a href="/contact">Get in touch for a free quote.</a></p>
+      </div>
+      <div class="faq-row">
+        <h3>How long does it take to build a website for my Lightwater business?</h3>
+        <p>Most small business websites take 2&ndash;4 weeks from brief to launch. We work efficiently to get your Lightwater business online quickly without cutting corners on quality.</p>
+      </div>
+      <div class="faq-row">
+        <h3>Do you offer local SEO with web design in Lightwater?</h3>
+        <p>Yes &mdash; every website we build for Lightwater businesses is optimised for local search from the ground up, including meta tags, fast loading, mobile-first design, and local keyword targeting.</p>
+      </div>
+      <div class="faq-row">
+        <h3>Can you build an e-commerce website for my Lightwater business?</h3>
+        <p>Absolutely. We build e-commerce websites for Lightwater businesses of all sizes &mdash; from simple product catalogues to full online shops with payment processing and inventory management.</p>
+      </div>
+    </div>
+  </div>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much does web design cost in Lightwater?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Web design costs vary depending on the size and complexity of your project. At Web-ly, we offer transparent, affordable pricing for Lightwater businesses with no hidden costs. Get in touch for a free, no-obligation quote."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does it take to build a website for my Lightwater business?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most small business websites take 2\u20134 weeks from brief to launch. We work efficiently to get your Lightwater business online quickly without cutting corners on quality."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you offer local SEO with web design in Lightwater?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes \u2014 every website we build for Lightwater businesses is optimised for local search from the ground up, including meta tags, fast loading, mobile-first design, and local keyword targeting."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you build an e-commerce website for my Lightwater business?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Absolutely. We build e-commerce websites for Lightwater businesses of all sizes \u2014 from simple product catalogues to full online shops with payment processing and inventory management."
+      }
+    }
+  ]
+}
+</script>
+</section>
+
+<!-- ============ CLOSING CTA — ordinal position 7 ============ -->
+<section id="contact" class="band-light">
+  <div class="tile">
+    <div class="wrap">
+      <h2>Let's Build Your Lightwater<br>Website Today.</h2>
+      <p class="sec-sub">Affordable web design for small businesses in Lightwater. No jargon, no hidden costs &mdash; just a great website that works for you.</p>
+      <div class="btn-row" style="margin-top:28px">
+        <a class="btn btn-primary" href="/contact">Contact Us Today</a>
+        <a class="btn btn-outline" href="/portfolio">See Our Work</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- site:footer -->
+<footer class="wl-ftr">
+  <div class="wl-ftr-wrap wl-ftr-grid">
+    <div class="wl-ftr-brand">
+      <a class="wl-logo" href="/">Web<em>-ly</em></a>
+      <p>Apps, software, websites and AI search for UK businesses.</p>
+    </div>
+    <div>
+      <p class="wl-ftr-h">Services</p>
+      <ul>
+        <li><a href="/software">Apps &amp; Software</a></li>
+        <li><a href="/web-design">Web Design</a></li>
+        <li><a href="/sentinel">SEO &amp; AI Search</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="wl-ftr-h">Company</p>
+      <ul>
+        <li><a href="/portfolio">Portfolio</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/contact">Contact Us</a></li>
+      </ul>
+    </div>
+    <div class="wl-ftr-touch">
+      <p class="wl-ftr-h">Get in Touch</p>
+      <p>Based in Berkshire, UK<br><a href="mailto:hello@web-ly.co.uk">hello@web-ly.co.uk</a></p>
+    </div>
+  </div>
+  <div class="wl-ftr-wrap wl-ftr-base">
+    <span>© <span class="js-year">2026</span> Webly Studio LTD</span>
+    <div class="wl-ftr-legal">
+      <a href="/privacy">Privacy Policy</a>
+      <a href="/terms">Terms of Service</a>
+    </div>
+  </div>
+</footer>
+<!-- /site:footer -->
+
+<script>
+
+const hdr = document.getElementById('hdr');
+addEventListener('scroll', () => hdr.classList.toggle('scrolled', scrollY > 4), { passive: true });
+
+const io = new IntersectionObserver(es => es.forEach(en => {
+  if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+}), { threshold: 0.05, rootMargin: '0px 0px -8% 0px' });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+<script src="/js/site.js" defer></script>
+</body>
+</html>

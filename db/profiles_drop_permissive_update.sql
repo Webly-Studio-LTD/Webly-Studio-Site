@@ -1,0 +1,33 @@
+-- Migration: remove the permissive cross-profile UPDATE policy
+-- Supabase project: ylyzzukmqbptolcdlwna (Web-ly hub)
+-- Applied 2026-07-25.
+--
+-- APPLIED MANUALLY (dashboard SQL editor / Supabase MCP). No deploy step runs this.
+--
+-- WHY. public.profiles carried:
+--
+--   "Authenticated users can update all profiles"
+--     UPDATE using (auth.role() = 'authenticated')  with check NULL
+--
+-- which let ANY signed-in user PATCH ANY profile row — email, phone, business
+-- name — straight from the browser with the anon key. It made a nonsense of the
+-- Settings page's permission model, which gates contact details behind the
+-- `settings` area and writes them with the service key. Worse, the onboarding
+-- invoice flow reads the client's profile email to send them a payment link, so
+-- an attacker could redirect a live payment link to an address they control.
+--
+-- Nothing depended on it: the portal makes NO browser-side writes to profiles
+-- (every write goes through the service key, which bypasses RLS anyway), and the
+-- correct own-row policy already existed alongside it. It looks like leftover
+-- scaffolding from an early build.
+--
+-- After this, public.profiles has exactly:
+--   INSERT  "Users can insert own profile"          with check (auth.uid() = id)
+--   SELECT  "Authenticated users can view all ..."  using (auth.role() = 'authenticated')
+--   UPDATE  "Users can update own profile"          using (auth.uid() = id)
+--
+-- The SELECT policy is deliberately left alone — the portal lists people across
+-- tenants for admins, and profiles hold no credentials. Narrowing it is separate
+-- work with its own blast radius.
+
+drop policy if exists "Authenticated users can update all profiles" on public.profiles;

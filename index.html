@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta name="description" content="Berkshire app, software and web development, plus SEO. Web-ly builds mobile apps, custom software and websites for UK businesses."/>
+<link rel="canonical" href="https://www.web-ly.co.uk/"/>
+<meta property="og:title" content="App, Software &amp; Web Development + SEO in Berkshire | Web-ly"/>
+<meta property="og:description" content="Berkshire app, software and web development, plus SEO. Web-ly builds mobile apps, custom software and websites for UK businesses."/>
+<meta property="og:url" content="https://www.web-ly.co.uk/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="Web-ly"/>
+<meta property="og:image" content="https://www.web-ly.co.uk/assets/og-image.png"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="Web-ly — apps, software & websites for growing businesses"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:image" content="https://www.web-ly.co.uk/assets/og-image.png"/>
+<meta name="twitter:title" content="App, Software &amp; Web Development + SEO in Berkshire | Web-ly"/>
+<meta name="twitter:description" content="Berkshire app, software and web development, plus SEO. Web-ly builds mobile apps, custom software and websites for UK businesses."/>
+<title>App, Software &amp; Web Development + SEO in Berkshire | Web-ly</title>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Web-ly",
+  "description": "App development, software development, website design and SEO for businesses in Berkshire and across the UK.",
+  "url": "https://www.web-ly.co.uk",
+  "email": "hello@web-ly.co.uk",
+  "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "Berkshire",
+    "addressCountry": "GB"
+  },
+  "areaServed": [
+    "Berkshire",
+    "Surrey",
+    "Hampshire",
+    "Oxfordshire",
+    "Buckinghamshire"
+  ],
+  "serviceType": [
+    "App Development",
+    "Software Development",
+    "Web Design",
+    "SEO"
+  ],
+  "priceRange": "££"
+}
+</script>
+<style>
+/* ============================================================
+   WEB-LY · APPLE-RULES REDESIGN
+   original homepage structure & content · Apple.com's visual system:
+   flat alternating light/dark bands, true pill buttons (paired
+   solid+outline), full-bleed imagery, system font, no gradients,
+   no shadows, no card chrome.
+   ============================================================ */
+:root{
+  --ink:#1d1d1f;
+  --white:#ffffff;
+  --bg-light:#f5f5f7;
+  --bg-dark:#000000;
+  --muted:#6e6e73;
+  --line:#d2d2d7;
+  --accent:#0071e3;
+  --accent-hover:#0077ed;
+  --sans:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);
+  --ease-tap:cubic-bezier(.4,0,.2,1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--white);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.47059;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+::selection{background:var(--accent);color:#fff}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:var(--sans)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+
+/* ---------- band helpers — alternating light/dark, apple-style ---------- */
+.band-light{background:var(--bg-light)}
+.band-dark{background:var(--bg-dark);color:#fff;--muted:#86868b;--line:rgba(255,255,255,.16)}
+
+/* ---------- buttons — true apple pills, always paired ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;height:44px;padding:0 22px;border-radius:980px;
+  font-size:17px;font-weight:400;line-height:1;white-space:nowrap;cursor:pointer;border:1px solid transparent;
+  transition:background .25s var(--ease-tap),color .25s var(--ease-tap),border-color .25s var(--ease-tap),transform .25s var(--ease-tap);
+  -webkit-tap-highlight-color:transparent}
+.btn:hover{transform:translateY(-1px)}
+.btn:active{transform:translateY(0) scale(.96);transition-duration:.1s}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:var(--accent-hover)}
+.btn-outline{background:transparent;border-color:var(--accent);color:var(--accent)}
+.btn-outline:hover{background:rgba(0,113,227,.06)}
+.band-dark .btn-outline{border-color:#fff;color:#fff}
+.band-dark .btn-outline:hover{background:rgba(255,255,255,.1)}
+.btn-sm{height:36px;padding:0 18px;font-size:14px}
+.btn-row{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+
+/* ---------- nav — quiet, chromeless, exactly like apple's globalnav ---------- */
+
+
+
+
+
+
+
+
+
+
+
+
+/* ---------- tile scaffolding — centered head, huge type, generous air ---------- */
+section{position:relative}
+.tile{padding:96px 0 84px;text-align:center}
+.tile .wrap{max-width:680px}
+.kicker{font-size:12px;font-weight:600;letter-spacing:.02em;text-transform:uppercase;color:var(--muted)}
+h1{font-weight:600;font-size:clamp(40px,5.6vw,64px);line-height:1.05;letter-spacing:-.015em;margin:18px 0 14px}
+h1 .b{color:var(--accent)}
+h2{font-weight:600;font-size:clamp(32px,4.2vw,48px);line-height:1.07;letter-spacing:-.015em;margin:6px 0 12px}
+.lede,.sec-sub{color:var(--muted);font-size:19px;max-width:52ch;margin:0 auto}
+.lede strong{color:inherit;font-weight:600;opacity:1}
+.cas{opacity:0;will-change:transform,opacity,filter;animation:fadeUp 1s var(--ease) forwards}
+@keyframes fadeUp{from{opacity:0;transform:translateY(22px) scale(.985);filter:blur(6px)}to{opacity:1;transform:none;filter:blur(0)}}
+.cas.c1{animation-delay:.05s}.cas.c2{animation-delay:.2s}.cas.c3{animation-delay:.35s}
+
+/* ---------- hero — text tile, then full-bleed image, apple's exact pattern ---------- */
+.hero .tile{padding-bottom:56px}
+.hero .tile .wrap{max-width:900px}
+.hero-bleed{width:100%;background:var(--bg-light);overflow:hidden}
+.hero-bleed img{width:100%;height:min(62vw,640px);object-fit:cover;opacity:0;transform:scale(1.045);
+  transition:opacity 1.1s var(--ease),transform 1.4s var(--ease)}
+.hero-bleed img.in{opacity:1;transform:scale(1)}
+
+/* ---------- 2-col full-bleed grid — MacBook Air / iPad Pro row pattern ---------- */
+.applegrid{display:grid;grid-template-columns:1fr 1fr}
+.gtile{padding:88px 32px 64px;text-align:center;border-top:1px solid var(--line)}
+.gtile:nth-child(odd){border-right:1px solid var(--line)}
+.gtile .kicker{margin-bottom:14px}
+.gtile h3{font-weight:600;font-size:clamp(26px,3vw,34px);letter-spacing:-.01em;margin-bottom:8px}
+.gtile p{color:var(--muted);font-size:15.5px;max-width:36ch;margin:0 auto 22px}
+.gtile .ic{width:44px;height:44px;margin:0 auto 18px;display:flex;align-items:center;justify-content:center}
+.gtile .ic svg{width:26px;height:26px;stroke:var(--accent)}
+.band-dark .gtile .ic svg{stroke:#fff}
+
+/* ---------- 3-col variant for a 3-item row (Our Products) ---------- */
+.applegrid.cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.applegrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.applegrid.cols-3 .gtile{border-right:1px solid var(--line)}
+.applegrid.cols-3 .gtile:last-child{border-right:none}
+
+/* ---------- real product/client screenshots — flat, no shadow ---------- */
+.gshot{width:100%;height:auto;aspect-ratio:50/27;object-fit:cover;object-position:top;border-radius:14px;margin-bottom:26px}
+/* product screenshot sitting below the text, matching the .mock cards beside it */
+.gshot-mock{max-width:420px;margin:32px auto 0;border-radius:18px;box-shadow:0 30px 60px -20px rgba(0,0,0,.25)}
+.band-dark .gshot-mock{box-shadow:0 0 0 1px rgba(255,255,255,.14),0 30px 60px -20px rgba(0,0,0,.6)}
+
+/* product device mock — quiet, flat, floating below the text */
+.mock{max-width:420px;margin:32px auto 0;border-radius:18px;background:var(--white);overflow:hidden;
+  box-shadow:0 30px 60px -20px rgba(0,0,0,.25);text-align:left;transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+.mock:hover{transform:translateY(-4px);box-shadow:0 40px 70px -20px rgba(0,0,0,.32)}
+.band-dark .mock{background:#1d1d1f}
+.mock-map{position:relative;height:170px;overflow:hidden;background:var(--bg-light)}
+.band-dark .mock-map{background:#000}
+.mock-map svg{position:absolute;inset:0;width:100%;height:100%}
+.mock-map .route{fill:none;stroke:var(--accent);stroke-width:2.5;stroke-linecap:round;stroke-dasharray:7 9;animation:dash 2.6s linear infinite}
+.mock-note{margin-top:10px;font-size:11px;letter-spacing:.04em;color:var(--muted)}
+@keyframes dash{to{stroke-dashoffset:-32}}
+.mock-map .car{position:absolute;width:28px;height:28px;border-radius:50%;background:var(--accent);color:#fff;
+  display:flex;align-items:center;justify-content:center;left:58%;top:44%;transform:translate(-50%,-50%)}
+.mock-stats{display:flex;border-top:1px solid var(--line)}
+.mock-stats div{flex:1;padding:12px 16px}
+.mock-stats div+div{border-left:1px solid var(--line)}
+.mock-stats b{font-weight:600;font-size:16px;display:block}
+.mock-stats span{font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.mock-body{padding:20px;display:flex;gap:18px;align-items:center}
+.score-ring{position:relative;width:88px;height:88px;flex:none}
+.score-ring svg{transform:rotate(-90deg)}
+.score-ring circle{fill:none;stroke-width:7}
+.score-ring .track{stroke:var(--line)}
+.score-ring .val{stroke:var(--accent);stroke-linecap:round;stroke-dasharray:245;stroke-dashoffset:245;transition:stroke-dashoffset 1.4s var(--ease)}
+.score-ring b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:22px}
+.sent-rows{display:grid;gap:7px;flex:1}
+.sent-row{display:flex;align-items:center;gap:9px;background:var(--bg-light);border-radius:8px;padding:7px 11px;font-size:11.5px}
+.band-dark .sent-row{background:#141414}
+.sent-row .ok{width:15px;height:15px;border-radius:50%;background:rgba(0,113,227,.14);display:flex;align-items:center;justify-content:center;flex:none}
+.sent-row .ok svg{width:8px;height:8px;stroke:var(--accent);stroke-width:3}
+.sent-row span{color:var(--muted)}
+.sent-row em{margin-left:auto;font-style:normal;font-size:8.5px;font-weight:600;letter-spacing:.08em;color:var(--accent);white-space:nowrap}
+.gtile .link{display:inline-flex;align-items:center;gap:7px;margin-top:18px;color:var(--accent);font-weight:400;font-size:15px}
+
+
+/* ---------- big cta — full-bleed tile ---------- */
+
+/* ---------- footer — apple's minimal quiet chrome ---------- */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(28px) scale(.98);filter:blur(4px);will-change:transform,opacity,filter;
+  transition:opacity .9s var(--ease),transform .9s var(--ease),filter .9s var(--ease)}
+.reveal.in{opacity:1;transform:none;filter:blur(0)}
+.applegrid .gtile:nth-child(2).reveal,.applegrid .gtile:nth-child(4).reveal{transition-delay:.12s}
+
+/* 3-up products stack before the cards get too narrow for the mocks */
+@media(max-width:1200px){
+  .applegrid.cols-3{grid-template-columns:minmax(0,1fr)}
+  .applegrid.cols-3 .gtile{border-right:none}
+}
+
+@media(max-width:1020px){
+  
+  .applegrid{grid-template-columns:minmax(0,1fr)}
+  .gtile:nth-child(odd){border-right:none}
+  .applegrid.cols-3 .gtile{border-right:none}
+  
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  html{scroll-behavior:auto}
+}
+/* ---------- process strip ---------- */
+.process{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--white)}
+.process ol{list-style:none;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));max-width:1120px;margin:0 auto;padding:0 22px}
+.process li{padding:26px 16px 24px;border-right:1px solid var(--line);text-align:left}
+.process li:last-child{border-right:none}
+.process .n{font-size:12px;font-weight:600;color:var(--accent);letter-spacing:.04em}
+.process b{display:block;font-size:17px;font-weight:600;margin:4px 0 4px}
+.process span{display:block;font-size:13px;color:var(--muted);line-height:1.4}
+@media(max-width:1020px){.process ol{grid-template-columns:repeat(3,minmax(0,1fr))}.process li:nth-child(3){border-right:none}.process li:nth-child(-n+3){border-bottom:1px solid var(--line)}}
+@media(max-width:560px){.process ol{grid-template-columns:repeat(2,minmax(0,1fr))}.process li{border-right:none!important;border-bottom:1px solid var(--line)}.process li:nth-child(odd){border-right:1px solid var(--line)!important}}
+
+/* ---------- service cards: one layout, four equal cards ---------- */
+.svc-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;max-width:1120px;margin:0 auto;padding:0 22px 96px}
+.svc{display:flex;flex-direction:column;text-align:left;background:var(--bg-light);border-radius:18px;padding:28px 24px 24px}
+.svc .ic{width:40px;height:40px;border-radius:10px;background:#fff;display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+.svc .ic svg{width:22px;height:22px;stroke:var(--accent)}
+.svc h3{font-size:21px;font-weight:600;letter-spacing:-.01em;margin-bottom:8px}
+.svc p{font-size:15px;color:var(--muted);margin-bottom:16px}
+.svc ul{list-style:none;display:grid;gap:8px;margin-bottom:22px;font-size:14px}
+.svc li{padding-left:20px;position:relative}
+.svc li::before{content:"";position:absolute;left:2px;top:7px;width:8px;height:8px;border-radius:50%;border:1.5px solid var(--accent)}
+.svc .link{margin-top:auto;color:var(--accent);font-size:15px;display:inline-flex;align-items:center;gap:4px}
+@media(max-width:1020px){.svc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.svc-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* third client tile spans the row */
+#client-work .gtile.wide{grid-column:1/-1;border-right:none}
+#client-work .gtile.wide .gshot-mock{margin-top:0;margin-bottom:26px}
+
+/* link line under Our Products (plan 2) */
+.more-line{text-align:center;padding:36px 22px 0;font-size:17px}
+.more-line a{color:var(--accent);display:inline-flex;align-items:center;gap:4px}
+.more-line a:hover{text-decoration:underline}
+</style>
+<link rel="stylesheet" href="/css/site.css"/>
+</head>
+<body>
+
+<!-- nav — same links as web-ly.co.uk, restyled chromeless like apple's globalnav -->
+<!-- site:header -->
+<header id="hdr" class="wl-hdr">
+  <div class="wl-nav">
+    <a class="wl-logo" href="/">Web<em>-ly</em></a>
+    <nav class="wl-links" id="wlLinks" aria-label="Main">
+      <a class="on" href="/" data-nav="home" aria-current="page">Home</a>
+      <a href="/portfolio" data-nav="portfolio">Portfolio</a>
+      <a href="/blog/" data-nav="blog">Blog</a>
+      <a href="/contact" data-nav="contact">Contact Us</a>
+      <a class="wl-menu-only" href="/free-audit" data-nav="audit">Free SEO Audit</a>
+      <a class="wl-menu-only wl-menu-login" href="/portal">Login</a>
+    </nav>
+    <div class="wl-cta">
+      <a class="wl-audit" href="/free-audit" data-nav="audit">Free SEO Audit</a>
+      <a class="wl-login" href="/portal">Login</a>
+      <button class="wl-burger" id="wlBurger" type="button" aria-expanded="false" aria-controls="wlLinks" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<!-- /site:header -->
+
+<!-- ============ HERO — centered text tile, full-bleed image below ============ -->
+<section class="hero band-light">
+  <div class="tile">
+    <div class="wrap">
+      <div class="kicker cas c1">Berkshire App, Software &amp; Web Studio</div>
+      <h1 class="cas c1">Software, apps and websites,<br><span class="b">from concept to production.</span></h1>
+      <p class="lede cas c2">We take products from first idea to live release: planning, design, build, testing, launch and ongoing support, with AI built in where it adds value.</p>
+      <div class="btn-row cas c3">
+        <a class="btn btn-primary" href="/portfolio">View Our Work</a>
+        <a class="btn btn-outline" href="/contact">Start a Project</a>
+      </div>
+    </div>
+  </div>
+  <div class="hero-bleed"><img id="heroImg" src="/assets/hero.webp" alt="Web-ly web design studio serving small businesses across Berkshire" onerror="this.src='/assets/hero.jpg'" onload="this.classList.add('in')"></div>
+</section>
+
+<!-- ============ PROCESS STRIP ============ -->
+<section class="process" aria-label="How we work">
+  <ol>
+    <li><span class="n">01</span><b>Concept</b><span>Shape the idea, the users and what success looks like.</span></li>
+    <li><span class="n">02</span><b>Design</b><span>Screens and flows you can click through before we build.</span></li>
+    <li><span class="n">03</span><b>Build</b><span>Front end, back end and database, in small working steps.</span></li>
+    <li><span class="n">04</span><b>Test</b><span>Automated tests and checks on real devices.</span></li>
+    <li><span class="n">05</span><b>Launch</b><span>App Store, hosting and domains, handled for you.</span></li>
+    <li><span class="n">06</span><b>Support</b><span>Fixes, updates and new features after go-live.</span></li>
+  </ol>
+</section>
+
+
+<!-- ============ WHAT WE DO — four equal service cards ============ -->
+<section id="services">
+  <div class="tile" style="padding-bottom:48px">
+    <div class="wrap">
+      <div class="kicker">Our Expertise</div>
+      <h2>What We Do.</h2>
+    </div>
+  </div>
+  <div class="svc-grid">
+    <div class="svc reveal">
+      <div class="ic"><svg fill="none" stroke-width="1.7" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></div>
+      <h3>App Development</h3>
+      <p>iOS and cross-platform apps, from prototype to App Store release.</p>
+      <ul><li>Clickable prototype first</li><li>iPhone and cross-platform builds</li><li>TestFlight beta and App Store submission</li></ul>
+      <a class="link" href="/software">Learn more <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="svc reveal">
+      <div class="ic"><svg fill="none" stroke-width="1.7" viewBox="0 0 24 24"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3M13 5l-2 14"/></svg></div>
+      <h3>Software Development</h3>
+      <p>Custom platforms, dashboards, portals and AI integrations.</p>
+      <ul><li>Client portals and dashboards</li><li>AI agents and tool connections</li><li>Hosting, monitoring and support</li></ul>
+      <a class="link" href="/software">Learn more <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="svc reveal">
+      <div class="ic"><svg fill="none" stroke-width="1.7" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3.5 9h17M3.5 15h17M12 3a15 15 0 010 18M12 3a15 15 0 000 18"/></svg></div>
+      <h3>Web Design</h3>
+      <p>Fast, custom-built business websites.</p>
+      <ul><li>Custom design, no templates</li><li>Mobile-first and fast to load</li><li>Contact and booking forms</li></ul>
+      <a class="link" href="/web-design">Learn more <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="svc reveal">
+      <div class="ic"><svg fill="none" stroke-width="1.7" viewBox="0 0 24 24"><path d="M4 19l5-6 4 3 7-9"/><path d="M15 7h5v5"/></svg></div>
+      <h3>SEO &amp; AI Search</h3>
+      <p>Visibility in Google and in AI assistants such as ChatGPT.</p>
+      <ul><li>Free SEO Audit to start</li><li>Checks in Google and AI assistants</li><li>Fixes and content, handled</li></ul>
+      <a class="link" href="/free-audit">Learn more <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ OUR PRODUCTS — same full-bleed tile pattern, 3 up ============ -->
+<section id="products">
+  <div class="tile" style="padding-bottom:0">
+    <div class="wrap">
+      <div class="kicker">Our Products</div>
+      <h2>Things We've Built.</h2>
+      <p class="sec-sub">Products we designed, built and run ourselves.</p>
+    </div>
+  </div>
+  <div class="applegrid cols-3">
+    <div class="gtile band-dark reveal">
+      <span class="kicker">AI SEO Platform</span>
+      <h3 style="margin-top:6px">Sentinel</h3>
+      <p>AI-powered SEO that audits your site, checks whether AI assistants recommend your business, and drafts fixes for you to approve.</p>
+      <a class="link" href="/sentinel">Discover Sentinel <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <div class="mock">
+        <div class="mock-body">
+          <div class="score-ring">
+            <svg width="88" height="88" viewBox="0 0 96 96">
+              <circle class="track" cx="48" cy="48" r="39"/>
+              <circle class="val" id="sentScore" cx="48" cy="48" r="39"/>
+            </svg>
+            <b>94</b>
+          </div>
+          <div class="sent-rows">
+            <div class="sent-row"><span class="ok"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg></span><span>Meta descriptions rewritten</span><em>APPROVED</em></div>
+            <div class="sent-row"><span class="ok"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg></span><span>Recommended by an AI assistant</span><em>CHECKED</em></div>
+            <div class="sent-row"><span class="ok"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg></span><span>31 fixes this month</span><em>PUBLISHED</em></div>
+          </div>
+        </div>
+        <p class="mock-note">Example figures, for illustration</p>
+      </div>
+    </div>
+    <div class="gtile reveal">
+      <span class="kicker">iOS App</span>
+      <h3 style="margin-top:6px">Horizn</h3>
+      <p>Open-world driving, in real life. An iOS app that turns every mile into points, new places and friendly competition.</p>
+      <a class="link" href="/horizn">Discover Horizn <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <div class="mock">
+        <div class="mock-map">
+          <svg viewBox="0 0 480 190" preserveAspectRatio="none"><path class="route" d="M-10 160 C 90 150, 120 90, 210 100 S 330 65, 300 92 S 430 58, 500 30"/></svg>
+          <div class="car"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 17h14M6 17l1.2-5.4A2 2 0 019.15 10h5.7a2 2 0 011.95 1.6L18 17M7.5 20a1.5 1.5 0 100-3 1.5 1.5 0 000 3zm9 0a1.5 1.5 0 100-3 1.5 1.5 0 000 3z"/></svg></div>
+        </div>
+        <div class="mock-stats">
+          <div><b id="miB">128 mi</b><span>This drive</span></div>
+          <div><b>+2,140</b><span>Points</span></div>
+          <div><b>14</b><span>New places</span></div>
+        </div>
+        <p class="mock-note">Example figures, for illustration</p>
+      </div>
+    </div>
+    <div class="gtile reveal">
+      <span class="kicker">iOS App</span>
+      <h3 style="margin-top:6px">Vondr</h3>
+      <p>Turbo gauges for your car. An iPhone app that turns your OBD-II port into a live instrument cluster — boost, temps, sessions and timers.</p>
+      <a class="link" href="/vondr">Discover Vondr <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <picture>
+        <source srcset="/assets/vondr.webp" type="image/webp"/>
+        <img class="gshot gshot-mock" width="1200" height="648" src="/assets/vondr.jpg" alt="Vondr — live turbo boost, coolant, oil temp and RPM gauges on iPhone" loading="lazy" decoding="async"/>
+      </picture>
+    </div>
+  </div>
+  <p class="more-line"><a href="/portfolio#tools">We also build our own tools and platforms <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+</section>
+
+<!-- ============ BUILT FOR OUR CLIENTS — same 2-col grid pattern ============ -->
+<section id="client-work" class="band-light">
+  <div class="tile" style="padding-bottom:0">
+    <div class="wrap">
+      <div class="kicker">Powered by Web-ly</div>
+      <h2>Built for Our Clients.</h2>
+      <p class="sec-sub">Real businesses running on sites we designed, built and look after.</p>
+    </div>
+  </div>
+  <div class="applegrid" style="background:var(--white)">
+    <div class="gtile reveal">
+      <picture>
+        <source srcset="/assets/dancefit.webp" type="image/webp"/>
+        <img class="gshot" src="/assets/dancefit.jpg" alt="The Dance Fit with Emily website — Come and dance with us — dance fitness classes across Cheshire and Merseyside" loading="lazy" decoding="async"/>
+      </picture>
+      <h3>Dance Fit with Emily</h3>
+      <p>Award-nominated dance fitness across Cheshire and Merseyside — a booking-first site that fills classes without the back-and-forth.</p>
+      <a class="link" href="https://dancefitwithemily.org" target="_blank" rel="noopener">Visit dancefitwithemily.org <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="gtile reveal">
+      <picture>
+        <source srcset="/assets/northbound.webp" type="image/webp"/>
+        <img class="gshot" src="/assets/northbound.jpg" alt="The Northbound Visuals website — Films of cars, for the people who own them — automotive filmmaking in Berkshire" loading="lazy" decoding="async"/>
+      </picture>
+      <h3>Northbound Visuals</h3>
+      <p>Cinematic automotive filmmaking in Berkshire — a full-bleed showreel site that puts the work on screen before a word is read.</p>
+      <a class="link" href="https://www.northboundvisuals.co.uk" target="_blank" rel="noopener">Visit northboundvisuals.co.uk <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="gtile wide reveal">
+      <picture>
+        <source srcset="/assets/game-assistant.webp" type="image/webp"/>
+        <img class="gshot gshot-mock" width="1600" height="864" src="/assets/game-assistant.jpg" alt="Game Assistant — your game companion, with a GTA 6 countdown" loading="lazy" decoding="async"/>
+      </picture>
+      <h3>Game Assistant</h3>
+      <p>Your game companion — countdowns, confirmed news and straight answers for the games you're waiting on, starting with GTA 6.</p>
+      <a class="link" href="https://www.gameassistant.co.uk" target="_blank" rel="noopener">Visit gameassistant.co.uk <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BIG CTA — final dark band ============ -->
+<section id="contact" class="band-dark">
+  <div class="tile">
+    <div class="wrap">
+      <h2>Let's Build Something.</h2>
+      <p class="sec-sub">Whether you're looking for a new digital home, the perfect invitation, or bespoke software, we're here to help.</p>
+      <div class="btn-row" style="margin-top:28px">
+        <a class="btn btn-primary" href="/contact">Work With Us</a>
+        <a class="btn btn-outline" href="/portfolio">See Our Work</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- site:footer -->
+<footer class="wl-ftr">
+  <div class="wl-ftr-wrap wl-ftr-grid">
+    <div class="wl-ftr-brand">
+      <a class="wl-logo" href="/">Web<em>-ly</em></a>
+      <p>Apps, software, websites and AI search for UK businesses.</p>
+    </div>
+    <div>
+      <p class="wl-ftr-h">Services</p>
+      <ul>
+        <li><a href="/software">Apps &amp; Software</a></li>
+        <li><a href="/web-design">Web Design</a></li>
+        <li><a href="/sentinel">SEO &amp; AI Search</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="wl-ftr-h">Company</p>
+      <ul>
+        <li><a href="/portfolio">Portfolio</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/contact">Contact Us</a></li>
+      </ul>
+    </div>
+    <div class="wl-ftr-touch">
+      <p class="wl-ftr-h">Get in Touch</p>
+      <p>Based in Berkshire, UK<br><a href="mailto:hello@web-ly.co.uk">hello@web-ly.co.uk</a></p>
+    </div>
+  </div>
+  <div class="wl-ftr-wrap wl-ftr-base">
+    <span>© <span class="js-year">2026</span> Webly Studio LTD</span>
+    <div class="wl-ftr-legal">
+      <a href="/privacy">Privacy Policy</a>
+      <a href="/terms">Terms of Service</a>
+    </div>
+  </div>
+</footer>
+<!-- /site:footer -->
+
+<script>
+const motionOK = !matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+
+/* ============ scroll: header state, car-on-route ============ */
+const hdr = document.getElementById('hdr');
+const route = document.querySelector('.mock-map .route');
+const carEl = document.querySelector('.mock-map .car');
+const prodEl = route && route.closest('.gtile');
+const miB = document.getElementById('miB');
+const routeLen = route ? route.getTotalLength() : 0;
+let ticking = false;
+function onScroll(){
+  hdr.classList.toggle('scrolled', scrollY > 4);
+  if (motionOK && route) {
+    const r = prodEl.getBoundingClientRect();
+    if (r.bottom > 0 && r.top < innerHeight) {
+      const p = Math.min(.97, Math.max(.03, (innerHeight - r.top) / (innerHeight + r.height * .6)));
+      const pt = route.getPointAtLength(routeLen * p);
+      carEl.style.left = (pt.x / 480 * 100) + '%';
+      carEl.style.top  = (pt.y / 190 * 100) + '%';
+      miB.textContent = Math.round(128 * p) + ' mi';
+    }
+  }
+}
+addEventListener('scroll', () => {
+  if (ticking) return; ticking = true;
+  requestAnimationFrame(() => { onScroll(); ticking = false; });
+}, { passive: true });
+onScroll();
+
+/* ============ reveals — trigger a little early so they finish arriving as they reach view ============ */
+const io = new IntersectionObserver(es => es.forEach(en => {
+  if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+}), { threshold: 0.05, rootMargin: '0px 0px -8% 0px' });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+/* sentinel score ring */
+const sIO = new IntersectionObserver(es => es.forEach(en => {
+  if (en.isIntersecting) { document.getElementById('sentScore').style.strokeDashoffset = 245 * (1 - .94); sIO.disconnect(); }
+}), { threshold: 0.5 });
+sIO.observe(document.getElementById('sentScore'));
+</script>
+<script src="/js/site.js" defer></script>
+</body>
+</html>

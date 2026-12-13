@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta name="description" content="How Web-ly built ALICE, an AI operations agent that plans jobs, routes them to the right AI model and agent for each task, and asks a founder before anything goes live or costs money."/>
+<link rel="canonical" href="https://www.web-ly.co.uk/case-studies/alice"/>
+<meta property="og:title" content="ALICE: an AI operations agent | Web-ly case study"/>
+<meta property="og:description" content="How Web-ly built ALICE, an AI operations agent that plans jobs, routes them to the right AI model and agent for each task, and asks a founder before anything goes live or costs money."/>
+<meta property="og:url" content="https://www.web-ly.co.uk/case-studies/alice"/>
+<meta property="og:type" content="article"/>
+<meta property="og:site_name" content="Web-ly"/>
+<meta property="og:image" content="https://www.web-ly.co.uk/assets/og-image.png"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta name="twitter:card" content="summary"/>
+<meta name="twitter:title" content="ALICE: an AI operations agent | Web-ly case study"/>
+<meta name="twitter:description" content="How Web-ly built ALICE, an AI operations agent that plans jobs, routes them to the right AI model and agent for each task, and asks a founder before anything goes live or costs money."/>
+<title>ALICE: an AI operations agent | Web-ly case study</title>
+<link rel="stylesheet" href="/css/case-study.css"/>
+<link rel="stylesheet" href="/css/site.css"/>
+</head>
+<body>
+<!-- site:header -->
+<header id="hdr" class="wl-hdr">
+  <div class="wl-nav">
+    <a class="wl-logo" href="/">Web<em>-ly</em></a>
+    <nav class="wl-links" id="wlLinks" aria-label="Main">
+      <a href="/" data-nav="home">Home</a>
+      <a href="/portfolio" data-nav="portfolio">Portfolio</a>
+      <a href="/blog/" data-nav="blog">Blog</a>
+      <a href="/contact" data-nav="contact">Contact Us</a>
+      <a class="wl-menu-only" href="/free-audit" data-nav="audit">Free SEO Audit</a>
+      <a class="wl-menu-only wl-menu-login" href="/portal">Login</a>
+    </nav>
+    <div class="wl-cta">
+      <a class="wl-audit" href="/free-audit" data-nav="audit">Free SEO Audit</a>
+      <a class="wl-login" href="/portal">Login</a>
+      <button class="wl-burger" id="wlBurger" type="button" aria-expanded="false" aria-controls="wlLinks" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<!-- /site:header -->
+<main>
+<section class="cs-hero">
+  <div class="wrap">
+    <div class="kicker">Case study · Internal tool</div>
+    <h1>ALICE: an AI operations agent.</h1>
+    <p class="lede">An AI we built to run Web-ly's day-to-day work. The founders send it a job by text; it plans the work, routes each part to the AI model and coding-agent session that suits it, has every change reviewed, and does the routine work on its own. Anything that goes live, costs money or reaches an app store waits for a founder's yes.</p>
+    <div class="cs-facts">
+      <span><b>Type</b> AI agent system</span>
+      <span><b>Status</b> In daily use at Web-ly</span>
+      <span><b>Built</b> November–December 2026</span>
+    </div>
+  </div>
+</section>
+
+<section class="cs-sec">
+  <div class="wrap narrow">
+    <span class="cs-num">01 · The problem</span>
+    <h2>Routine work, without handing over the keys.</h2>
+    <p>Web-ly runs several products and client sites, and most of the day-to-day work is routine: fix a form, update a page, run a build, put up a preview. We wanted to send that work by text and have it done without being asked about every step. The hard part is trust. An AI with real access to code, hosting and app stores has to act on its own for routine jobs, yet it must never spend money, put something live, or be steered by something it read online, unless a person says yes.</p>
+  </div>
+</section>
+
+<section class="cs-sec light">
+  <div class="wrap">
+    <span class="cs-num">02 · What we built</span>
+    <h2>Three parts that work together.</h2>
+    <!-- TODO(screenshot): ALICE's app and Command Centre show real jobs and messages. Add two or three
+         screenshots (or a 20-second recording) with nothing private on screen, once a founder approves them. -->
+    <div class="cs-built">
+      <div><h3>The ALICE service</h3><p>A Node.js service that runs all the time on a Mac. It reads the founders' messages, decides what each one needs, queues jobs, starts AI agent sessions and checks every action they take.</p></div>
+      <div><h3>The ALICE app</h3><p>An iPhone app with a Live Activity and widgets, a web "Command Centre" and a native Mac app. Founders follow jobs live, answer questions and approve big decisions with Face ID or Touch ID.</p></div>
+      <div><h3>The operations ledger</h3><p>A Supabase Postgres database of projects, jobs, steps, decisions and approvals, with an append-only activity log. The app follows it live and can change it only through checked database functions.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="cs-sec">
+  <div class="wrap">
+    <span class="cs-num">03 · How it works</span>
+    <h2>From a text to finished, reviewed work.</h2>
+    <figure class="arch" aria-label="ALICE architecture diagram">
+      <div class="arch-row">
+        <div class="arch-node"><div class="t">Input</div><b>iMessage or the ALICE app</b><span>Only the founders can give it work.</span></div>
+        <div class="arch-arrow"></div>
+        <div class="arch-node"><div class="t">Brain</div><b>One Claude Opus call</b><span>No tools. Decides: reply, start a job, add to a job, or answer a question.</span></div>
+        <div class="arch-arrow"></div>
+        <div class="arch-node"><div class="t">Queue</div><b>Job queue</b><span>Priority, deadline and age; two build sessions at a time.</span></div>
+        <div class="arch-arrow"></div>
+        <div class="arch-node"><div class="t">Agents</div><b>Claude Code sessions</b><span>Planner, worker, independent QA reviewer, quarantined reader.</span></div>
+      </div>
+      <div class="arch-row">
+        <div class="arch-node"><div class="t">Tools</div><b>ALICE's own MCP tool server</b><span>The only way agents touch GitHub, Vercel, Supabase, Expo and App Store Connect.</span></div>
+        <div class="arch-arrow"></div>
+        <div class="arch-node"><div class="t">Rules</div><b>Guard + rulebook</b><span>Checks every tool call before it runs. Shell commands run in the macOS sandbox.</span></div>
+        <div class="arch-arrow"></div>
+        <div class="arch-node"><div class="t">Data</div><b>Supabase Postgres</b><span>The ledger; the app follows it live through Realtime.</span></div>
+        <div class="arch-arrow"></div>
+        <div class="arch-node"><div class="t">Output</div><b>Pull request, review, merge</b><span>Then one text: what was done, and whether it is live.</span></div>
+      </div>
+      <div class="arch-band"><b>Hosting:</b> self-hosted on one Apple-silicon Mac, kept running by macOS launchd with a separate watchdog. <b>AI services:</b> Claude Opus and Haiku through Claude Code; a local Ollama model for searching past messages.</div>
+      <figcaption>How ALICE is put together (diagram)</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="cs-sec light">
+  <div class="wrap">
+    <span class="cs-num">04 · Tech stack</span>
+    <h2>Taken from the code.</h2>
+    <ul class="tags">
+      <li>Node.js</li><li>Claude Code (headless)</li><li>Claude Opus</li><li>Claude Haiku</li><li>Model Context Protocol</li>
+      <li>Supabase Postgres</li><li>Supabase Realtime</li><li>Row-level security</li><li>Expo / React Native</li><li>TypeScript</li>
+      <li>Swift</li><li>Secure Enclave keys</li><li>macOS sandbox</li><li>launchd</li><li>Ollama embeddings</li>
+    </ul>
+  </div>
+</section>
+
+<section class="cs-sec">
+  <div class="wrap">
+    <span class="cs-num">05 · Engineering highlights</span>
+    <h2>The hard parts.</h2>
+    <div class="cs-hl">
+      <article>
+        <div class="n">1</div>
+        <div>
+          <h3>Multi-agent orchestration</h3>
+          <p class="muted">One brain decides; separate agent sessions do the work.</p>
+          <ul>
+            <li>Every message goes to a single model call with no tools, which returns a fixed JSON decision. Code checks that answer before anything happens, and an answer it can't place becomes a question back, never work.</li>
+            <li>Big jobs are planned first by a read-only planner, built by a worker, then checked by a QA reviewer running at a different, higher-effort setting. ALICE merges only after the reviewer passes it.</li>
+            <li>Roles are kept apart: a session that reads the web or an inbox holds no keys and no shell, and a session that holds keys has no web access.</li>
+            <li>Work is routed by task. Each job gets a model to match it, from Claude Haiku for small, quick tasks to Claude Opus at medium, high or maximum effort for bigger builds, planning and review, plus a local open model through Ollama for searching past messages. Each runs as the kind of coding-agent session its role needs.</li>
+            <li>A failed job is retried one model tier up; after a second failure the task is rewritten into smaller steps.</li>
+          </ul>
+        </div>
+      </article>
+      <article>
+        <div class="n">2</div>
+        <div>
+          <h3>MCP tool connectors</h3>
+          <p class="muted">Agents get tools, not keys.</p>
+          <ul>
+            <li>ALICE's tools live in a Model Context Protocol server we wrote from scratch, with 47 tools covering GitHub, Vercel, Supabase, Expo builds, Xcode, App Store Connect, Blender renders, inbox search and more.</li>
+            <li>An agent session has no GitHub login. It asks the tool server to push a branch, and the server checks the repository against that project's scope first.</li>
+            <li>Each session sees only the tools that fit its role, and the Mac's account-wide connectors never reach a session that holds project keys.</li>
+          </ul>
+        </div>
+      </article>
+      <article>
+        <div class="n">3</div>
+        <div>
+          <h3>The approval rulebook</h3>
+          <p class="muted">Rules as data, checked on every action.</p>
+          <ul>
+            <li>Every kind of action sits in a tier: just do it, do it then tell, or ask first. Ten more are always blocked. An action that isn't listed asks first.</li>
+            <li>A Claude Code hook checks each tool call against the rulebook before it runs. If the check fails or times out, the action is refused.</li>
+            <li>Asking takes one iMessage, answered with a thumbs-up. Spending needs a signature made by a founder's iPhone or Mac with Face ID or Touch ID, which ALICE cannot forge.</li>
+            <li>ALICE can now adjust its own rules, inside a fixed floor: going live, store submissions and spending always ask, whatever the rulebook says.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="cs-sec light">
+  <div class="wrap">
+    <span class="cs-num">06 · Results</span>
+    <h2>Built in a month.</h2>
+    <p class="muted">Counted from the repositories on 12 December 2026.</p>
+    <!-- TODO(founder): jobs completed, approvals asked and time saved live in the ledger and were not
+         counted. Add them here only once they are measured, not estimated. -->
+    <div class="cs-stats">
+      <div><b>181</b><span>merged pull requests across ALICE and its app</span></div>
+      <div><b>47</b><span>tools in ALICE's own MCP server</span></div>
+      <div><b>12</b><span>versions of the approval rulebook</span></div>
+      <div><b>159</b><span>automated test files</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="cs-sec">
+  <div class="wrap">
+    <span class="cs-num">07 · Links</span>
+    <h2>Want something like this?</h2>
+    <p class="muted">ALICE is an internal tool, and its code is private. We build AI agents, tool connections and approval rules for other businesses too.</p>
+    <div class="btn-row">
+      <a class="btn btn-primary" href="/contact">Talk to us</a>
+      <a class="btn btn-outline" href="/software#ai">AI integration</a>
+    </div>
+    <div class="cs-more">
+      <a href="/case-studies/sentinel"><span class="kicker">Case study</span><h3>Sentinel</h3><p>Our AI SEO platform, with a fact-check before anything publishes.</p></a>
+      <a href="/portfolio"><span class="kicker">Portfolio</span><h3>Everything we've built</h3><p>Products, tools and client work.</p></a>
+    </div>
+  </div>
+</section>
+</main>
+<!-- site:footer -->
+<footer class="wl-ftr">
+  <div class="wl-ftr-wrap wl-ftr-grid">
+    <div class="wl-ftr-brand">
+      <a class="wl-logo" href="/">Web<em>-ly</em></a>
+      <p>Apps, software, websites and AI search for UK businesses.</p>
+    </div>
+    <div>
+      <p class="wl-ftr-h">Services</p>
+      <ul>
+        <li><a href="/software">Apps &amp; Software</a></li>
+        <li><a href="/web-design">Web Design</a></li>
+        <li><a href="/sentinel">SEO &amp; AI Search</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="wl-ftr-h">Company</p>
+      <ul>
+        <li><a href="/portfolio">Portfolio</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/contact">Contact Us</a></li>
+      </ul>
+    </div>
+    <div class="wl-ftr-touch">
+      <p class="wl-ftr-h">Get in Touch</p>
+      <p>Based in Berkshire, UK<br><a href="mailto:hello@web-ly.co.uk">hello@web-ly.co.uk</a></p>
+    </div>
+  </div>
+  <div class="wl-ftr-wrap wl-ftr-base">
+    <span>© <span class="js-year">2026</span> Webly Studio LTD</span>
+    <div class="wl-ftr-legal">
+      <a href="/privacy">Privacy Policy</a>
+      <a href="/terms">Terms of Service</a>
+    </div>
+  </div>
+</footer>
+<!-- /site:footer -->
+<script src="/js/site.js" defer></script>
+</body>
+</html>

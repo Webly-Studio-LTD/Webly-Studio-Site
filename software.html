@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta name="description" content="Web-ly builds custom software for businesses in Berkshire — dashboards, booking systems, and web apps built around how you work."/>
+<link rel="canonical" href="https://www.web-ly.co.uk/software"/>
+<meta property="og:title" content="Custom Software Berkshire | Web-ly"/>
+<meta property="og:description" content="Web-ly builds custom software for businesses in Berkshire — dashboards, booking systems, and web apps built around how you work."/>
+<meta property="og:url" content="https://www.web-ly.co.uk/software"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="Web-ly"/>
+<meta property="og:image" content="https://www.web-ly.co.uk/assets/og-image.png"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="Web-ly — apps, software & websites for growing businesses"/>
+<meta name="twitter:card" content="summary"/>
+<meta name="twitter:image" content="https://www.web-ly.co.uk/assets/og-image.png"/>
+<meta name="twitter:title" content="Custom Software Berkshire | Web-ly"/>
+<meta name="twitter:description" content="Web-ly builds custom software for businesses in Berkshire — dashboards, booking systems, and web apps built around how you work."/>
+<title>Custom Software Berkshire | Web-ly</title>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Web-ly",
+  "description": "Affordable web design, digital invitations, and custom software for small businesses in Berkshire and surrounding areas.",
+  "url": "https://www.web-ly.co.uk",
+  "email": "hello@web-ly.co.uk",
+  "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "Berkshire",
+    "addressCountry": "GB"
+  },
+  "areaServed": [
+    "Berkshire",
+    "Surrey",
+    "Hampshire",
+    "Oxfordshire",
+    "Buckinghamshire"
+  ],
+  "serviceType": [
+    "Web Design",
+    "Software Development",
+    "Digital Invitations"
+  ],
+  "priceRange": "££"
+}
+</script>
+<style>
+:root{
+  --ink:#1d1d1f;--white:#ffffff;--bg-light:#f5f5f7;--bg-dark:#000000;--muted:#6e6e73;--line:#d2d2d7;
+  --accent:#0071e3;--accent-hover:#0077ed;
+  --sans:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);--ease-tap:cubic-bezier(.4,0,.2,1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--white);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.47059;-webkit-font-smoothing:antialiased}
+::selection{background:var(--accent);color:#fff}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.band-light{background:var(--bg-light)}
+.band-dark{background:var(--bg-dark);color:#fff;--muted:#86868b;--line:rgba(255,255,255,.16)}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:44px;padding:0 24px;border-radius:980px;font-size:17px;white-space:nowrap;cursor:pointer;border:1px solid transparent;transition:background .25s var(--ease-tap),color .25s var(--ease-tap),border-color .25s var(--ease-tap),transform .25s var(--ease-tap)}
+.btn:hover{transform:translateY(-1px)}
+.btn:active{transform:translateY(0) scale(.96)}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:var(--accent-hover)}
+.btn-outline{background:transparent;border-color:var(--accent);color:var(--accent)}
+.btn-outline:hover{background:rgba(0,113,227,.06)}
+.band-dark .btn-outline{border-color:#fff;color:#fff}
+.band-dark .btn-outline:hover{background:rgba(255,255,255,.1)}
+.btn-row{display:flex;gap:16px;flex-wrap:wrap}
+
+
+
+
+
+
+
+
+
+
+section{position:relative}
+.tile{padding:96px 0 72px}
+.tile.center{text-align:center}
+.tile.center .wrap{max-width:680px}
+.kicker{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+h1{font-weight:600;font-size:clamp(38px,5.4vw,58px);line-height:1.06;letter-spacing:-.015em;margin:16px 0 14px}
+h1 em{font-style:normal;color:var(--muted)}
+h2{font-weight:600;font-size:clamp(28px,3.6vw,42px);line-height:1.08;letter-spacing:-.015em;margin:6px 0 12px}
+.lede,.sec-sub{color:var(--muted);font-size:19px;max-width:52ch}
+.center .lede{margin:0 auto}
+.cas{opacity:0;animation:fadeUp 1s var(--ease) forwards}
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px) scale(.985);filter:blur(6px)}to{opacity:1;transform:none;filter:blur(0)}}
+.cas.c1{animation-delay:.05s}.cas.c2{animation-delay:.2s}.cas.c3{animation-delay:.35s}
+
+/* hero — split layout, code-terminal mock on the right (device-mockup element) */
+.hero-split{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.term{border-radius:14px;background:#1d1d1f;color:rgba(255,255,255,.9);overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.28)}
+.term-bar{display:flex;gap:6px;padding:12px 14px;background:#000000}
+.term-bar span{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,.24)}
+.term-body{padding:22px 20px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;line-height:1.9}
+.term-body .c1t{color:#86868b}
+.term-body .c2t{color:#0071e3}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.pill-tag{background:var(--bg-light);color:var(--ink);border-radius:980px;padding:8px 16px;font-size:13px}
+
+/* stack row — flat hairline-divided list, no card chrome */
+.stack{display:grid;grid-template-columns:repeat(3,1fr)}
+.stack>div{padding:56px 30px;border-top:1px solid var(--line)}
+.stack>div:not(:last-child){border-right:1px solid var(--line)}
+.stack h3{font-weight:600;font-size:21px;margin-bottom:10px}
+.stack p{color:var(--muted);font-size:15px}
+.stack .ic{width:36px;height:36px;margin-bottom:16px}
+.stack .ic svg{width:26px;height:26px;stroke:var(--accent)}
+.band-dark .stack .ic svg{stroke:#fff}
+
+/* lifecycle — numbered list, quiet */
+.life{display:grid;gap:0;max-width:720px}
+.life>div{display:flex;gap:26px;padding:30px 0;border-top:1px solid var(--line)}
+.life>div:last-child{border-bottom:1px solid var(--line)}
+.life .n{font-size:14px;font-weight:600;color:var(--accent);flex:none;width:32px}
+.life h4{font-size:19px;font-weight:600;margin-bottom:6px}
+.life p{color:var(--muted);font-size:15px}
+
+/* success quote */
+.quote-block{border-left:2px solid var(--accent);padding-left:24px;max-width:520px}
+.quote-block p{font-size:20px;font-weight:500;letter-spacing:-.005em;line-height:1.4;margin-bottom:14px}
+.quote-block span{color:var(--muted);font-size:14px}
+
+.applegrid{display:grid;grid-template-columns:1fr 1fr}
+.gtile{padding:64px 30px 52px;text-align:center;border-top:1px solid var(--line)}
+.gtile:nth-child(odd){border-right:1px solid var(--line)}
+.gtile h3{font-weight:600;font-size:22px;margin-bottom:8px}
+.gtile p{color:var(--muted);font-size:15.5px;max-width:34ch;margin:0 auto}
+
+
+
+
+
+
+
+
+
+
+
+
+.reveal{opacity:0;transform:translateY(24px) scale(.98);filter:blur(4px);transition:opacity .9s var(--ease),transform .9s var(--ease),filter .9s var(--ease)}
+.reveal.in{opacity:1;transform:none;filter:blur(0)}
+
+@media(max-width:1020px){
+  
+  .hero-split{grid-template-columns:1fr}
+  .stack{grid-template-columns:1fr}
+  .stack>div:not(:last-child){border-right:none}
+  .applegrid{grid-template-columns:1fr}
+  .gtile:nth-child(odd){border-right:none}
+  
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}html{scroll-behavior:auto}}
+.term-note{font-size:12px;color:var(--muted);margin-top:10px;text-align:center}
+.ai-grid{max-width:1120px;margin:36px auto 96px;padding:0 22px}
+.ai-grid .gtile{text-align:left;padding:40px 34px}
+.ai-grid h3{font-size:22px;font-weight:600;margin-bottom:10px}
+.ai-grid p{color:var(--muted);font-size:16px;margin:0;max-width:none}
+.ai-grid a,.ai-more a{color:var(--accent)}
+.ai-more{text-align:center;margin:-60px auto 96px;padding:0 22px;font-size:17px}
+@media(max-width:760px){.ai-grid{grid-template-columns:1fr}.ai-grid .gtile{border-right:none!important}}
+</style>
+<link rel="stylesheet" href="/css/site.css"/>
+</head>
+<body>
+
+<!-- site:header -->
+<header id="hdr" class="wl-hdr">
+  <div class="wl-nav">
+    <a class="wl-logo" href="/">Web<em>-ly</em></a>
+    <nav class="wl-links" id="wlLinks" aria-label="Main">
+      <a href="/" data-nav="home">Home</a>
+      <a href="/portfolio" data-nav="portfolio">Portfolio</a>
+      <a href="/blog/" data-nav="blog">Blog</a>
+      <a href="/contact" data-nav="contact">Contact Us</a>
+      <a class="wl-menu-only" href="/free-audit" data-nav="audit">Free SEO Audit</a>
+      <a class="wl-menu-only wl-menu-login" href="/portal">Login</a>
+    </nav>
+    <div class="wl-cta">
+      <a class="wl-audit" href="/free-audit" data-nav="audit">Free SEO Audit</a>
+      <a class="wl-login" href="/portal">Login</a>
+      <button class="wl-burger" id="wlBurger" type="button" aria-expanded="false" aria-controls="wlLinks" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<!-- /site:header -->
+
+<section class="tile hero-split-wrap">
+  <div class="wrap hero-split">
+    <div>
+      <div class="kicker cas c1">Bespoke Software</div>
+      <h1 class="cas c1">If it's digital,<br><em>we can build it.</em></h1>
+      <p class="lede cas c2">From business dashboards and stock trackers to booking systems and client portals — we build bespoke digital tools around exactly how you work. No off-the-shelf compromises.</p>
+      <div class="tags cas c2">
+        <span class="pill-tag">Business Trackers</span>
+        <span class="pill-tag">Stock Management</span>
+        <span class="pill-tag">Client Portals</span>
+        <span class="pill-tag">Booking Platforms</span>
+        <span class="pill-tag">Dashboards &amp; Reports</span>
+        <span class="pill-tag">Automation Tools</span>
+      </div>
+      <div class="btn-row cas c3" style="margin-top:26px">
+        <a class="btn btn-primary" href="contact">Start Your Project</a>
+        <a class="btn btn-outline" href="portfolio">View Our Work</a>
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="term">
+        <div class="term-bar"><span></span><span></span><span></span></div>
+        <div class="term-body">
+          <div><span class="c1t">$</span> npm test</div>
+          <div class="c2t">✔ every public page is stamped with the shared header and footer</div>
+          <div class="c2t">✔ no link goes nowhere or to a missing page</div>
+          <div class="c2t">✔ every public page has a title and a meta description</div>
+          <div><span class="c1t">ℹ</span> tests 35 · pass 35 · fail 0</div>
+        </div>
+      </div>
+      <p class="term-note">Real output: this website's own test run.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AI INTEGRATION (plan 1, phase 3) ============ -->
+<section class="tile center" id="ai" style="padding-bottom:0">
+  <div class="wrap">
+    <div class="kicker">AI Integration</div>
+    <h2>AI, built in where it adds value.</h2>
+    <p class="sec-sub" style="margin:0 auto">AI-first, and not tied to one model. We build with the best AI tools for each job, including Claude Code and OpenAI Codex for writing and reviewing code, the Anthropic and OpenAI APIs inside our products, and open models through Ollama, choosing each model on cost, speed and quality. Every service below is something we already use every day.</p>
+  </div>
+</section>
+<section class="applegrid ai-grid">
+  <div class="gtile reveal">
+    <h3>AI agents</h3>
+    <p>Agents that take a job, plan it and carry it out within approval rules. Our operations agent, ALICE, routes each job to the AI model and coding-agent session that suits it, from a small, fast model for simple tasks to a stronger one at higher effort for planning and review, has the work checked, and asks a founder before anything goes live or costs money.</p>
+  </div>
+  <div class="gtile reveal">
+    <h3>Tool connections</h3>
+    <p>Connecting AI to the tools a business already uses, through APIs and MCP connectors. ALICE's agents act only through a tool server we wrote, so every action goes through code we control and a rulebook we set.</p>
+  </div>
+  <div class="gtile reveal">
+    <h3>AI search visibility</h3>
+    <p>Making businesses easier to find in AI assistants and search. Sentinel asks an AI the questions customers would ask, checks whether the business comes up, and drafts the fixes.</p>
+  </div>
+  <div class="gtile reveal">
+    <h3>AI features in apps</h3>
+    <p>Adding AI to products where it saves real effort. Our <a href="/free-audit">Free SEO Audit</a> uses Claude to read a home page and return an opportunity score and fixes, and Sentinel drafts blog posts and fact-checks them before they're published.</p>
+  </div>
+</section>
+<p class="ai-more"><a href="/case-studies/alice">Read the ALICE case study</a> · <a href="/case-studies/sentinel">Read the Sentinel case study</a></p>
+
+<section class="band-light">
+  <div class="tile center" style="padding-bottom:0">
+    <div class="wrap">
+      <div class="kicker">Our Tech Stack</div>
+      <h2>Fast, secure, maintainable.</h2>
+      <p class="sec-sub" style="margin:0 auto">The tools we actually build with, taken from our own projects.</p>
+    </div>
+  </div>
+  <div class="stack" style="background:var(--white)">
+    <div class="reveal">
+      <div class="ic"><svg fill="none" stroke-width="1.7" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
+      <h3>Apps &amp; Front Ends</h3>
+      <p>Swift and Expo / React Native for iPhone apps; Next.js, React and TypeScript for web apps and sites.</p>
+    </div>
+    <div class="band-dark reveal">
+      <div class="ic"><svg fill="none" stroke-width="1.7" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l3 3M18 18l-3-3M6 18l3-3M18 6l-3 3"/></svg></div>
+      <h3>Back Ends &amp; Data</h3>
+      <p>Node.js and serverless functions on Vercel, Supabase for Postgres, real-time updates and auth, and Stripe for payments.</p>
+    </div>
+    <div class="reveal">
+      <div class="ic"><svg fill="none" stroke-width="1.7" viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 5-3 8-7 9-4-1-7-4-7-9V6z"/></svg></div>
+      <h3>Security</h3>
+      <p>Row-level security in the database so each client only ever sees their own data, signed payment webhooks, and automated test suites.</p>
+    </div>
+  </div>
+</section>
+
+<section class="tile">
+  <div class="wrap">
+    <div style="max-width:720px">
+      <div class="kicker">Process</div>
+      <h2>The Development Lifecycle.</h2>
+      <p class="lede" style="margin-bottom:36px">We believe software should be a reflection of your craftsmanship. Our process is transparent, collaborative, and results-driven.</p>
+      <div class="life reveal">
+        <div><div class="n">01</div><div><h4>Discovery</h4><p>Deep-dive workshops to understand your needs and business objectives. We map out the user journey before writing a single line of code.</p></div></div>
+        <div><div class="n">02</div><div><h4>Architecture</h4><p>Designing the technical blueprint. We select the infrastructure that ensures your system is secure, modular, and ready for future growth.</p></div></div>
+        <div><div class="n">03</div><div><h4>Build</h4><p>Agile development with bi-weekly check-ins. You see the progress in real-time on our staging servers, allowing for fluid adjustments.</p></div></div>
+        <div><div class="n">04</div><div><h4>Launch</h4><p>Seamless deployment and team training. We don't just hand over the keys; we ensure your business knows how to drive its new engine.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band-dark">
+  <div class="tile center">
+    <div class="wrap">
+      <h2>Ready to <em style="color:#fff">Scale?</em></h2>
+      <p class="sec-sub" style="margin:0 auto">Let's build the tools your business deserves. Schedule a free 30-minute discovery call with our lead architect today.</p>
+      <div class="btn-row" style="justify-content:center;margin-top:26px">
+        <a class="btn btn-primary" href="contact">Book Your Strategy Session</a>
+        <a class="btn btn-outline" href="portfolio">View Our Work</a>
+      </div>
+      <p style="margin-top:22px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#86868b">No Commitment Required</p>
+    </div>
+  </div>
+</section>
+
+<!-- site:footer -->
+<footer class="wl-ftr">
+  <div class="wl-ftr-wrap wl-ftr-grid">
+    <div class="wl-ftr-brand">
+      <a class="wl-logo" href="/">Web<em>-ly</em></a>
+      <p>Apps, software, websites and AI search for UK businesses.</p>
+    </div>
+    <div>
+      <p class="wl-ftr-h">Services</p>
+      <ul>
+        <li><a href="/software">Apps &amp; Software</a></li>
+        <li><a href="/web-design">Web Design</a></li>
+        <li><a href="/sentinel">SEO &amp; AI Search</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="wl-ftr-h">Company</p>
+      <ul>
+        <li><a href="/portfolio">Portfolio</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/contact">Contact Us</a></li>
+      </ul>
+    </div>
+    <div class="wl-ftr-touch">
+      <p class="wl-ftr-h">Get in Touch</p>
+      <p>Based in Berkshire, UK<br><a href="mailto:hello@web-ly.co.uk">hello@web-ly.co.uk</a></p>
+    </div>
+  </div>
+  <div class="wl-ftr-wrap wl-ftr-base">
+    <span>© <span class="js-year">2026</span> Webly Studio LTD</span>
+    <div class="wl-ftr-legal">
+      <a href="/privacy">Privacy Policy</a>
+      <a href="/terms">Terms of Service</a>
+    </div>
+  </div>
+</footer>
+<!-- /site:footer -->
+
+<script>
+const hdr = document.getElementById('hdr');
+addEventListener('scroll', () => hdr.classList.toggle('scrolled', scrollY > 4), { passive: true });
+
+const io = new IntersectionObserver(es => es.forEach(en => {
+  if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+}), { threshold: 0.05, rootMargin: '0px 0px -8% 0px' });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+<script src="/js/site.js" defer></script>
+</body>
+</html>

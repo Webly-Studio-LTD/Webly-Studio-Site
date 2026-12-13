@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta name="description" content="Free SEO audit from Web-ly: an AI reads your home page and returns an opportunity score, quick on-page fixes and likely competitors. No sign-up."/>
+<link rel="canonical" href="https://www.web-ly.co.uk/"/>
+<meta property="og:title" content="Web-ly | Websites, Software &amp; Apps — Berkshire &amp; Worldwide"/>
+<meta property="og:description" content="Web-ly designs websites, mobile apps and custom software for businesses worldwide, rooted in Berkshire. Get a free quote."/>
+<meta property="og:url" content="https://www.web-ly.co.uk/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="Web-ly"/>
+<meta property="og:image" content="https://www.web-ly.co.uk/assets/og-image.png"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="Web-ly — apps, software & websites for growing businesses"/>
+<meta name="twitter:card" content="summary"/>
+<meta name="twitter:image" content="https://www.web-ly.co.uk/assets/og-image.png"/>
+<meta name="twitter:title" content="Web-ly | Websites, Software &amp; Apps — Berkshire &amp; Worldwide"/>
+<meta name="twitter:description" content="Web-ly designs websites, mobile apps and custom software for businesses worldwide, rooted in Berkshire. Get a free quote."/>
+<title>Free SEO Audit | Web-ly</title>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Web-ly",
+  "description": "Affordable web design, digital invitations, and custom software for small businesses in Berkshire and surrounding areas.",
+  "url": "https://www.web-ly.co.uk",
+  "email": "hello@web-ly.co.uk",
+  "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "Berkshire",
+    "addressCountry": "GB"
+  },
+  "areaServed": [
+    "Berkshire",
+    "Surrey",
+    "Hampshire",
+    "Oxfordshire",
+    "Buckinghamshire"
+  ],
+  "serviceType": [
+    "Web Design",
+    "Software Development",
+    "Digital Invitations"
+  ],
+  "priceRange": "££"
+}
+</script>
+<style>
+:root{
+  --ink:#1d1d1f; --white:#ffffff; --bg-light:#f5f5f7; --bg-dark:#000000;
+  --muted:#6e6e73; --line:#d2d2d7; --accent:#0071e3; --accent-hover:#0077ed;
+  --sans:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1); --ease-tap:cubic-bezier(.4,0,.2,1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--white);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.47059;-webkit-font-smoothing:antialiased}
+::selection{background:var(--accent);color:#fff}
+a{color:inherit;text-decoration:none}
+button,input{font-family:var(--sans)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.band-light{background:var(--bg-light)}
+.band-dark{background:var(--bg-dark);color:#fff;--muted:#86868b;--line:rgba(255,255,255,.16)}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:44px;padding:0 22px;border-radius:980px;font-size:17px;white-space:nowrap;cursor:pointer;border:1px solid transparent;transition:.25s var(--ease-tap)}
+.btn:hover{transform:translateY(-1px)}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:var(--accent-hover)}
+.btn-primary:disabled{opacity:.55;cursor:not-allowed;transform:none}
+.btn-outline{background:transparent;border-color:var(--accent);color:var(--accent)}
+.band-dark .btn-outline{border-color:#fff;color:#fff}
+.btn-row{display:flex;gap:16px;flex-wrap:wrap;justify-content:center}
+
+
+
+
+
+
+
+
+
+
+
+.kicker{font-size:12px;font-weight:600;letter-spacing:.02em;text-transform:uppercase;color:var(--muted)}
+h1{font-weight:600;font-size:clamp(38px,5.4vw,58px);line-height:1.05;letter-spacing:-.015em;margin:14px 0 16px}
+h2{font-weight:600;font-size:clamp(28px,3.6vw,38px);line-height:1.1;letter-spacing:-.015em;margin-bottom:10px}
+.lede{color:var(--muted);font-size:19px;max-width:52ch;margin:0 auto}
+.tile{padding:88px 0 0;text-align:center}
+.tile .wrap{max-width:640px}
+.audit-card{max-width:560px;margin:40px auto 0;background:var(--white);border:1px solid var(--line);border-radius:26px;padding:36px;text-align:left}
+.field{margin-bottom:16px}
+.field label{display:block;font-size:13px;font-weight:600;margin-bottom:8px}
+.field label .opt{color:var(--muted);font-weight:400}
+.field input{width:100%;border:1px solid var(--line);border-radius:980px;padding:13px 20px;font-size:16px;outline:none;transition:border-color .2s}
+.field input:focus{border-color:var(--accent)}
+#audit-submit{width:100%;margin-top:8px}
+#audit-error{margin-top:14px;text-align:center;color:#e0303a;font-size:14px}
+#audit-error.show,#audit-loading.show,#audit-result.show{display:block}
+#audit-error,#audit-loading,#audit-result{display:none}
+#audit-loading{margin-top:36px;text-align:center}
+.spinner{display:inline-block;width:28px;height:28px;border-radius:50%;border:3px solid var(--line);border-top-color:var(--accent);animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+#audit-loading p{margin-top:14px;color:var(--muted)}
+#audit-result{max-width:760px;margin:56px auto 0}
+.result-card{background:var(--bg-light);border-radius:26px;padding:40px}
+.result-head{display:flex;flex-wrap:wrap;align-items:center;gap:28px;margin-bottom:28px}
+.score-circle{text-align:center;flex:none}
+.score-circle .n{font-size:clamp(40px,5vw,54px);font-weight:600;line-height:1;color:var(--accent)}
+.score-circle .l{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+.result-head h3{font-weight:600;font-size:22px;margin-bottom:6px}
+.result-head p{color:var(--muted);font-size:15px}
+.result-sub{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.win-list{list-style:none;display:grid;gap:12px;margin-bottom:28px}
+.win-list li{display:flex;gap:10px;align-items:flex-start;font-size:15px}
+.win-list li svg{flex:none;margin-top:3px;color:var(--accent)}
+.comp-chip{display:inline-block;background:var(--white);border:1px solid var(--line);border-radius:980px;padding:8px 16px;font-size:13px;margin:0 8px 8px 0}
+.result-cta{margin-top:32px;text-align:center;border-top:1px solid var(--line);padding-top:28px}
+.result-cta p{font-size:17px;margin-bottom:16px}
+.applegrid{display:grid;grid-template-columns:1fr 1fr 1fr}
+.gtile{padding:56px 30px;text-align:center;border-top:1px solid var(--line)}
+.gtile:not(:last-child){border-right:1px solid var(--line)}
+.gtile h3{font-weight:600;font-size:19px;margin-bottom:8px}
+.gtile p{color:var(--muted);font-size:14.5px}
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media(max-width:900px){
+  
+  .applegrid{grid-template-columns:1fr}
+  .gtile:not(:last-child){border-right:none}
+  
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}html{scroll-behavior:auto}}
+.form-legal{font-size:13px;line-height:1.5;color:var(--muted);margin-top:14px}
+.form-legal a{color:var(--accent)}
+</style>
+<link rel="stylesheet" href="/css/site.css"/>
+</head>
+<body>
+
+<!-- site:header -->
+<header id="hdr" class="wl-hdr">
+  <div class="wl-nav">
+    <a class="wl-logo" href="/">Web<em>-ly</em></a>
+    <nav class="wl-links" id="wlLinks" aria-label="Main">
+      <a href="/" data-nav="home">Home</a>
+      <a href="/portfolio" data-nav="portfolio">Portfolio</a>
+      <a href="/blog/" data-nav="blog">Blog</a>
+      <a href="/contact" data-nav="contact">Contact Us</a>
+      <a class="wl-menu-only on" href="/free-audit" data-nav="audit" aria-current="page">Free SEO Audit</a>
+      <a class="wl-menu-only wl-menu-login" href="/portal">Login</a>
+    </nav>
+    <div class="wl-cta">
+      <a class="wl-audit on" href="/free-audit" data-nav="audit" aria-current="page">Free SEO Audit</a>
+      <a class="wl-login" href="/portal">Login</a>
+      <button class="wl-burger" id="wlBurger" type="button" aria-expanded="false" aria-controls="wlLinks" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<!-- /site:header -->
+
+<section class="tile">
+  <div class="wrap">
+    <div class="kicker">Free · No Sign-up</div>
+    <h1>Your free SEO teardown.</h1>
+    <p class="lede">Enter your website and our AI reads your home page the way a search engine does, then gives you an opportunity score, quick fixes and the competitors to watch. Free, with no sign-up.</p>
+  </div>
+
+  <form id="audit-form" class="audit-card">
+    <div class="field">
+      <label for="domain">Your website</label>
+      <input id="domain" name="domain" type="text" required placeholder="yourbusiness.co.uk" autocomplete="url"/>
+    </div>
+    <div class="field">
+      <label for="email">Email <span class="opt">(optional — for the full teardown)</span></label>
+      <input id="email" name="email" type="email" placeholder="you@yourbusiness.co.uk" autocomplete="email"/>
+    </div>
+    <button id="audit-submit" class="btn btn-primary" type="submit">Get my free teardown</button>
+    <p class="form-legal">We use your details to run the audit and send you the report. See our <a href="/privacy">Privacy Policy</a> and <a href="/terms">Terms of Service</a>.</p>
+  </form>
+  <p id="audit-error" class="wrap"></p>
+
+  <div id="audit-loading">
+    <div class="spinner"></div>
+    <p>Analysing your site… this takes up to a minute.</p>
+  </div>
+
+  <div id="audit-result" class="wrap"></div>
+</section>
+
+<section style="margin-top:80px">
+  <div class="wrap" style="text-align:center;padding-bottom:0">
+    <div class="kicker">What We Check</div>
+    <h2>What your teardown covers.</h2>
+  </div>
+  <div class="applegrid" style="margin-top:36px">
+    <div class="gtile"><h3>On-page signals</h3><p>Your page title, description, headings and copy, with an opportunity score out of 100.</p></div>
+    <div class="gtile"><h3>Likely competitors</h3><p>The businesses most likely to be competing for the same customers, and how much of a threat each one is.</p></div>
+    <div class="gtile"><h3>Quick wins</h3><p>The specific, prioritised fixes that move the needle fastest.</p></div>
+  </div>
+  <div class="wrap" style="text-align:center;padding-top:28px">
+    <p class="lede" style="margin:0 auto;max-width:640px">Leave your email and we'll follow up with the full teardown: keyword gaps, content ideas and every competitor we found. A person checks it before it's sent. Scores and estimates come from an AI reading one page, so treat them as a starting point.</p>
+  </div>
+</section>
+
+<!-- site:footer -->
+<footer class="wl-ftr">
+  <div class="wl-ftr-wrap wl-ftr-grid">
+    <div class="wl-ftr-brand">
+      <a class="wl-logo" href="/">Web<em>-ly</em></a>
+      <p>Apps, software, websites and AI search for UK businesses.</p>
+    </div>
+    <div>
+      <p class="wl-ftr-h">Services</p>
+      <ul>
+        <li><a href="/software">Apps &amp; Software</a></li>
+        <li><a href="/web-design">Web Design</a></li>
+        <li><a href="/sentinel">SEO &amp; AI Search</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="wl-ftr-h">Company</p>
+      <ul>
+        <li><a href="/portfolio">Portfolio</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/contact">Contact Us</a></li>
+      </ul>
+    </div>
+    <div class="wl-ftr-touch">
+      <p class="wl-ftr-h">Get in Touch</p>
+      <p>Based in Berkshire, UK<br><a href="mailto:hello@web-ly.co.uk">hello@web-ly.co.uk</a></p>
+    </div>
+  </div>
+  <div class="wl-ftr-wrap wl-ftr-base">
+    <span>© <span class="js-year">2026</span> Webly Studio LTD</span>
+    <div class="wl-ftr-legal">
+      <a href="/privacy">Privacy Policy</a>
+      <a href="/terms">Terms of Service</a>
+    </div>
+  </div>
+</footer>
+<!-- /site:footer -->
+
+<script>
+(function () {
+  var hdr = document.getElementById('hdr');
+  addEventListener('scroll', function () { hdr.classList.toggle('scrolled', scrollY > 4); }, { passive: true });
+
+
+  var API = (location.hostname === "localhost" || location.hostname === "127.0.0.1")
+    ? "http://localhost:3000/api/free-teardown"
+    : "https://webly-sentinal.vercel.app/api/free-teardown";
+
+  var form = document.getElementById("audit-form");
+  var btn = document.getElementById("audit-submit");
+  var err = document.getElementById("audit-error");
+  var loading = document.getElementById("audit-loading");
+  var result = document.getElementById("audit-result");
+
+  function esc(s) { var d = document.createElement("div"); d.textContent = s == null ? "" : String(s); return d.innerHTML; }
+  function show(el) { el.classList.add("show"); }
+  function hide(el) { el.classList.remove("show"); }
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    hide(err); hide(result);
+    var domain = document.getElementById("domain").value.trim();
+    var email = document.getElementById("email").value.trim();
+    if (!domain) { err.textContent = "Please enter your website address."; show(err); return; }
+
+    btn.disabled = true; btn.textContent = "Analysing…"; show(loading);
+
+    // Email the lead to the Web-ly inbox, so it is kept even when the teardown can't run.
+    fetch("/api/contact", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      keepalive: true,
+      body: JSON.stringify({ type: "free-audit", domain: domain, email: email || undefined })
+    }).catch(function () {});
+
+    fetch(API, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ domain: domain, email: email || undefined })
+    })
+      .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, d: d }; }); })
+      .then(function (res) {
+        hide(loading); btn.disabled = false; btn.textContent = "Get my free teardown";
+        if (!res.ok) { err.textContent = res.d && res.d.error ? res.d.error : "Something went wrong — please try again."; show(err); return; }
+        var d = res.d;
+        if (d.queued) {
+          result.innerHTML = '<div class="result-card" style="text-align:center"><h3 style="font-size:24px;margin-bottom:10px">You\'re on the list</h3><p style="color:var(--muted)">' + esc(d.message || "We'll send your full teardown shortly.") + '</p></div>';
+          show(result); return;
+        }
+        var wins = (d.quickWins || []).map(function (w) {
+          return '<li><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg><span>' + esc(w) + '</span></li>';
+        }).join("");
+        var comps = (d.competitors || []).map(function (c) {
+          return '<span class="comp-chip">' + esc(c.name) + ' · ' + esc(c.threat) + ' threat</span>';
+        }).join("");
+        result.innerHTML =
+          '<div class="result-card">' +
+            '<div class="result-head">' +
+              '<div class="score-circle"><div class="n">' + esc(d.opportunityScore) + '</div><div class="l">Opportunity / 100</div></div>' +
+              '<div><h3>' + esc(d.domain) + '</h3><p>' + esc(d.brandSummary) + '</p></div>' +
+            '</div>' +
+            (wins ? '<div class="result-sub">Quick wins</div><ul class="win-list">' + wins + '</ul>' : '') +
+            (comps ? '<div class="result-sub">Who you\'re up against</div><div>' + comps + '</div>' : '') +
+            '<div class="result-cta"><p>Want us to fix all of this — automatically?</p><a class="btn btn-primary" href="/contact">Talk to Web-ly</a></div>' +
+          '</div>';
+        show(result);
+        result.scrollIntoView({ behavior: "smooth", block: "start" });
+      })
+      .catch(function () {
+        hide(loading); btn.disabled = false; btn.textContent = "Get my free teardown";
+        err.textContent = "Couldn't reach the audit service — please try again."; show(err);
+      });
+  });
+})();
+</script>
+<script src="/js/site.js" defer></script>
+</body>
+</html>

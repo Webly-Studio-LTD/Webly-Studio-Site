@@ -1,0 +1,25 @@
+node_modules/
+.gstack/
+.vercel
+.DS_Store
+.claude/
+skills-lock.json
+client-dashboard-midnight.html
+client-dashboard-studio.html
+client-dashboard-mission.html
+client-dashboard-midnight-studio.html
+client-dashboard-beacon-upsell.html
+client-dashboard-classic-backup.html
+design-compare.html
+
+# Secrets: real settings live in Vercel's environment variables, never in git.
+.env
+.env.*
+!.env.example
+
+# Internal notes, plans and specs live outside this repo.
+CLAUDE.md
+AGENTS.md
+docs/
+*-PLAN.md
+*-SPEC.md
