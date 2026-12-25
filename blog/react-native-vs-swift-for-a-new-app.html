@@ -1,0 +1,214 @@
+<!doctype html>
+<html class="light" lang="en-GB">
+  <head>
+    <base href="/">
+    <title>React Native vs Swift for a New App: How to Choose | Web-ly</title>
+    <meta name="description" content="React Native vs Swift for a new app: learn which suits your users, budget and features, with a worked example, decision steps and mistakes to avoid.">
+    <link rel="canonical" href="https://www.web-ly.co.uk/blog/react-native-vs-swift-for-a-new-app">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Web-ly">
+    <meta property="og:locale" content="en_GB">
+    <meta property="og:title" content="React Native vs Swift for a New App: How to Choose">
+    <meta property="og:description" content="React Native vs Swift for a new app: learn which suits your users, budget and features, with a worked example, decision steps and mistakes to avoid.">
+    <meta property="og:url" content="https://www.web-ly.co.uk/blog/react-native-vs-swift-for-a-new-app">
+    <meta property="og:image" content="https://www.web-ly.co.uk/blog/images/react-native-vs-swift-for-a-new-app.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="React Native vs Swift for a New App: How to Choose — Web-ly">
+    <meta property="article:published_time" content="2026-12-25T06:05:02.132Z">
+    <meta property="article:modified_time" content="2026-12-25T06:05:02.852Z">
+    <meta property="article:tag" content="react native vs swift for a new app">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="React Native vs Swift for a New App: How to Choose">
+    <meta name="twitter:description" content="React Native vs Swift for a new app: learn which suits your users, budget and features, with a worked example, decision steps and mistakes to avoid.">
+    <meta name="twitter:image" content="https://www.web-ly.co.uk/blog/images/react-native-vs-swift-for-a-new-app.jpg">
+    <meta name="twitter:image:alt" content="React Native vs Swift for a New App: How to Choose — Web-ly">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"React Native vs Swift for a New App: How to Choose","description":"React Native vs Swift for a new app: learn which suits your users, budget and features, with a worked example, decision steps and mistakes to avoid.","image":["https://www.web-ly.co.uk/blog/images/react-native-vs-swift-for-a-new-app.jpg"],"datePublished":"2026-12-25T06:05:02.132Z","dateModified":"2026-12-25T06:05:02.852Z","author":{"@type":"Organization","name":"Web-ly","url":"https://www.web-ly.co.uk/"},"publisher":{"@type":"Organization","name":"Web-ly","url":"https://www.web-ly.co.uk/"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.web-ly.co.uk/blog/react-native-vs-swift-for-a-new-app"},"keywords":"react native vs swift for a new app","inLanguage":"en-GB"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.web-ly.co.uk/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.web-ly.co.uk/blog"},{"@type":"ListItem","position":3,"name":"React Native vs Swift for a New App: How to Choose","item":"https://www.web-ly.co.uk/blog/react-native-vs-swift-for-a-new-app"}]}</script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+            <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&amp;display=swap" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&amp;display=swap">
+    <link rel="stylesheet" href="/style.css">
+    
+    <style>
+      .blog-wrap{max-width:840px;margin:0 auto;padding:64px 24px 96px}
+      .blog-wrap>h1{font-family:var(--wl-sans);letter-spacing:-.015em;font-weight:700;font-size:2.6rem;margin:0 0 8px}
+      .blog-wrap>.lede{color:#6e6e73;font-size:1.1rem;margin-bottom:40px}
+      .blog-wrap .post{display:block;padding:24px;margin:16px 0;border:1px solid #d2d2d7;border-radius:16px;text-decoration:none;transition:transform .15s}
+      .blog-wrap .post:hover{transform:translateY(-2px)}
+      .blog-wrap .post h2{font-family:var(--wl-sans);letter-spacing:-.015em;font-weight:600;font-size:1.35rem;margin:0 0 6px;color:#1d1d1f}
+      .blog-wrap .post .date{display:block;font-size:.85rem;color:#6e6e73;margin:0 0 8px}
+      .blog-wrap .post p{color:#6e6e73;margin:0;line-height:1.6}
+    </style>
+  <link rel="stylesheet" href="/css/site.css">
+    <style>
+      .sentinel-article,.sentinel-blog{--sentinel-display:"Playfair Display",Georgia,serif;--sentinel-display:var(--wl-sans);--sentinel-display-weight:700}
+      .sentinel-article h1,.sentinel-article h2,.sentinel-blog h1,.sentinel-blog h2{font-family:var(--sentinel-display);text-transform:var(--sentinel-display-case,none);font-weight:var(--sentinel-display-weight,700)}
+      .sentinel-article{font-size:1.075rem;max-width:760px;margin:0 auto;padding:32px 20px 80px;line-height:1.7}
+      .sentinel-article h1{font-size:2.5rem;line-height:1.15;margin:0 0 .75rem}
+      .sentinel-article h2{font-size:1.6rem;line-height:1.25;margin:2.25rem 0 .75rem}
+      .sentinel-article h3{font-size:1.2rem;font-weight:700;margin:1.75rem 0 .5rem}
+      .sentinel-article p{margin:0 0 1.15rem}
+      .sentinel-article ul,.sentinel-article ol{margin:0 0 1.15rem;padding-left:1.4rem}
+      .sentinel-article ul{list-style:disc}.sentinel-article ol{list-style:decimal}
+      .sentinel-article li{margin:.35rem 0}
+      .sentinel-article .meta{opacity:.7;font-size:.9rem;margin:0 0 1.5rem}
+      .sentinel-article figure{margin:0 0 2rem}
+      .sentinel-article picture,.sentinel-blog picture{display:block}
+      .sentinel-article img{display:block;width:100%;max-width:100%;height:auto;border-radius:12px;box-shadow:0 0 0 1px rgba(127,127,127,.2)}
+      .sentinel-article .related{margin-top:3rem;padding-top:1.5rem;border-top:1px solid currentColor;border-color:rgba(127,127,127,.3)}
+      .sentinel-article .related a{text-decoration:underline;text-underline-offset:3px}
+      .sentinel-blog{max-width:1000px;margin:0 auto;padding:32px 20px 80px}
+      .sentinel-blog h1{font-size:2.5rem;line-height:1.15;margin:0 0 2rem}
+      .sentinel-blog ul{list-style:none;padding:0;margin:0;display:grid;gap:28px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+      .sentinel-blog img{display:block;width:100%;max-width:100%;height:auto;border-radius:10px;margin-bottom:.75rem;box-shadow:0 0 0 1px rgba(127,127,127,.2)}
+      .sentinel-blog h2{font-size:1.25rem;line-height:1.3;margin:0 0 .4rem}
+      .sentinel-blog p{margin:0;opacity:.75;font-size:.95rem;line-height:1.55}
+      @media (max-width:640px){.sentinel-article h1,.sentinel-blog h1{font-size:2rem}.sentinel-article h2{font-size:1.4rem}}
+    </style>
+  </head>
+  <body>
+    <!-- site:header -->
+<header id="hdr" class="wl-hdr">
+  <div class="wl-nav">
+    <a class="wl-logo" href="/">Web<em>-ly</em></a>
+    <nav class="wl-links" id="wlLinks" aria-label="Main">
+      <a href="/" data-nav="home">Home</a>
+      <a href="/portfolio" data-nav="portfolio">Portfolio</a>
+      <a class="on" href="/blog/" data-nav="blog" aria-current="page">Blog</a>
+      <a href="/contact" data-nav="contact">Contact Us</a>
+      <a class="wl-menu-only" href="/free-audit" data-nav="audit">Free SEO Audit</a>
+      <a class="wl-menu-only wl-menu-login" href="/portal">Login</a>
+    </nav>
+    <div class="wl-cta">
+      <a class="wl-audit" href="/free-audit" data-nav="audit">Free SEO Audit</a>
+      <a class="wl-login" href="/portal">Login</a>
+      <button class="wl-burger" id="wlBurger" type="button" aria-expanded="false" aria-controls="wlLinks" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<!-- /site:header -->
+    <main style="padding-top:6rem">
+    <article class="sentinel-article">
+      <h1>React Native vs Swift for a New App: How to Choose</h1>
+      <p class="meta"><time datetime="2026-12-25T06:05:02.132Z">25 December 2026</time></p>
+      <figure><picture><source srcset="/blog/images/react-native-vs-swift-for-a-new-app.webp" type="image/webp"><img src="/blog/images/react-native-vs-swift-for-a-new-app.jpg" alt="React Native vs Swift for a New App: How to Choose — Web-ly" title="React Native vs Swift for a New App: How to Choose" width="1200" height="630" fetchpriority="high" decoding="async"></picture></figure>
+      <p>For most new business apps that need to work on both iPhone and Android, React Native is the sensible choice. Choose Swift when your app is only for Apple devices, or when its main value depends on deep iPhone, iPad or Apple Watch features.</p>
+      <p>That is the short answer, but your app may have a detail that tips it the other way. A single requirement, such as recording data reliably with the screen locked, can matter more than any general comparison of the two.</p>
+      <p>Below you'll find what each option involves, where each one earns its place, a worked example, and a way to decide before anyone writes code.</p>
+      <h2>Key takeaways</h2>
+      <ul><li>React Native lets one team build iPhone and Android apps from a largely shared codebase. Swift is the native route for Apple devices and does not give you an Android app by default.</li><li>Start with who your users are and what the app must do on their phones. The choice of language should follow from those answers.</li><li>Swift is usually the stronger option for heavy use of sensors, background activity, widgets, watch apps or brand-new Apple features.</li><li>React Native can include native Swift code for specific features, so the decision is not always all or nothing.</li><li>Test your riskiest feature on a real phone before committing to either.</li></ul>
+      <h2>What you are really choosing between</h2>
+      <p>The two names are often set side by side as if they were the same sort of thing. They aren't, and the difference explains most of the trade-offs.</p>
+      <h3>Swift</h3>
+      <p><strong>Swift</strong> is Apple's programming language. Paired with SwiftUI or the older UIKit, and built in Apple's Xcode, it is the standard way to make apps for iPhone, iPad, Apple Watch, Mac and Apple TV. You are working directly with the platform, with nothing in between your code and what Apple provides.</p>
+      <p>If you also want Android, that normally means a second app, usually written in Kotlin. Two codebases, two sets of bugs and two lots of testing, although both can share the same server and database behind them.</p>
+      <h3>React Native</h3>
+      <p><strong>React Native</strong> is an open-source framework from Meta. You write mainly in JavaScript or TypeScript using React, and the framework draws real native interface components on each platform. It is not a website squeezed into an app shell.</p>
+      <p>Most new projects use it with Expo, a set of tools that the React Native documentation itself recommends. Expo handles much of the fiddly setup, gives access to common phone features such as the camera and notifications, and can build iPhone apps in the cloud.</p>
+      <p>Older criticisms of React Native often refer to the way it used to pass messages between JavaScript and native code, which could cause lag. Its newer architecture replaced that system and is now the default. If an article complains about the old bridge, check when it was written.</p>
+      <h2>When React Native is the better choice</h2>
+      <p>The strongest reason is simple: your customers or staff carry a mix of phones. In the UK, both iPhone and Android have large shares of users, so an iPhone-only launch can shut out a good part of your audience.</p>
+      <p>React Native also suits apps whose job is mostly to show, collect and send information. Think of:</p>
+      <ul><li>booking and appointment apps</li><li>customer accounts, order tracking and loyalty schemes</li><li>staff tools for job sheets, checklists and photo uploads</li><li>member areas with content, messaging and notifications</li></ul>
+      <p>None of these strain a modern phone. The hard parts tend to be the business rules, the data and the screens people use when something goes wrong. Writing those once, instead of twice, saves effort at the start and every time you change something afterwards.</p>
+      <p>There is a further practical benefit if you have, or plan to have, a web dashboard built in React. The interface code differs, but developers can often share data types, validation rules and the logic that talks to your server.</p>
+      <p>React Native also allows some fixes to be sent to installed apps without a full store release, provided they only change the JavaScript side. This is handy for correcting a typo or a broken calculation. It is not a way round app review: Apple's rules still apply, and you shouldn't use updates to change what the app fundamentally does.</p>
+      <h3>What to watch out for</h3>
+      <p>Shared code does not mean free Android support. Permissions, back navigation, notifications, screen sizes and background behaviour all differ, so you still need to test on both. Budget for it from the first week.</p>
+      <p>You also depend on third-party libraries for some features. A well-maintained one saves days. An abandoned one can block an upgrade months later, so check when it was last updated and whether it supports the current architecture.</p>
+      <h2>When Swift is worth it</h2>
+      <p>Swift makes most sense when the phone itself is the product. If the app's value lies in what it does with the hardware or the operating system, fewer layers means fewer surprises.</p>
+      <p>Lean towards Swift if your app depends on:</p>
+      <ul><li>continuous location or motion data, especially while in the background</li><li>an Apple Watch app, or home screen widgets and Live Activities as central features</li><li>demanding camera work, augmented reality or on-device processing</li><li>Apple's health, home or in-car frameworks</li><li>adopting new iOS features as soon as Apple releases them</li></ul>
+      <p>React Native can reach many of these through libraries or custom native modules. The question is how much of your app would end up being that custom work. If the answer is most of the interesting part, you are paying for a cross-platform framework while writing native code anyway.</p>
+      <p>Swift is also a reasonable choice when you know your audience is on Apple devices. A tool for a team that has all been issued iPads has no need to carry Android along. Just be honest about whether that will still be true in two years.</p>
+      <p>Design matters here too. Native apps tend to pick up changes to Apple's visual style, such as the Liquid Glass look introduced with iOS 26, with less effort. If feeling exactly like part of the iPhone is important to your brand, that counts in Swift's favour.</p>
+      <h2>A worked example: a tool hire firm in Maidenhead</h2>
+      <p>Imagine a family-run plant and tool hire business. It wants customers to check availability, reserve equipment and see when it is due back. Drivers need to photograph machines at drop-off and collection, so that damage disputes can be settled with evidence.</p>
+      <p>The customers are builders, landscapers and householders, with every kind of phone. The drivers use their own handsets. Sites often have poor signal.</p>
+      <p>React Native is the clear fit. Reservations, accounts, photos and reminders are all well within its reach, and an iPhone-only app would leave out some drivers on day one.</p>
+      <p>The risk in this project isn't the framework. It's offline working. A driver must be able to take photos in a muddy field with no signal, close the app, and trust that everything will upload later. That needs deliberate design: saving locally first, showing what is still waiting, retrying safely and avoiding duplicate records. It would need the same care in Swift.</p>
+      <p>So the first thing to build is that handover screen, on a real iPhone and a real Android phone, with flight mode switched on.</p>
+      <p>Now change one detail. Suppose the firm wanted an Apple Watch app that logged how long each operator used vibrating tools, using the watch's motion sensors. That part calls for native Swift, and it would need its own feasibility test, because sensor access and background limits decide whether it can work at all. The sensible design might be a React Native app for bookings and handovers, with a separate Swift watch component.</p>
+      <h2>How to decide in six steps</h2>
+      <ol><li><strong>List who will use it and on what.</strong> Check your website analytics for the split between iPhone and Android visitors, and ask your staff what they carry. This is better evidence than your own phone.</li><li><strong>Write down the five things the app must do.</strong> Keep to actions, such as book a slot or upload a photo. Wishes for later go on a separate list.</li><li><strong>Mark anything that touches hardware or runs in the background.</strong> Bluetooth, location tracking, sensors and watch features all belong here.</li><li><strong>Build a small test of the riskiest item.</strong> A rough screen on a real device will tell you more than a week of discussion. Simulators can't stand in for real sensors, battery behaviour or patchy signal.</li><li><strong>Think two years ahead.</strong> Consider whether Android, tablets or a web version are likely. Moving from Swift to cross-platform later usually means a substantial rebuild of the app.</li><li><strong>Decide who will maintain it.</strong> Both routes need regular updates as iOS, Android and store requirements change. Pick something your developer or supplier can support long after launch.</li></ol>
+      <p>You can do the first three yourself with a notepad. The fourth is where technical help pays off, particularly if a failed test would change the whole plan.</p>
+      <h2>Common mistakes when choosing</h2>
+      <p><strong>Picking by popularity.</strong> A framework that suits a social media giant may tell you nothing about a booking app for a local business. Your feature list is the thing to judge against.</p>
+      <p><strong>Assuming one codebase halves the work.</strong> Design decisions, server development, testing and store listings don't halve. The saving is real, but smaller than the phrase suggests.</p>
+      <p><strong>Assuming native is automatically faster.</strong> A badly built Swift app will feel slow, and a well-built React Native app will feel quick. Slow servers and oversized images are frequent culprits in either.</p>
+      <p><strong>Forgetting the back end.</strong> Accounts, data, permissions and admin screens often make up much of the project, whichever way you build the phone app.</p>
+      <p><strong>Not owning the code and accounts.</strong> Make sure the app store developer accounts are in your business's name, and agree in writing who owns the source code. This protects you if you ever change supplier.</p>
+      <p><strong>Skipping the question of whether you need an app.</strong> If customers will use it once or twice a year, a good mobile website or client portal may serve them better. Nobody wants to download something to do one small job.</p>
+      <h2>Getting a second opinion on your choice</h2>
+      <p>If your app is simple and your audience is mixed, you can reasonably start planning around React Native today. If it leans on sensors, watches or background tracking, get a developer to test that feature before you agree a full build.</p>
+      <p>Web-ly is a Berkshire studio that designs and builds mobile apps, taking them from concept to live release and support. Send us your five must-do actions and the phones your users carry, and we can talk through which route fits, or whether a web-based option would do the job better.</p>
+      <h2>FAQ</h2>
+      <h3>Is React Native good enough for a professional app?</h3>
+      <p>Yes. It is widely used in production, including by Meta in its own apps. Quality depends far more on design, testing and maintenance than on the framework.</p>
+      <h3>Can a React Native app use Swift code?</h3>
+      <p>Yes. You can write native modules or views in Swift for features that need them, and keep the rest shared. This works well when the native part is small and clearly defined.</p>
+      <h3>Is Swift only for iPhone apps?</h3>
+      <p>No. Swift is used across Apple's platforms and can also be used for other things, including server software. SwiftUI, Apple's interface framework, does not run on Android, so an Android version usually needs separate work.</p>
+      <h3>Can I start with Swift and add Android later?</h3>
+      <p>You can, usually by building a separate Android app that connects to the same back end. If Android is likely within the first year or so, compare that with starting cross-platform.</p>
+      <h3>Do I need a Mac to build a React Native app?</h3>
+      <p>Not necessarily, as cloud build services can compile and submit iPhone apps for you. A Mac still makes local testing and native debugging much easier, and you will need real devices whichever computer you use.</p>
+      <aside class="related"><h2>More from the blog</h2><ul><li><a href="/blog/how-long-does-it-take-to-build-an-app">How Long Does It Take to Build an App?</a></li><li><a href="/blog/schema-markup-for-ai-search">Schema Markup for AI Search: A Practical UK Guide</a></li><li><a href="/blog/how-to-get-recommended-by-chatgpt">How to Get Recommended by ChatGPT: A UK Business Guide</a></li></ul><p><a href="/blog">All posts</a></p></aside>
+    </article>
+    </main>
+    <!-- site:footer -->
+<footer class="wl-ftr">
+  <div class="wl-ftr-wrap wl-ftr-grid">
+    <div class="wl-ftr-brand">
+      <a class="wl-logo" href="/">Web<em>-ly</em></a>
+      <p>Apps, software, websites and AI search for UK businesses.</p>
+    </div>
+    <div>
+      <p class="wl-ftr-h">Services</p>
+      <ul>
+        <li><a href="/software">Apps &amp; Software</a></li>
+        <li><a href="/web-design">Web Design</a></li>
+        <li><a href="/sentinel">SEO &amp; AI Search</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="wl-ftr-h">Company</p>
+      <ul>
+        <li><a href="/portfolio">Portfolio</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/contact">Contact Us</a></li>
+      </ul>
+    </div>
+    <div class="wl-ftr-touch">
+      <p class="wl-ftr-h">Get in Touch</p>
+      <p>Based in Berkshire, UK<br><a href="mailto:hello@web-ly.co.uk">hello@web-ly.co.uk</a></p>
+    </div>
+  </div>
+  <div class="wl-ftr-wrap wl-ftr-base">
+    <span>© <span class="js-year">2026</span> Webly Studio LTD</span>
+    <div class="wl-ftr-legal">
+      <a href="/privacy">Privacy Policy</a>
+      <a href="/terms">Terms of Service</a>
+    </div>
+  </div>
+</footer>
+<!-- /site:footer -->
+    <script src="/js/site.js" defer></script>
+  </body>
+</html>
