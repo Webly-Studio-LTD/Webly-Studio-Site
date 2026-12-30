@@ -1,5 +1,16 @@
 [
   {
+    "slug": "how-to-write-an-app-brief",
+    "title": "How to Write an App Brief That Gets Accurate Quotes",
+    "description": "Learn how to write an app brief: what to include, what to leave out, and a worked example that helps developers quote accurately and build it right.",
+    "keyword": "how to write an app brief",
+    "published": "2026-12-30T06:04:04.378Z",
+    "modified": "2026-12-30T06:04:05.039Z",
+    "image": "/blog/images/how-to-write-an-app-brief.jpg",
+    "imageWebp": "/blog/images/how-to-write-an-app-brief.webp",
+    "imageAlt": "How to Write an App Brief That Gets Accurate Quotes — Web-ly"
+  },
+  {
     "slug": "react-native-vs-swift-for-a-new-app",
     "title": "React Native vs Swift for a New App: How to Choose",
     "description": "React Native vs Swift for a new app: learn which suits your users, budget and features, with a worked example, decision steps and mistakes to avoid.",
