@@ -1,5 +1,16 @@
 [
   {
+    "slug": "custom-software-development-process",
+    "title": "Custom Software Development Process: A Practical Guide",
+    "description": "Understand the custom software development process, from discovery to support: what happens at each stage, what you decide and mistakes to avoid.",
+    "keyword": "custom software development process",
+    "published": "2027-01-01T06:04:08.154Z",
+    "modified": "2027-01-01T06:04:08.851Z",
+    "image": "/blog/images/custom-software-development-process.jpg",
+    "imageWebp": "/blog/images/custom-software-development-process.webp",
+    "imageAlt": "Custom Software Development Process: A Practical Guide — Web-ly"
+  },
+  {
     "slug": "how-to-write-an-app-brief",
     "title": "How to Write an App Brief That Gets Accurate Quotes",
     "description": "Learn how to write an app brief: what to include, what to leave out, and a worked example that helps developers quote accurately and build it right.",

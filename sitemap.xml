@@ -600,7 +600,8 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  <url><loc>https://www.web-ly.co.uk/blog/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://www.web-ly.co.uk/blog/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://www.web-ly.co.uk/blog/custom-software-development-process</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://www.web-ly.co.uk/blog/how-to-write-an-app-brief</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://www.web-ly.co.uk/blog/react-native-vs-swift-for-a-new-app</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://www.web-ly.co.uk/blog/how-long-does-it-take-to-build-an-app</loc><lastmod>2026-12-23</lastmod></url>
